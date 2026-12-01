@@ -4,7 +4,7 @@ import type { OrbState } from '@/registry/lib/orb-state'
 export const CAROS_VOICE_CONFIG = {
   publicKey: 'public_key_39a99c32f015ae9b68999',
   agentId: 'agent_b1913c7cc373ca7b77384368dc',
-  agentVersion: 9,
+  agentVersion: 14,
 } as const
 
 type Session = Pick<WebCallSession, 'ready' | 'disconnect' | 'mute' | 'unmute' | 'startAudioPlayback'>
