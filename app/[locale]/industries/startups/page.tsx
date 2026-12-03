@@ -1,3 +1,4 @@
+import { withApprovedSeo } from "@/lib/approved-seo"
 import type { Metadata } from "next";
 import { getTranslations } from "next-intl/server";
 import { Link } from "@/i18n/routing";
@@ -23,7 +24,7 @@ export async function generateMetadata({
     locale,
     `${title} | CAROS`,
   );
-  return {
+  return withApprovedSeo(`/${locale}/industries/startups`, {
     title,
     description,
     ...social,
@@ -39,7 +40,7 @@ export async function generateMetadata({
       ...social.openGraph,
       url: `https://getcaros.com/${locale}/industries/startups`,
     },
-  };
+  });
 }
 
 type Card = { title: string; body: string; line?: string };

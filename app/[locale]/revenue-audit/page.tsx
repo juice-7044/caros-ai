@@ -1,3 +1,4 @@
+import { withApprovedSeo } from "@/lib/approved-seo"
 import catalog from "@/messages/full/forms-legal.es.json"
 import { getLocale } from "next-intl/server"
 import { spanishTranslator, translateSpanishData } from "@/lib/spanish"
@@ -10,11 +11,11 @@ import { Sunburst } from "@/components/caros/sunburst"
 
 export async function generateMetadata(): Promise<Metadata> {
   const locale = await getLocale()
-  return translateSpanishData({
+  return withApprovedSeo(`/${locale}/revenue-audit`, translateSpanishData({
   title: "Revenue Audit Review",
   description:
     "Your CAROS Revenue Audit found the signals. In your Revenue Audit Review, we add the business context public data can't see and identify where revenue may be getting lost, delayed, or left uncaptured.",
-}, locale, catalog)
+}, locale, catalog))
 }
 
 const reviewCards = [

@@ -1,3 +1,4 @@
+import { withApprovedSeo } from "@/lib/approved-seo"
 import { positioningSocialMetadata } from "@/lib/positioning-metadata"
 import spanishCatalog from "@/messages/full/home-general.es.json"
 import { useSpanish } from "@/lib/use-spanish"
@@ -18,7 +19,7 @@ export async function generateMetadata(): Promise<Metadata> {
   description:
     "Stop guessing which marketing works. CAROS ties every lead source to booked revenue, so you can see real ROAS by channel and cut what's losing money.",
 }, locale, spanishCatalog)
-  return { ...metadata, ...positioningSocialMetadata(metadata.description, locale, metadata.title) }
+  return withApprovedSeo(`/${locale}/marketing-roi`, { ...metadata, ...positioningSocialMetadata(metadata.description, locale, metadata.title) })
 }
 
 const problems = [

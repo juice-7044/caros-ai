@@ -1,3 +1,4 @@
+import { withApprovedSeo } from "@/lib/approved-seo"
 
 import { useSpanish } from "@/lib/use-spanish"
 import { localeHref } from "@/lib/spanish"
@@ -19,7 +20,7 @@ export async function generateMetadata(
   const { locale } = await params
   const t = await getTranslations({ locale, namespace: "pages.industries" })
   const description = t("metaDescription")
-  return { title: t("eyebrow"), description, ...positioningSocialMetadata(description, locale, `${t("eyebrow")} | CAROS`) }
+  return withApprovedSeo(`/${locale}/industries`, { title: t("eyebrow"), description, ...positioningSocialMetadata(description, locale, `${t("eyebrow")} | CAROS`) })
 }
 
 export default function IndustriesPage() {
