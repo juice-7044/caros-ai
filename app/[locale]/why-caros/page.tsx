@@ -1,3 +1,4 @@
+import { withApprovedSeo } from "@/lib/approved-seo"
 import { getLocale } from "next-intl/server"
 import { translateSpanishData, localeHref } from "@/lib/spanish"
 import catalog from "@/messages/full/specialist-pages.es.json"
@@ -17,7 +18,7 @@ export async function generateMetadata(_props: unknown, parent: ResolvingMetadat
   const inherited = await parent
   const title = String(metadata.title)
   const description = metadata.description ?? undefined
-  return {
+  return withApprovedSeo(`/${locale}${path}`, {
     ...metadata,
     alternates: { ...metadata.alternates, canonical, languages: { en: `https://getcaros.com/en${path}`, es: `https://getcaros.com/es${path}`, "x-default": `https://getcaros.com/en${path}` } },
     openGraph: {
@@ -37,7 +38,7 @@ export async function generateMetadata(_props: unknown, parent: ResolvingMetadat
       description: metadata.twitter?.description ?? description,
       images: inherited.twitter?.images ?? inherited.openGraph?.images,
     },
-  }
+  })
 }
 
 

@@ -1,3 +1,4 @@
+import { withApprovedSeo } from "@/lib/approved-seo"
 import type { Metadata } from "next"
 import { spanishTranslator } from "@/lib/spanish"
 import { positioningSocialMetadata } from "@/lib/positioning-metadata"
@@ -14,10 +15,10 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   const title = tr("Pricing")
   const description = tr("Clear CAROS pricing for standard, medical, and finance revenue operations configurations.")
   const social = positioningSocialMetadata(description, locale, title)
-  return { title, description, ...social,
+  return withApprovedSeo(`/${locale}/pricing`, { title, description, ...social,
     alternates: { canonical: `https://getcaros.com/${locale}/pricing`, languages: { en: "https://getcaros.com/en/pricing", es: "https://getcaros.com/es/pricing", "x-default": "https://getcaros.com/en/pricing" } },
     openGraph: { ...social.openGraph, url: `https://getcaros.com/${locale}/pricing` },
-  }
+  })
 }
 
 export default async function PricingPage({ params }: { params: Promise<{ locale: string }> }) {

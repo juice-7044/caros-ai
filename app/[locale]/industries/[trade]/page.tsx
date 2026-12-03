@@ -1,3 +1,4 @@
+import { withApprovedSeo } from "@/lib/approved-seo"
 import type { Metadata } from "next"
 import { notFound } from "next/navigation"
 import { INDUSTRY_SLUGS } from "@/lib/industries"
@@ -33,7 +34,7 @@ export async function generateMetadata({
   if (!industry) return {}
   const path = `/${locale}/industries/${industry.slug}`
   const url = `${SITE_URL}${path}`
-  return {
+  return withApprovedSeo(path, {
     title: industry.metaTitle,
     description: industry.metaDescription,
     keywords: industry.keywords,
@@ -49,7 +50,7 @@ export async function generateMetadata({
       title: industry.metaTitle,
       description: industry.metaDescription,
     },
-  }
+  })
 }
 
 export default async function IndustryPage({ params }: { params: Promise<{ trade: string; locale: string }> }) {

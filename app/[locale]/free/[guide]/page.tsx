@@ -1,3 +1,4 @@
+import { withApprovedSeo } from "@/lib/approved-seo"
 import type { Metadata } from "next"
 import Image from "next/image"
 import { notFound } from "next/navigation"
@@ -17,12 +18,12 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const m = leadMagnet(guide)
   if (!m) return {}
   const title = m.formTitle.replace(/^Get the free /, "")
-  return {
+  return withApprovedSeo(`/${locale}/free/${m.slug}`, {
     title: `${title} (free ${m.trade} guide)`,
     description: m.intro,
     alternates: { canonical: `https://getcaros.com/${locale}/free/${m.slug}` },
     openGraph: { title, description: m.intro, images: [{ url: m.cover }] },
-  }
+  })
 }
 
 export default async function LeadMagnetPage({ params }: Params) {
