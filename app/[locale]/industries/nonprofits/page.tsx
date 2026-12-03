@@ -1,3 +1,4 @@
+import { withApprovedSeo } from "@/lib/approved-seo"
 import type { Metadata } from "next"
 import { getLocale } from "next-intl/server"
 import { spanishTranslator } from "@/lib/spanish"
@@ -29,7 +30,7 @@ export async function generateMetadata(): Promise<Metadata> {
   const industry = getLocalizedIndustry("nonprofits", locale)
   if (!industry) return {}
   const path = `/${locale}/industries/nonprofits`
-  return {
+  return withApprovedSeo(`/${locale}/industries/nonprofits`, {
     title: industry.metaTitle,
     description: industry.metaDescription,
     keywords: industry.keywords,
@@ -45,7 +46,7 @@ export async function generateMetadata(): Promise<Metadata> {
       title: industry.metaTitle,
       description: industry.metaDescription,
     },
-  }
+  })
 }
 
 export default async function NonprofitsPage() {

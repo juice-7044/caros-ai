@@ -1,3 +1,4 @@
+import { withApprovedSeo } from "@/lib/approved-seo"
 import { spanishTranslator } from "@/lib/spanish"
 import { positioningSocialMetadata } from "@/lib/positioning-metadata"
 
@@ -17,7 +18,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   const tr = spanishTranslator(locale, catalog)
   const title = tr("Compare CAROS | Revenue Operating System vs. Lead & Communication Tools")
   const description = tr("How CAROS compares to LeadTruffle, CHIIRP, Hatch, Podium and Netic. Lead response is part of CAROS — revenue operations is the bigger story. An honest look at scope, not a checkbox contest.")
-  return { title, description, ...positioningSocialMetadata(description, locale, title) }
+  return withApprovedSeo(`/${locale}/compare`, { title, description, ...positioningSocialMetadata(description, locale, title) })
 }
 
 const FLOW_STEPS = [

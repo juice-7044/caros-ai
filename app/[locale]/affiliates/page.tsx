@@ -1,9 +1,14 @@
+import { withApprovedSeo } from "@/lib/approved-seo"
 import type { Metadata } from "next"
-import { getTranslations } from "next-intl/server"
+import { getLocale, getTranslations } from "next-intl/server"
 import { AffiliateApplicationForm } from "@/components/caros/affiliate-application-form"
 import { AffiliateHero } from "@/components/caros/affiliate-hero"
 
-export async function generateMetadata(): Promise<Metadata> { const t = await getTranslations("AffiliatesPage"); return { title: t("meta.title"), description: t("meta.description") } }
+export async function generateMetadata(): Promise<Metadata> {
+  const locale = await getLocale()
+  const t = await getTranslations("AffiliatesPage")
+  return withApprovedSeo(`/${locale}/affiliates`, { title: t("meta.title"), description: t("meta.description") })
+}
 
 export default async function AffiliatesPage() {
   const t = await getTranslations("AffiliatesPage")

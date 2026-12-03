@@ -1,0 +1,267 @@
+{
+  "/es/how-it-works": {
+    "description": "CAROS se adapta a tu empresa en cuatro pasos: auditamos tu proceso de ingresos, creamos tu sistema, lo lanzamos contigo y lo optimizamos cada semana."
+  },
+  "/en/whats-included": {
+    "description": "Lead capture, CRM, human answering, follow-up automation, reviews and referrals, attribution and business intelligence in one connected system."
+  },
+  "/es/whats-included": {
+    "description": "Captación de prospectos, CRM, atención humana, seguimiento automático, reseñas, referidos, atribución e inteligencia de negocio en un solo sistema."
+  },
+  "/es/marketing-roi": {
+    "description": "Deja de adivinar qué marketing funciona. CAROS vincula cada fuente de prospectos con los ingresos contratados para que veas el retorno real por canal."
+  },
+  "/es/industries": {
+    "description": "CAROS conecta consultas, seguimiento, operaciones e inteligencia de ingresos para startups, empresas establecidas y organizaciones de muchos sectores."
+  },
+  "/en/industries/startups": {
+    "title": "Revenue Operations for Startups and Founders | CAROS"
+  },
+  "/es/industries/startups": {
+    "title": "Operaciones de ingresos para startups y fundadores | CAROS"
+  },
+  "/en/industries/coaching-professional-services": {
+    "title": "CRM for Coaches and Consultants | CAROS",
+    "description": "Capture opportunities, follow up consistently and connect marketing to client revenue. Built for coaches, consultants, agencies and professional services."
+  },
+  "/es/industries/coaching-professional-services": {
+    "title": "CRM para coaches y consultores | CAROS",
+    "description": "Capta oportunidades, da seguimiento constante y conecta tu marketing con los ingresos. Para coaches, consultores, agencias y servicios profesionales."
+  },
+  "/en/industries/home-services": {
+    "title": "Home Services CRM: Answer Every Call, Book More Jobs | CAROS",
+    "description": "Answer every call, book more jobs, follow up on every estimate and see which marketing produces booked revenue. Built for home service businesses."
+  },
+  "/es/industries/home-services": {
+    "title": "CRM para servicios del hogar: más trabajos | CAROS",
+    "description": "Responde cada llamada, agenda más trabajos, da seguimiento a cada presupuesto y mide qué marketing genera ingresos. Para servicios del hogar."
+  },
+  "/es/industries/roofing": {
+    "title": "CRM para techadores: tormentas y presupuestos | CAROS",
+    "description": "Responde cada llamada por tormenta, agenda más inspecciones y da seguimiento a cada presupuesto. Ve qué fuentes generan trabajos de techado firmados."
+  },
+  "/es/industries/hvac": {
+    "title": "CRM para climatización y planes de mantenimiento | CAROS",
+    "description": "Responde cada llamada de servicio, agenda más mantenimientos, da seguimiento a cotizaciones de reemplazo y renueva contratos desde un solo panel."
+  },
+  "/es/industries/plumbing": {
+    "title": "CRM para plomeros: texto a llamadas perdidas | CAROS",
+    "description": "Responde cada emergencia, contesta por texto las llamadas perdidas, agenda más servicios y amplía tus contratos de servicio. Hecho para plomeros."
+  },
+  "/en/industries/electrical": {
+    "title": "Electrician CRM for Service Calls and Quotes | CAROS",
+    "description": "Answer every service call, book more visits, follow up on panel upgrade and project quotes and grow service contracts. Built for electricians."
+  },
+  "/es/industries/electrical": {
+    "title": "CRM para electricistas: llamadas y cotizaciones | CAROS",
+    "description": "Responde cada llamada, agenda más visitas, da seguimiento a cotizaciones de tableros y proyectos y amplía tus contratos. Hecho para electricistas."
+  },
+  "/en/industries/cleaning": {
+    "title": "Cleaning Business CRM for Recurring Clients | CAROS",
+    "description": "Respond to every inquiry, book more first cleans, turn one-time jobs into recurring contracts and reduce cancellations. Built for cleaning companies."
+  },
+  "/es/industries/cleaning": {
+    "title": "CRM para empresas de limpieza y clientes recurrentes | CAROS",
+    "description": "Responde cada consulta, agenda más limpiezas, convierte trabajos únicos en contratos recurrentes y reduce cancelaciones. Para empresas de limpieza."
+  },
+  "/en/industries/landscaping": {
+    "title": "Landscaping CRM for Spring Leads and Contracts | CAROS",
+    "description": "Handle the spring rush, follow up on every estimate, lock in recurring maintenance contracts and track marketing ROI. Built for landscapers."
+  },
+  "/es/industries/landscaping": {
+    "title": "CRM para paisajismo: primavera y contratos | CAROS",
+    "description": "Atiende la demanda de primavera, da seguimiento a cada presupuesto, asegura contratos de mantenimiento y mide el retorno de tu marketing."
+  },
+  "/en/industries/painting": {
+    "title": "Painting Contractor CRM for Estimates and Quotes | CAROS",
+    "description": "Respond to every inquiry, book more estimates, follow up on every quote and see which sources produce booked jobs. Built for painting contractors."
+  },
+  "/es/industries/painting": {
+    "title": "CRM para pintores: presupuestos y cotizaciones | CAROS",
+    "description": "Responde cada consulta, agenda más presupuestos, da seguimiento a cada cotización y ve qué fuentes generan trabajos. Hecho para pintores."
+  },
+  "/en/industries/pest-control": {
+    "title": "Pest Control CRM for Recurring Service Plans | CAROS",
+    "description": "Answer every call, book more first treatments, turn one-time jobs into recurring plans and reduce cancellations. Built for pest control companies."
+  },
+  "/es/industries/pest-control": {
+    "title": "CRM para control de plagas y planes recurrentes | CAROS",
+    "description": "Responde cada llamada, agenda más tratamientos, convierte trabajos únicos en planes recurrentes y reduce cancelaciones. Para control de plagas."
+  },
+  "/en/industries/pressure-washing": {
+    "title": "Pressure Washing CRM: Quote Fast and Follow Up | CAROS",
+    "description": "Respond to every inquiry, send fast quotes, follow up until they book and turn one-time washes into recurring work. Built for pressure washing."
+  },
+  "/es/industries/pressure-washing": {
+    "title": "CRM para lavado a presión: cotiza y da seguimiento | CAROS",
+    "description": "Responde cada consulta, envía cotizaciones rápidas, da seguimiento hasta agendar y convierte lavados únicos en trabajo recurrente."
+  },
+  "/en/industries/handyman": {
+    "title": "Handyman CRM to Book More Jobs and Repeat Customers | CAROS",
+    "description": "Answer every call, book more small jobs, follow up on quotes and turn one-time customers into repeat clients. Built for handyman businesses."
+  },
+  "/es/industries/handyman": {
+    "title": "CRM para reparaciones del hogar | CAROS",
+    "description": "Responde cada llamada, agenda más trabajos pequeños, da seguimiento a cotizaciones y convierte clientes ocasionales en recurrentes."
+  },
+  "/en/industries/flooring": {
+    "title": "Flooring CRM for Estimates and Project Follow Up | CAROS",
+    "description": "Respond to every inquiry, book more in-home estimates, follow up through material selection and track marketing ROI. Built for flooring companies."
+  },
+  "/es/industries/flooring": {
+    "title": "CRM para empresas de pisos: presupuestos y proyectos | CAROS",
+    "description": "Responde cada consulta, agenda más presupuestos a domicilio, da seguimiento durante la selección de materiales y mide el retorno de tu marketing."
+  },
+  "/en/industries/general-contracting": {
+    "title": "General Contractor CRM for Bids and Projects | CAROS",
+    "description": "Capture every inquiry, follow up on every bid, manage a long-cycle project pipeline and track marketing ROI. Built for general contractors."
+  },
+  "/es/industries/general-contracting": {
+    "title": "CRM para contratistas generales | CAROS",
+    "description": "Capta cada consulta, da seguimiento a cada propuesta, gestiona proyectos de ciclo largo y mide el retorno de tu marketing. Para contratistas."
+  },
+  "/en/industries/pool-services": {
+    "title": "Pool Service CRM for Seasonal Calls and Routes | CAROS",
+    "description": "Handle the seasonal rush, follow up on repair quotes, lock in recurring maintenance routes and track marketing ROI. Built for pool service companies."
+  },
+  "/es/industries/pool-services": {
+    "title": "CRM para piscinas: llamadas de temporada y rutas | CAROS",
+    "description": "Atiende la temporada alta, da seguimiento a cotizaciones de reparación, asegura rutas de mantenimiento y mide el retorno de tu marketing."
+  },
+  "/en/industries/events-retreats": {
+    "title": "Event and Retreat Booking CRM | CAROS",
+    "description": "Respond to every inquiry instantly, follow up on proposals and nurture bookings through a long decision cycle. Built for event planners and retreat hosts."
+  },
+  "/es/industries/events-retreats": {
+    "title": "CRM para eventos y retiros | CAROS",
+    "description": "Responde cada consulta al instante, da seguimiento a propuestas y acompaña las reservas durante todo el ciclo de decisión. Para eventos y retiros."
+  },
+  "/en/industries/party-event-rentals": {
+    "title": "Party and Event Rental CRM | CAROS",
+    "description": "Answer every request fast, quote availability instantly, follow up on holds and keep inventory booked. Built for party and event rental companies."
+  },
+  "/es/industries/party-event-rentals": {
+    "title": "CRM para alquiler de fiestas y eventos | CAROS",
+    "description": "Responde rápido cada solicitud, cotiza según disponibilidad al instante, da seguimiento a los apartados y mantén tu inventario reservado."
+  },
+  "/en/industries/real-estate": {
+    "title": "Real Estate CRM for Speed to Lead and Nurture | CAROS",
+    "description": "Respond to every lead in seconds, book consultations and nurture buyers and sellers through a long decision cycle. Built for agents and teams."
+  },
+  "/es/industries/real-estate": {
+    "title": "CRM inmobiliario: respuesta rápida y seguimiento | CAROS",
+    "description": "Responde a cada prospecto en segundos, agenda consultas y acompaña a compradores y vendedores durante todo el ciclo. Para agentes y equipos."
+  },
+  "/en/industries/travel-agents": {
+    "title": "Travel Agent CRM: Capture Inquiries, Book More Trips | CAROS",
+    "description": "Respond to every inquiry fast, follow up on itineraries and bring past travelers back for their next trip. Built for travel advisors and agencies."
+  },
+  "/es/industries/travel-agents": {
+    "title": "CRM para agentes de viajes: más consultas y reservas | CAROS",
+    "description": "Responde rápido cada consulta, da seguimiento a itinerarios y recupera a viajeros anteriores para su próximo viaje. Para agencias de viajes."
+  },
+  "/en/industries/wellness-spas": {
+    "title": "Spa CRM for Booking Recovery and Memberships | CAROS"
+  },
+  "/es/industries/wellness-spas": {
+    "title": "CRM para spas: recupera reservas y retén miembros | CAROS"
+  },
+  "/en/industries/medical-practices": {
+    "title": "Medical Practice CRM for Patient Acquisition | CAROS"
+  },
+  "/es/industries/medical-practices": {
+    "title": "CRM para consultorios médicos y pacientes | CAROS",
+    "description": "Deja de perder pacientes en el buzón de voz. CAROS registra llamadas, reduce inasistencias y automatiza el seguimiento para consultorios y clínicas dentales."
+  },
+  "/en/industries/financial-services": {
+    "title": "Financial Advisor CRM for Prospects and Onboarding | CAROS"
+  },
+  "/es/industries/financial-services": {
+    "title": "CRM para asesores financieros | CAROS"
+  },
+  "/en/industries/insurance-brokerage": {
+    "title": "Insurance Broker CRM for Quotes and Renewals | CAROS"
+  },
+  "/es/industries/insurance-brokerage": {
+    "title": "CRM para corredores de seguros y renovaciones | CAROS",
+    "description": "Los prospectos de seguros se enfrían rápido. CAROS responde al instante, da seguimiento a las cotizaciones y protege tu cartera de renovaciones."
+  },
+  "/en/industries/religious-institutions": {
+    "title": "Church and Ministry Engagement Software | CAROS",
+    "description": "Welcome visitors, coordinate events and volunteers, keep members engaged and give leaders clear insight. For churches, mosques, synagogues and temples."
+  },
+  "/es/industries/religious-institutions": {
+    "title": "Software para iglesias y comunidades de fe | CAROS",
+    "description": "Recibe visitantes, coordina eventos y voluntarios, mantén a tus miembros activos y da a tus líderes una visión clara. Para toda tradición de fe."
+  },
+  "/en/industries/creators-influencers": {
+    "title": "Creator CRM: Own Your Audience and Build a Business | CAROS",
+    "description": "Turn followers into owned customer relationships with landing pages, offers, nurture campaigns, partnership pipelines and revenue reporting in one place."
+  },
+  "/es/industries/creators-influencers": {
+    "title": "CRM para creadores: tu audiencia, tu negocio | CAROS",
+    "description": "Convierte seguidores en clientes propios con páginas de destino, ofertas, campañas, alianzas e informes de ingresos en un solo lugar."
+  },
+  "/en/industries/nonprofits": {
+    "title": "Nonprofit CRM for Supporters and Volunteers | CAROS",
+    "description": "Coordinate supporters, volunteers, fundraising, programs and outreach in one place, so lean teams spend more time on the mission and less on admin."
+  },
+  "/es/industries/nonprofits": {
+    "title": "CRM para organizaciones sin fines de lucro | CAROS",
+    "description": "Coordina colaboradores, voluntarios, recaudación, programas y alcance en un solo lugar, para que tu equipo dedique más tiempo a la misión."
+  },
+  "/es/industries/law-firms": {
+    "title": "Software de admisión para firmas legales | CAROS",
+    "description": "Lleva a los clientes potenciales de la consulta a la contratación con una admisión consistente, seguimiento oportuno y reportes claros por fuente."
+  },
+  "/en/industries/car-dealerships": {
+    "title": "Car Dealership CRM: More Leads and Test Drives | CAROS"
+  },
+  "/es/industries/car-dealerships": {
+    "title": "CRM para concesionarios de autos | CAROS",
+    "description": "Capta el interés de compradores, agenda pruebas de manejo, da seguimiento más rápido y aumenta tus ventas. Para concesionarios de todo tamaño."
+  },
+  "/es/why-caros": {
+    "title": "Por qué elegir un sistema operativo de ingresos | CAROS",
+    "description": "Deja de pagar herramientas separadas. Descubre cómo un sistema conectado muestra de dónde viene cada dólar de tus ingresos."
+  },
+  "/en/compare": {
+    "title": "CAROS vs. Lead Response and Communication Tools",
+    "description": "How CAROS compares to LeadTruffle, CHIIRP, Hatch, Podium and Netic. An honest look at scope: lead response is one part of revenue operations."
+  },
+  "/es/compare": {
+    "title": "CAROS frente a herramientas de prospectos y comunicación",
+    "description": "Cómo se compara CAROS con LeadTruffle, CHIIRP, Hatch, Podium y Netic. Una mirada honesta al alcance: responder prospectos es solo una parte."
+  },
+  "/en/faq": {
+    "description": "CAROS works alongside the tools you already use, like ServiceTitan, Jobber, Housecall Pro, your CRM and Google Business Profile. See how it connects."
+  },
+  "/es/faq": {
+    "description": "CAROS funciona junto a las herramientas que ya usas, como ServiceTitan, Jobber, Housecall Pro, tu CRM y tu Perfil de Negocio de Google. Mira cómo se conecta."
+  },
+  "/en/free/plumbing-after-hours-revenue": {
+    "title": "After-Hours Revenue Worksheet for Plumbers (Free) | CAROS",
+    "description": "Estimate the revenue behind unanswered calls, pick a response workflow and measure what happens next. A free worksheet for plumbing owners."
+  },
+  "/en/free/real-estate-5-minute-rule": {
+    "description": "A repeatable first-response system for agents and brokers: an owner for every inquiry, useful replies, booked conversations and a scorecard."
+  },
+  "/en/free/roofing-storm-surge": {
+    "description": "A 72-hour plan for roofing owners to capture storm inquiries, book inspections your crew can deliver and keep estimates moving to a decision."
+  },
+  "/en/affiliates": {
+    "title": "Affiliate Program | CAROS"
+  },
+  "/es/affiliates": {
+    "title": "Programa de afiliados | CAROS"
+  },
+  "/es/about": {
+    "description": "CAROS nació para dar a los dueños de negocios locales la claridad de ingresos que las grandes empresas dan por sentada, con una experiencia sencilla."
+  },
+  "/en/revenue-audit": {
+    "description": "Your CAROS Revenue Audit found the signals. In the review, we add the business context public data can't see and find where revenue is being lost."
+  },
+  "/es/revenue-audit": {
+    "description": "Tu Auditoría de Ingresos CAROS encontró las señales. En la revisión sumamos el contexto que los datos públicos no ven y ubicamos dónde se pierden ingresos."
+  }
+}

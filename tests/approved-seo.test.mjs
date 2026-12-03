@@ -36,5 +36,5 @@ test('approved titles are absolute and share cards match without losing images o
 test('unlisted pages and other locales are unchanged',()=>{
  const apply=helper();const base={title:'Spanish title',description:'Descripción existente'}
  assert.equal(apply('/es/free/roofing-storm-surge',base).twitter,undefined,'retain inherited Twitter metadata when the page has no Twitter override')
- for(const path of ['/es/pricing','/es/industries/roofing','/en/free/roofing-storm-surge','/en/industries/electrical'])assert.equal(apply(path,base),base)
+ for(const path of ['/es/pricing','/fr/industries/roofing','/en/free/not-a-guide','/en/industries/not-a-trade'])assert.equal(apply(path,base),base)
 })
