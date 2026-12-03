@@ -285,7 +285,7 @@ export function SiteNav() {
           </div>
         </div>
         <a
-          href={INSIGHTS_URL}
+          href="https://demo.getcaros.com"
           target="_blank"
           rel="noopener noreferrer"
           onClick={() => setOpen(false)}
