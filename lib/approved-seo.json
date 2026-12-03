@@ -1,0 +1,33 @@
+{
+  "/en/industries/roofing": {
+    "title": "Roofing CRM for Storm Calls and Estimate Follow Up | CAROS",
+    "description": "Answer every storm call, book more inspections and follow up on every estimate. See which lead sources produce signed roofing jobs."
+  },
+  "/en/industries/hvac": {
+    "title": "HVAC CRM for Service Calls and Maintenance Plans | CAROS",
+    "description": "Answer every service call, book more tune ups, chase replacement quotes and renew maintenance agreements from one dashboard."
+  },
+  "/en/industries/plumbing": {
+    "title": "Plumbing CRM with Missed Call Text Back | CAROS",
+    "description": "Answer every emergency call, text back missed calls, book more service jobs and grow service agreements. Built for plumbers."
+  },
+  "/en/industries/law-firms": {
+    "title": "Legal Intake and Client Follow Up Software | CAROS",
+    "description": "Move prospective clients from inquiry to consultation to engagement with consistent intake, timely follow up and clear source reporting."
+  },
+  "/en/pricing": {
+    "title": "CAROS Pricing: Plans from $997 a Month | CAROS",
+    "description": "CAROS Core is $997 a month plus a $2,500 one time implementation. See Medical and Finance configurations and what every plan includes."
+  },
+  "/en/why-caros": {
+    "title": "Why CAROS: One System Instead of Five Tools | CAROS",
+    "description": "Stop paying for separate CRM, answering, booking and reporting tools. See how one connected system shows where every dollar of revenue comes from."
+  },
+  "/en/about": {
+    "title": "About CAROS: The Team Behind the Revenue OS | CAROS",
+    "description": "Who builds CAROS, why we started it and what we believe about revenue clarity for owner led businesses."
+  },
+  "/es/free/roofing-storm-surge": {
+    "title": "Guía gratis: plan de 72 horas tras una tormenta | CAROS"
+  }
+}
