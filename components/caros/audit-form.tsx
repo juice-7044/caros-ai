@@ -8,7 +8,7 @@ import { track } from "@/lib/analytics-client"
 import Link from "next/link"
 import { ArrowRight, Check, Loader2 } from "lucide-react"
 import { REVENUE_AUDIT, submitRevenueAudit } from "@/lib/revenue-audit-form"
-import { auditBookingUrlFor } from "@/lib/site"
+import { auditBookPageHref } from "@/lib/site"
 import { Sunburst } from "./sunburst"
 
 const fieldClass = "w-full rounded-lg border border-ink-border bg-ink px-4 py-3.5 text-ink-foreground outline-none transition-colors focus:border-gold"
@@ -16,7 +16,7 @@ const errorMessage = "We could not send your request. Please try again. Your inf
 
 export function AuditForm() {
   const { tr, locale, es } = useSpanish(catalog)
-  // Set once CAROS accepts the request: the calendar page the visitor is being sent to.
+  // Set once CAROS accepts the request: our booking page, where the visitor is being sent.
   const [bookingUrl, setBookingUrl] = useState<string | null>(null)
   const [submitting, setSubmitting] = useState(false)
   const [error, setError] = useState(false)
@@ -40,8 +40,9 @@ export function AuditForm() {
     try {
       await submitRevenueAudit(data)
       track("audit_complete", { location: "revenue_audit_form" })
-      const url = auditBookingUrlFor(
+      const url = auditBookPageHref(
         { name: String(data.get("name") ?? ""), email: String(data.get("email") ?? "") },
+        locale,
         window.location.search,
       )
       setBookingUrl(url)

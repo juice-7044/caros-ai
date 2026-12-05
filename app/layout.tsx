@@ -5,6 +5,7 @@ import Script from "next/script"
 import { getLocale, getTranslations } from "next-intl/server"
 import { Analytics } from "@vercel/analytics/next"
 import "./globals.css"
+import { BOOKING_PREFILL_SCRUB_SCRIPT } from "@/lib/site"
 
 const archivo = Archivo({
   subsets: ["latin"],
@@ -191,6 +192,8 @@ export default async function RootLayout({
       <body
         className={`${archivo.variable} ${instrumentSerif.variable} ${jetbrainsMono.variable} font-sans antialiased`}
       >
+        {/* Must stay first: takes name and email out of the booking page address before any tag reads it. */}
+        <script dangerouslySetInnerHTML={{ __html: BOOKING_PREFILL_SCRUB_SCRIPT }} />
         {/*
           Consent Mode v2: defaults are denied and must be set before GTM / gtag load. A stored choice (first-party
           cookie caros_consent, version 1) is replayed as an update immediately. The GTM <noscript> iframe and the

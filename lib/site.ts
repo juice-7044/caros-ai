@@ -46,16 +46,40 @@ export function bookingUrlFor(person: { name?: string; email?: string }, base: s
 
 const AUDIT_UTM_DEFAULTS = { utm_source: "getcaros", utm_medium: "website", utm_campaign: "revenue-audit-form" }
 
-// Where the Revenue Audit form sends someone next: the prefilled booking page, attributed with the visit's own
-// utm_source / utm_medium / utm_campaign (each falling back to the website default). No other page parameter is passed on.
-export function auditBookingUrlFor(person: { name?: string; email?: string }, pageSearch: string): string {
+// The visit's own utm_source / utm_medium / utm_campaign, each falling back to the website default.
+function auditUtmFor(pageSearch: string): Record<string, string> {
   const incoming = new URLSearchParams(pageSearch)
+  return Object.fromEntries(Object.entries(AUDIT_UTM_DEFAULTS).map(([key, fallback]) => [key, incoming.get(key)?.trim().slice(0, 100) || fallback]))
+}
+
+// The prefilled, attributed page on cal.com itself: the way through when the embedded calendar cannot load.
+// No other page parameter is passed on.
+export function auditBookingUrlFor(person: { name?: string; email?: string }, pageSearch: string): string {
   const url = new URL(bookingUrlFor(person))
-  for (const [key, fallback] of Object.entries(AUDIT_UTM_DEFAULTS)) {
-    url.searchParams.set(key, incoming.get(key)?.trim().slice(0, 100) || fallback)
-  }
+  for (const [key, value] of Object.entries(auditUtmFor(pageSearch))) url.searchParams.set(key, value)
   return url.toString()
 }
+
+// Our own booking page with the calendar embedded. Cal.com's free plan has no "Redirect on booking" setting, so the
+// page catches the booking itself.
+export const AUDIT_BOOK_PATH = "/revenue-audit/book"
+export const BOOKING_CAL_LINK = "caros-xpisne/revenue-audit"
+// The one place a visitor goes after booking. Never take this from the page address (open redirect).
+export const AFTER_BOOKING_URL = "https://free-revenue-audit.getcarosai.com/?booked=1"
+
+// What the embedded calendar is told: name and email when known, plus the three utm keys.
+export function bookingEmbedConfig(person: { name?: string; email?: string }, pageSearch: string): Record<string, string> {
+  return Object.fromEntries(new URL(auditBookingUrlFor(person, pageSearch)).searchParams)
+}
+
+// Where the Revenue Audit form sends someone next.
+export function auditBookPageHref(person: { name?: string; email?: string }, locale: string, pageSearch: string): string {
+  return `/${locale}${AUDIT_BOOK_PATH}?${new URLSearchParams(bookingEmbedConfig(person, pageSearch))}`
+}
+
+// Inline script for the root layout, ahead of every tag: on the booking page it keeps name and email for the calendar
+// and removes them from the address, so analytics and ad pixels never record them as part of the page URL.
+export const BOOKING_PREFILL_SCRUB_SCRIPT = `(function(){var l=window.location;if(!/^\\/(en|es)\\/revenue-audit\\/book\\/?$/.test(l.pathname))return;var q=new URLSearchParams(l.search),n=q.get("name"),e=q.get("email");if(n===null&&e===null)return;window.__carosBookingPrefill={name:n||"",email:e||""};q.delete("name");q.delete("email");var s=q.toString();window.history.replaceState(window.history.state,"",l.pathname+(s?"?"+s:"")+l.hash)})()`
 
 export const DIAGNOSTIC_HREF = "/diagnostic"
 export const DIAGNOSTIC_LABEL = "Free Diagnostic"
