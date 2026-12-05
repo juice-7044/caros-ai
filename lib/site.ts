@@ -44,6 +44,19 @@ export function bookingUrlFor(person: { name?: string; email?: string }, base: s
   return url.toString()
 }
 
+const AUDIT_UTM_DEFAULTS = { utm_source: "getcaros", utm_medium: "website", utm_campaign: "revenue-audit-form" }
+
+// Where the Revenue Audit form sends someone next: the prefilled booking page, attributed with the visit's own
+// utm_source / utm_medium / utm_campaign (each falling back to the website default). No other page parameter is passed on.
+export function auditBookingUrlFor(person: { name?: string; email?: string }, pageSearch: string): string {
+  const incoming = new URLSearchParams(pageSearch)
+  const url = new URL(bookingUrlFor(person))
+  for (const [key, fallback] of Object.entries(AUDIT_UTM_DEFAULTS)) {
+    url.searchParams.set(key, incoming.get(key)?.trim().slice(0, 100) || fallback)
+  }
+  return url.toString()
+}
+
 export const DIAGNOSTIC_HREF = "/diagnostic"
 export const DIAGNOSTIC_LABEL = "Free Diagnostic"
 

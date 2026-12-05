@@ -8,6 +8,7 @@ import { track } from "@/lib/analytics-client"
 import Link from "next/link"
 import { ArrowRight, Check, Loader2 } from "lucide-react"
 import { REVENUE_AUDIT, submitRevenueAudit } from "@/lib/revenue-audit-form"
+import { auditBookingUrlFor } from "@/lib/site"
 import { Sunburst } from "./sunburst"
 
 const fieldClass = "w-full rounded-lg border border-ink-border bg-ink px-4 py-3.5 text-ink-foreground outline-none transition-colors focus:border-gold"
@@ -15,7 +16,8 @@ const errorMessage = "We could not send your request. Please try again. Your inf
 
 export function AuditForm() {
   const { tr, locale, es } = useSpanish(catalog)
-  const [submitted, setSubmitted] = useState(false)
+  // Set once CAROS accepts the request: the calendar page the visitor is being sent to.
+  const [bookingUrl, setBookingUrl] = useState<string | null>(null)
   const [submitting, setSubmitting] = useState(false)
   const [error, setError] = useState(false)
   const started = useRef(false)
@@ -38,7 +40,12 @@ export function AuditForm() {
     try {
       await submitRevenueAudit(data)
       track("audit_complete", { location: "revenue_audit_form" })
-      setSubmitted(true)
+      const url = auditBookingUrlFor(
+        { name: String(data.get("name") ?? ""), email: String(data.get("email") ?? "") },
+        window.location.search,
+      )
+      setBookingUrl(url)
+      window.location.assign(url)
     } catch {
       // Leave all values in place and never imply success on a failed request.
       setError(true)
@@ -48,10 +55,11 @@ export function AuditForm() {
     }
   }
 
-  if (submitted) return (
+  if (bookingUrl) return (
     <div data-audit-success role="status" className="flex flex-col items-center rounded-2xl border border-ink-border bg-ink p-10 text-center lg:p-16">
       <span className="flex h-16 w-16 items-center justify-center rounded-full bg-gold/15 text-gold"><Check className="h-8 w-8" aria-hidden="true" /></span>
-      <h2 className="mt-8 text-balance text-3xl font-extrabold leading-tight tracking-tight text-ink-foreground">{tr("Thanks! We got it and someone from CAROS will be in touch.")}</h2>
+      <h2 className="mt-8 text-balance text-3xl font-extrabold leading-tight tracking-tight text-ink-foreground">{tr("Thanks! Taking you to the calendar to pick a time…")}</h2>
+      <a href={bookingUrl} className="mt-6 font-medium text-gold underline underline-offset-4">{tr("Open the booking calendar")}</a>
       <Sunburst className="mt-10 w-14 text-gold" />
     </div>
   )

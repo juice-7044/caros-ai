@@ -1,5 +1,21 @@
 # Native Revenue Audit consent review
 
+## Update, 4 Dec 2026: accepted submissions go to the booking calendar
+
+Ann's decision, superseding the 13 Nov rule that audit success stays in place and never redirects:
+
+> getcaros.com/en/revenue-audit: send to booking calendar after form submission, then after booking, redirect to the tool itself (https://free-revenue-audit.getcarosai.com).
+
+- Only after HTTP success with `ok: true`, and after `audit_complete` is tracked, the same tab goes to `https://cal.com/caros-xpisne/revenue-audit` with `name` and `email` prefilled.
+- The booking URL carries `utm_source`, `utm_medium` and `utm_campaign`. Each is forwarded from the page URL (trimmed, at most 100 characters); a missing or blank one falls back to `getcaros`, `website` and `revenue-audit-form`. No other page parameter is passed on.
+- While leaving, the panel reads “Thanks! Taking you to the calendar to pick a time…” with an “Open the booking calendar” link to the same URL, in case the redirect is blocked. It does not claim a booking.
+- Failed submissions behave as before: no redirect, values kept, error shown. The CAROS request body is unchanged.
+- The redirect to the tool after booking is a Cal.com event setting, not code in this repository, and was not configured or verified here.
+
+Verification for this update: `node --test tests/*.test.mjs` 118 passed and `npx tsc --noEmit` passed. `tests/native-audit.browser.mjs` was updated (mocked CAROS and Cal.com) but **not run**, and no production build was made: the build command was not approved in the authoring session. Run both before release.
+
+The sections below record the original release. Where they describe the in-place thanks, no calendar redirect or an unchanged route on success, this update replaces them.
+
 ## Scope and source
 
 Branch `fix/native-audit-sms-consent` was created from freshly fetched `origin/main` (`e74e366`). This replaces only the website AuditForm integration, its ordinary Spanish labels and relevant tests. No push, deployment, backend configuration write, database write, live submission or message was performed.
