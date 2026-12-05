@@ -1,5 +1,35 @@
 # Native Revenue Audit consent review
 
+## Update, 4 Dec 2026: accepted submissions go to the booking calendar
+
+Ann's decision, superseding the 13 Nov rule that audit success stays in place and never redirects:
+
+> getcaros.com/en/revenue-audit: send to booking calendar after form submission, then after booking, redirect to the tool itself (https://free-revenue-audit.getcarosai.com).
+
+- Only after HTTP success with `ok: true`, and after `audit_complete` is tracked, the same tab goes to `https://cal.com/caros-xpisne/revenue-audit` with `name` and `email` prefilled.
+- The booking URL carries `utm_source`, `utm_medium` and `utm_campaign`. Each is forwarded from the page URL (trimmed, at most 100 characters); a missing or blank one falls back to `getcaros`, `website` and `revenue-audit-form`. No other page parameter is passed on.
+- While leaving, the panel reads “Thanks! Taking you to the calendar to pick a time…” with an “Open the booking calendar” link to the same URL, in case the redirect is blocked. It does not claim a booking.
+- Failed submissions behave as before: no redirect, values kept, error shown. The CAROS request body is unchanged.
+- The redirect to the tool after booking is a Cal.com event setting, not code in this repository, and was not configured or verified here.
+
+Verification for this update: `node --test tests/*.test.mjs` 118 passed and `npx tsc --noEmit` passed. `tests/native-audit.browser.mjs` was updated (mocked CAROS and Cal.com) but **not run**, and no production build was made: the build command was not approved in the authoring session. Run both before release.
+
+### Same day, revised: our own booking page (Cal.com free plan)
+
+Cal.com is on the free plan, where the event's “Redirect on booking” setting is unavailable. The site therefore catches the booking itself. This replaces the first, third and fifth bullets above and the verification paragraph.
+
+- After an accepted submission the same tab goes to `/{locale}/revenue-audit/book` with `name`, `email` and the three `utm_*` values (same forwarding and defaults as above).
+- That page embeds `caros-xpisne/revenue-audit` with Cal.com's vanilla loader (`https://app.cal.com/embed/embed.js`, no npm dependency) and passes `name`, `email` and `utm_*` in the embed config.
+- On the embed's `bookingSuccessfulV2` event the page shows “You're booked. Taking you to your free Revenue Audit…” and goes to the fixed `AFTER_BOOKING_URL`, `https://free-revenue-audit.getcarosai.com/?booked=1`. No query parameter (`redirect`, `next`, `from` or any other) changes the destination.
+- If the embed script errors, has not loaded after 15 seconds, or reports `linkFailed`, the page shows a plain link to the prefilled cal.com page. A booking made through that link is not redirected back.
+- An inline script, first in the root layout, removes `name` and `email` from the booking page's address before GTM, gtag, the Meta Pixel or Vercel Analytics can record the URL. They still appear in the request for the page (server access logs). Reloading the page loses the prefill.
+- The page is `noindex, nofollow` and is not in the sitemap.
+- CSP: `https://app.cal.com` added to `script-src` and `connect-src`; `https://app.cal.com` and `https://cal.com` to `frame-src`. The list was not checked against the real `embed.js`, which tests replace with a fake.
+
+Verification: `node --test tests/*.test.mjs` 124 passed, `npx tsc --noEmit` passed, `node scripts/validate-locales.mjs` passed, `next build --webpack` succeeded, and an HTTP check of the local production server confirmed status 200, `noindex`, the CSP directives and script order for EN and ES. `tests/native-audit.browser.mjs` was rewritten for this flow but **not run** (the command was not approved in the authoring session). Run it before release, then make one authorized test booking to confirm the real embed loads under this CSP, prefills and redirects.
+
+The sections below record the original release. Where they describe the in-place thanks, no calendar redirect or an unchanged route on success, this update replaces them.
+
 ## Scope and source
 
 Branch `fix/native-audit-sms-consent` was created from freshly fetched `origin/main` (`e74e366`). This replaces only the website AuditForm integration, its ordinary Spanish labels and relevant tests. No push, deployment, backend configuration write, database write, live submission or message was performed.
