@@ -13,6 +13,11 @@ Base: `1c991bc` (includes the Revenue Audit booking-calendar release). Productio
 - Independent check: 9 rendered cases at 320/768/1440 plus 8 metadata tests passed. Full route check follows final integration.
 - **Conflict retained:** two held Spanish guides duplicate EN titles and one description; changing held copy requires a separate decision, so uniqueness is not falsely claimed site-wide.
 
+## 03 — Motion cadence and reduced motion
+- Added measured RAF budgets to the orb, pricing scene and Why CAROS loop: sustained sub-24fps samples settle to static rather than pretending a duration is an FPS guarantee. Orb density adapts without replacing its identity.
+- Added centralized timing tokens and a complete reduced-motion rule, including static reveal content. Cadence/idle-reset unit tests and320/768/1440 snapshots verify behavior.
+- **Limit:** production-build headless/software rendering was slow. The new static fallback handles it; compositor FPS on every real customer device cannot be guaranteed. Development measurements are not used as production proof.
+
 ## Limits and preserved decisions
 - Native Spanish review and untranslated Spanish guide bodies remain prior outstanding work; this polish does not change their copy meaning or release held SEO work.
 - FPS depends on the rendering device. Animation duration is not frame rate; only measured cadence can support an FPS claim.

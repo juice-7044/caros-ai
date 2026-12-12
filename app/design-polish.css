@@ -1,0 +1,12 @@
+/* Numbered polish rules extend, not replace, the existing CAROS system. */
+:root {
+  --motion-fast: 150ms;
+  --motion-ui: 300ms;
+  --motion-reveal: 800ms;
+  --ease-ui: cubic-bezier(.22,1,.36,1);
+}
+/* 03: zero motion is an accessibility choice, not a slow animation. */
+@media (prefers-reduced-motion:reduce) {
+  *,*::before,*::after { animation:none!important; transition:none!important; scroll-behavior:auto!important; }
+  .reveal { opacity:1!important; transform:none!important; }
+}

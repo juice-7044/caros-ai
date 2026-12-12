@@ -1,4 +1,5 @@
 "use client"
+import { createMotionBudget } from "@/lib/motion-budget"
 
 import { useSpanish } from "@/lib/use-spanish"
 import catalog from "@/messages/full/specialist-pages.es.json"
@@ -180,7 +181,9 @@ function ConnectionDiagram() {
   useEffect(() => {
     if (!entered || reduced) return
     let raf = 0, last = performance.now(), wavePhase = 0, nodePhase = 0
+    const budget = createMotionBudget()
     const frame = (now: number) => {
+      if (budget.sample(now)) return
       const dt = Math.min((now - last) / 1000, 0.05); last = now
       const boost = now < boostUntil.current ? 1.6 : 1
       wavePhase += dt * 0.07 * boost

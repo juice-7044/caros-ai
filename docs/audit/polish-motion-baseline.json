@@ -1,0 +1,29 @@
+[
+  {
+    "width": 320,
+    "orbPaints": 4,
+    "elapsedMs": 7465,
+    "orbFps": 0.535833891493637,
+    "rafFps": 0.535833891493637,
+    "p95FrameMs": 6300.799999999999,
+    "hardwareNote": "Local headless Chrome, not a guarantee for every customer device"
+  },
+  {
+    "width": 768,
+    "orbPaints": 5,
+    "elapsedMs": 4610.5,
+    "orbFps": 1.0844810758052272,
+    "rafFps": 1.0844810758052272,
+    "p95FrameMs": 3615.6000000000004,
+    "hardwareNote": "Local headless Chrome, not a guarantee for every customer device"
+  },
+  {
+    "width": 1440,
+    "orbPaints": 2,
+    "elapsedMs": 3333.0999999940395,
+    "orbFps": 0.6000420029412789,
+    "rafFps": 0.6000420029412789,
+    "p95FrameMs": 1649.3999999999996,
+    "hardwareNote": "Local headless Chrome, not a guarantee for every customer device"
+  }
+]
