@@ -41,6 +41,10 @@ Base: `1c991bc` (includes the Revenue Audit booking-calendar release). Productio
 - Closed menu is inert; top navigation stays above its overlay. Idle widget launcher is temporarily hidden while the menu is open, eliminating the confirmed CTA obstruction without interrupting active calls.
 - Three-width screenshots plus explicit320/768 center-hit/open-close checks in both locales; nav destinations/copy untouched.
 
+## 09 — Navigation highlights
+- Desktop active/hover underline now extends past both label edges via a token and scales from center. It no longer animates width from the left, so the indicator does not jump sideways between items.
+- Existing industry dropdown rows already highlight the full padded row. Desktop1440 verified; mobile/tablet navigation retains its layout.
+
 ## Limits and preserved decisions
 - Native Spanish review and untranslated Spanish guide bodies remain prior outstanding work; this polish does not change their copy meaning or release held SEO work.
 - FPS depends on the rendering device. Animation duration is not frame rate; only measured cadence can support an FPS claim.

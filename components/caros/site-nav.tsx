@@ -144,7 +144,7 @@ export function SiteNav() {
                     className="group relative text-sm text-foreground/70 transition-colors duration-300 hover:text-foreground"
                   >
                     {navLabels[link.href] ?? t(link.labelKey)}
-                    <span className="absolute -bottom-1 left-0 h-px w-0 bg-gold transition-all duration-300 group-hover:w-full" />
+                    <span className="nav-indicator absolute -bottom-1 h-px origin-center scale-x-0 bg-gold transition-transform duration-300 group-hover:scale-x-100" />
                   </a>
                 )
               }
@@ -161,8 +161,8 @@ export function SiteNav() {
                   {navLabels[link.href] ?? t(link.labelKey)}
                   <span
                     className={cn(
-                      "absolute -bottom-1 left-0 h-px bg-gold transition-all duration-300",
-                      active ? "w-full" : "w-0 group-hover:w-full",
+                      "nav-indicator absolute -bottom-1 h-px origin-center bg-gold transition-transform duration-300",
+                      active ? "scale-x-100" : "scale-x-0 group-hover:scale-x-100",
                     )}
                   />
                 </Link>

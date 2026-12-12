@@ -1,0 +1,15 @@
+{
+  "item": "09",
+  "widths": [
+    320,
+    768,
+    1440
+  ],
+  "paths": [
+    "/en/pricing",
+    "/es/about"
+  ],
+  "cases": 6,
+  "overflow": [],
+  "note": "Rendered snapshots at each numbered step, not universal accessibility/FPS certification."
+}
