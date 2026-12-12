@@ -15,7 +15,7 @@ export function RouteChrome({ children, reviewOnly = false }: { children: ReactN
   return (
     <>
       {!isThankYou && <SiteNav />}
-      <main className="min-h-screen overflow-x-hidden">{children}</main>
+      <main className="min-h-screen overflow-x-clip">{children}</main>
       {!isThankYou && <SiteFooter />}
       {!isThankYou && !reviewOnly && <ChatWidget />}
       <BackToTop />

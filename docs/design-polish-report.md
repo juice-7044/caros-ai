@@ -55,6 +55,11 @@ Base: `1c991bc` (includes the Revenue Audit booking-calendar release). Productio
 - Added a tokenized `:focus-visible` ring and offset to links, buttons, form controls, summaries, ARIA controls and custom tabbable cards/items; dark sections use the champagne ring.
 - Keyboard test: 162 Tab focus stops across home, Spanish revenue audit and pricing at320/768/1440. Zero hidden or ringless focus stops.
 
+## 12 — Horizontal overflow
+- Root and main now use `overflow-x: clip` instead of a scroll-container `hidden` main, so accidental overflow cannot create sideways scrolling and sticky pricing UI keeps working. Text uses safe word breaking; media, code and tables are bounded with local code scroll.
+- Unclipped-element audit: 33 cases (11 route/locale combinations including compare tables, legal, FAQ, forms and pricing) at320/768/1440. Zero visible content beyond either viewport edge.
+- Kept intentional negative offsets on clipped decorative layers (hero orb/grid, pricing art and protected italic glyphs) and the desktop-only industries dropdown width; the audit proves they do not escape the viewport. Removing them would change composition without fixing an overflow.
+
 ## Limits and preserved decisions
 - Native Spanish review and untranslated Spanish guide bodies remain prior outstanding work; this polish does not change their copy meaning or release held SEO work.
 - FPS depends on the rendering device. Animation duration is not frame rate; only measured cadence can support an FPS claim.

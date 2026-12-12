@@ -40,3 +40,10 @@ html:has(header [aria-controls=caros-mobile-menu][aria-expanded=true]) [data-car
 }
 .bg-ink :where(a[href],button,input,select,textarea,summary):focus-visible,
 .pricing-studio :where(a[href],button,select,summary):focus-visible { outline-color:var(--gold-champagne)!important; }
+/* 12: clip accidental document overflow without breaking sticky UI; content wraps or scrolls locally. */
+html,body { overflow-x:clip; max-inline-size:100%; }
+body { overflow-wrap:break-word; }
+:where(main,footer) :where(p,li,dd,dt,td,th,a,h1,h2,h3,h4,label) { overflow-wrap:break-word; }
+:where(pre,code) { max-inline-size:100%; overflow-x:auto; }
+:where(main,footer) table { max-inline-size:100%; }
+:where(main,footer) :where(img,video,canvas,svg,iframe) { max-inline-size:100%; }
