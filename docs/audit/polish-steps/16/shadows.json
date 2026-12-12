@@ -1,0 +1,77 @@
+[
+  {
+    "path": "/en",
+    "width": 320,
+    "bad": []
+  },
+  {
+    "path": "/en/pricing",
+    "width": 320,
+    "bad": []
+  },
+  {
+    "path": "/en/industries/car-dealerships",
+    "width": 320,
+    "bad": []
+  },
+  {
+    "path": "/es/revenue-audit",
+    "width": 320,
+    "bad": []
+  },
+  {
+    "path": "/en/why-caros",
+    "width": 320,
+    "bad": []
+  },
+  {
+    "path": "/en",
+    "width": 768,
+    "bad": []
+  },
+  {
+    "path": "/en/pricing",
+    "width": 768,
+    "bad": []
+  },
+  {
+    "path": "/en/industries/car-dealerships",
+    "width": 768,
+    "bad": []
+  },
+  {
+    "path": "/es/revenue-audit",
+    "width": 768,
+    "bad": []
+  },
+  {
+    "path": "/en/why-caros",
+    "width": 768,
+    "bad": []
+  },
+  {
+    "path": "/en",
+    "width": 1440,
+    "bad": []
+  },
+  {
+    "path": "/en/pricing",
+    "width": 1440,
+    "bad": []
+  },
+  {
+    "path": "/en/industries/car-dealerships",
+    "width": 1440,
+    "bad": []
+  },
+  {
+    "path": "/es/revenue-audit",
+    "width": 1440,
+    "bad": []
+  },
+  {
+    "path": "/en/why-caros",
+    "width": 1440,
+    "bad": []
+  }
+]

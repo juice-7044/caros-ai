@@ -14,6 +14,10 @@
   --focus-ring-width: .1875rem;
   --focus-ring-offset: .1875rem;
   --small-text-weight: 500;
+  /* 16: shadows take the hue of the surface beneath, never neutral black/grey. */
+  --shadow-neutral: color-mix(in oklab,var(--neutral-950) 18%,transparent);
+  --shadow-gold: color-mix(in oklab,var(--gold-dark) 45%,transparent);
+  --shadow-teal: color-mix(in oklab,oklch(.22 .02 215) 70%,transparent);
   --neutral-0: oklch(1 0 var(--neutral-hue));
   --neutral-50: oklch(.98 .004 var(--neutral-hue));
   --neutral-100: oklch(.96 .006 var(--neutral-hue));
@@ -28,6 +32,15 @@
   --neutral-950: oklch(.145 .004 var(--neutral-hue));
 }
 @theme inline {
+  --color-shadow-neutral:var(--shadow-neutral); --color-shadow-gold:var(--shadow-gold); --color-shadow-teal:var(--shadow-teal);
+  /* Tailwind's default shadow scale, same geometry/alpha, re-hued from black to the CAROS neutral. */
+  --shadow-2xs: 0 1px oklch(.145 .004 85 / .05);
+  --shadow-xs: 0 1px 2px 0 oklch(.145 .004 85 / .05);
+  --shadow-sm: 0 1px 3px 0 oklch(.145 .004 85 / .1), 0 1px 2px -1px oklch(.145 .004 85 / .1);
+  --shadow-md: 0 4px 6px -1px oklch(.145 .004 85 / .1), 0 2px 4px -2px oklch(.145 .004 85 / .1);
+  --shadow-lg: 0 10px 15px -3px oklch(.145 .004 85 / .1), 0 4px 6px -4px oklch(.145 .004 85 / .1);
+  --shadow-xl: 0 20px 25px -5px oklch(.145 .004 85 / .1), 0 8px 10px -6px oklch(.145 .004 85 / .1);
+  --shadow-2xl: 0 25px 50px -12px oklch(.145 .004 85 / .25);
   --color-gray-50:var(--neutral-50); --color-gray-100:var(--neutral-100); --color-gray-200:var(--neutral-200); --color-gray-300:var(--neutral-300); --color-gray-400:var(--neutral-400); --color-gray-500:var(--neutral-500); --color-gray-600:var(--neutral-600); --color-gray-700:var(--neutral-700); --color-gray-800:var(--neutral-800); --color-gray-900:var(--neutral-900); --color-gray-950:var(--neutral-950);
   --color-slate-50:var(--neutral-50); --color-slate-100:var(--neutral-100); --color-slate-200:var(--neutral-200); --color-slate-300:var(--neutral-300); --color-slate-400:var(--neutral-400); --color-slate-500:var(--neutral-500); --color-slate-600:var(--neutral-600); --color-slate-700:var(--neutral-700); --color-slate-800:var(--neutral-800); --color-slate-900:var(--neutral-900); --color-slate-950:var(--neutral-950);
   --color-zinc-50:var(--neutral-50); --color-zinc-100:var(--neutral-100); --color-zinc-200:var(--neutral-200); --color-zinc-300:var(--neutral-300); --color-zinc-400:var(--neutral-400); --color-zinc-500:var(--neutral-500); --color-zinc-600:var(--neutral-600); --color-zinc-700:var(--neutral-700); --color-zinc-800:var(--neutral-800); --color-zinc-900:var(--neutral-900); --color-zinc-950:var(--neutral-950);

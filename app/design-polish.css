@@ -58,3 +58,4 @@ html,body { overflow-x:clip; max-inline-size:100%; }
 /* 14: alerts carry an icon, words and heavier type, so colour is never the only signal. */
 .status-alert { display:flex; align-items:flex-start; gap:.5rem; font-weight:700; }
 .status-alert svg { margin-block-start:.15em; }
+/* 16: default shadows are re-based on the site neutral hue in polish-tokens.css (@theme). */

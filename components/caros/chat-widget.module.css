@@ -29,11 +29,11 @@
   border: 1px solid #c9a2278a;
   border-radius: 50px;
   color: var(--voice-text);
-  box-shadow: 0 12px 40px #0005, inset 0 1px 0 #fff1;
+  box-shadow: 0 12px 40px color-mix(in oklab,#10110f 70%,transparent), inset 0 1px 0 #fff1;
   backdrop-filter: blur(16px);
   transition: border-color .2s ease, transform .2s ease, box-shadow .2s ease;
 }
-.launcher:hover { transform: translateY(-3px); border-color: var(--voice-cream); box-shadow: 0 16px 44px #0007; }
+.launcher:hover { transform: translateY(-3px); border-color: var(--voice-cream); box-shadow: 0 16px 44px color-mix(in oklab,#10110f 85%,transparent); }
 .launcherHidden { visibility: hidden; pointer-events: none; }
 .launcherOrb { position: relative; flex: 0 0 64px; width: 64px; height: 64px; overflow: hidden; }
 .launcherOrb > div { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%) scale(.82); }
@@ -43,7 +43,7 @@
 .launcherArrow { color: var(--voice-gold); flex-shrink: 0; }
 .launcherCompact { width: 76px; height: 76px; padding: 5px; gap: 0; justify-content: center; border-radius: 50%; animation: compact-enter .2s ease-out; }
 .launcherCompact .launcherCopy, .launcherCompact .launcherArrow { display: none; }
-.compactLabel { position: absolute; right: calc(100% + 10px); top: 50%; transform: translateY(-50%); padding: 9px 13px; border: 1px solid #c9a22766; border-radius: 999px; background: #10110f; color: var(--voice-text); font-size: 13px; font-weight: 600; white-space: nowrap; box-shadow: 0 4px 16px #0003; }
+.compactLabel { position: absolute; right: calc(100% + 10px); top: 50%; transform: translateY(-50%); padding: 9px 13px; border: 1px solid #c9a22766; border-radius: 999px; background: #10110f; color: var(--voice-text); font-size: 13px; font-weight: 600; white-space: nowrap; box-shadow: 0 4px 16px color-mix(in oklab,#10110f 45%,transparent); }
 .compactIndicator { position: absolute; right: 5px; bottom: 5px; width: 12px; height: 12px; border: 2px solid #10110f; border-radius: 50%; background: #b5da9f; box-shadow: 0 0 0 1px #b5da9f55; }
 .readyDot, .liveDot { display: inline-block; flex: 0 0 5px; width: 5px; height: 5px; border-radius: 50%; background: var(--voice-gold); }
 .liveDot { background: #b5da9f; box-shadow: 0 0 0 3px #b5da9f12; }
@@ -60,7 +60,7 @@
   border: 1px solid #c9a22766;
   border-radius: 22px;
   background: radial-gradient(ellipse at 50% 44%, #c9a2270b, transparent 55%), #10110f;
-  box-shadow: 0 28px 90px #0008, inset 0 1px 0 #fff1;
+  box-shadow: 0 28px 90px color-mix(in oklab,#10110f 90%,transparent), inset 0 1px 0 #fff1;
   isolation: isolate;
   animation: voice-enter .25s ease-out both;
   scrollbar-width: thin;

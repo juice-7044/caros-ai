@@ -77,6 +77,12 @@ Base: `1c991bc` (includes the Revenue Audit booking-calendar release). Productio
 - Replaced every native viewport-height unit: route shell and thank-you page now use `min-h-svh`; Why CAROS stage uses `86svh`; shared toast and drawer limits use dynamic `dvh`. The homepage hero already used `min(100svh, 56rem)` and was kept.
 - Source search finds no `vh`, `h-screen`, `min-h-screen` or `max-h-screen` left in app/component code. Rendered at320/768/1440.
 
+## 16 — Tinted shadows
+- Tailwind's default shadow scale (`shadow-2xs` … `shadow-2xl`) is redefined in `app/polish-tokens.css` with identical geometry and alpha, but coloured from the CAROS neutral hue (oklch hue 85) instead of pure black.
+- Coloured surfaces get their own tint tokens: gold hotspot dots use `shadow-shadow-gold`; the teal dealership dashboard card uses `shadow-shadow-teal`; the dark voice/chat widget shadows mix from its own #10110f surface; the consent banner uses `--shadow-neutral`.
+- Existing gold glows (pricing featured card, Why CAROS hub/popover) were already gold-tinted and were kept.
+- Audit: 15 route/width cases (home, pricing, dealerships, Spanish audit, Why CAROS at320/768/1440) — zero visible pure-black/grey shadows.
+
 ## Limits and preserved decisions
 - Native Spanish review and untranslated Spanish guide bodies remain prior outstanding work; this polish does not change their copy meaning or release held SEO work.
 - FPS depends on the rendering device. Animation duration is not frame rate; only measured cadence can support an FPS claim.
