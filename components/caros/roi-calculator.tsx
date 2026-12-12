@@ -44,7 +44,7 @@ function Field({
           step={step}
           value={Number.isFinite(value) ? value : ""}
           onChange={(e) => onChange(Number.parseFloat(e.target.value))}
-          className="h-14 w-full bg-transparent text-2xl font-bold text-ink-foreground outline-none [appearance:textfield] [&::-webkit-inner-spin-button]:appearance-none [&::-webkit-outer-spin-button]:appearance-none"
+          className="h-14 w-full bg-transparent text-2xl font-bold text-ink-foreground [appearance:textfield] [&::-webkit-inner-spin-button]:appearance-none [&::-webkit-outer-spin-button]:appearance-none"
         />
         {suffix ? <span className="ml-1 text-lg text-ink-muted">{suffix}</span> : null}
       </div>

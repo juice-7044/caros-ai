@@ -1,4 +1,5 @@
-'use client';
+"use client"
+import { createMotionBudget } from "@/lib/motion-budget"
 
 import { useEffect, useRef } from 'react';
 import * as THREE from 'three';
@@ -86,6 +87,7 @@ export default function PricingScene(props: PricingSceneProps) {
     const ground = new THREE.Mesh(groundGeometry,groundMaterial);ground.rotation.x=-Math.PI/2;ground.position.y=-1.65;scene.add(ground);
     const ray = new THREE.Raycaster(), pointer = new THREE.Vector2(), aim = new THREE.Vector3();
     const motion = matchMedia('(prefers-reduced-motion: reduce)');
+    const budget = createMotionBudget();
     let raf=0, previous=0, elapsed=0, progress=1, visible=true, lost=false, disposed=false, inside=false, active=false, ready=false, dragX:number|null=null, yaw=0;
     let touch=false, reported=false;
     const release = () => { inside=false;active=false;dragX=null;reported=false; };
@@ -109,7 +111,8 @@ export default function PricingScene(props: PricingSceneProps) {
       const dt=Math.min(.04,previous?(now-previous)/1000:.016);previous=now;
       elapsed+=dt;uniforms.clock.value=elapsed;
       changeSelection();
-      const staticMotion=motion.matches;
+      const staticMotion=motion.matches||budget.sample(now);
+      container!.dataset.motionQuality=budget.limited?'static-low-fps':'animated';
       pivot.rotation.y=THREE.MathUtils.damp(pivot.rotation.y,-.19+yaw,10,dt);
       scene.updateMatrixWorld(true);
       if(inside && !staticMotion && progress>=1){
@@ -141,7 +144,7 @@ export default function PricingScene(props: PricingSceneProps) {
       container!.dataset.frames=String(Number(container!.dataset.frames||0)+1);
       renderer.render(scene,camera);
       if(!ready){ready=true;latest.current.onReady?.();}
-      if(!staticMotion && (progress<1||inside||uniforms.amount.value>0||Math.abs(pivot.rotation.y+.19-yaw)>.001))schedule();
+      if(!staticMotion && (progress<1||inside||uniforms.amount.value>0||Math.abs(pivot.rotation.y+.19-yaw)>.001))schedule();else budget.reset();
     }
     function pointerEvent(e:PointerEvent){
       const r=canvas.getBoundingClientRect();if(!r.width||!r.height)return;

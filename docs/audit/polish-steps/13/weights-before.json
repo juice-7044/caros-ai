@@ -1,0 +1,5390 @@
+[
+  {
+    "path": "/en",
+    "width": 320,
+    "count": 39,
+    "offenders": [
+      {
+        "tag": "A",
+        "cls": "text-sm text-foreground/60 transition-colors hover:text-gold min-h-11 flex items-center",
+        "size": 14,
+        "weight": 400,
+        "text": "Startups & Founders",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "A",
+        "cls": "text-sm text-foreground/60 transition-colors hover:text-gold",
+        "size": 14,
+        "weight": 400,
+        "text": "Coaching & Professional Services",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "SPAN",
+        "cls": "",
+        "size": 14,
+        "weight": 400,
+        "text": "Español",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "SPAN",
+        "cls": "mb-6 inline-flex items-center gap-3 font-mono text-[0.7rem] uppercase tracking-[0.18em] text-muted-foreground sm:text-sm",
+        "size": 11.2,
+        "weight": 400,
+        "text": "Customer Acquisition & Revenue Operating",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "font-mono text-xs uppercase tracking-[0.14em] text-muted-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "Illustrative annual hiring cost",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-2 text-xs leading-relaxed text-muted-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "Illustrative only. Excludes benefits, pa",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-1 text-xs leading-relaxed text-muted-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "Salary figures illustrate hypothetical h",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-1 text-sm leading-relaxed text-muted-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "Managing campaigns, social engagement, m",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-3 text-xs leading-relaxed text-muted-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "These positions are illustrative example",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "text-center font-mono text-[11px] uppercase tracking-[0.14em] text-muted-foreground",
+        "size": 11,
+        "weight": 400,
+        "text": "One dashboard",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-3 font-mono text-xs uppercase tracking-[0.14em] text-gold",
+        "size": 12,
+        "weight": 400,
+        "text": "ONE DASHBOARD. ONE UNIFIED REVENUE OPERA",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-2 text-sm leading-relaxed text-muted-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "Marketing, sales, customer communication",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "text-muted-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "Select a marker to see what that area sh",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "FIGCAPTION",
+        "cls": "border-t border-border px-5 py-3 font-mono text-xs uppercase tracking-[0.14em] text-muted-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "CAROS Command Center · demo workspace wi",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "LI",
+        "cls": "rounded-full border border-ink-border px-4 py-1.5 text-sm text-ink-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "How many subscriptions?",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "SPAN",
+        "cls": "flex min-h-14 items-center gap-2 rounded-lg border bg-ink px-2.5 py-2 text-xs leading-tight text-ink-foreground border-d",
+        "size": 12,
+        "weight": 400,
+        "text": "AI receptionist",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "LI",
+        "cls": "flex items-start gap-2 text-sm",
+        "size": 14,
+        "weight": 400,
+        "text": "Multiple subscriptions",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "SPAN",
+        "cls": "flex min-h-14 items-center gap-2 rounded-lg border bg-ink px-2.5 py-2 text-xs leading-tight text-ink-foreground border-i",
+        "size": 12,
+        "weight": 400,
+        "text": "AI receptionist",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-6 max-w-3xl text-sm text-ink-muted",
+        "size": 14,
+        "weight": 400,
+        "text": "CAROS does not replace every specialized",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-1 text-xs text-muted-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "For context only. Not used in the math.",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "DD",
+        "cls": "text-xs text-muted-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "Subscriptions × monthly cost × 12",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "SPAN",
+        "cls": "",
+        "size": 12,
+        "weight": 400,
+        "text": "Software",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "text-sm leading-relaxed text-muted-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "Explore how consolidating workflows and ",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "text-xs leading-relaxed text-muted-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "Not a savings or ROI figure. CAROS may i",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "SPAN",
+        "cls": "mt-1 block text-sm leading-relaxed text-muted-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "Campaigns, audience engagement and marke",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-4 border-t border-border pt-4 text-sm leading-relaxed text-muted-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "Draft, approve and schedule posts to con",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "SPAN",
+        "cls": "font-mono text-xs text-gold",
+        "size": 12,
+        "weight": 400,
+        "text": "01",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-1 text-sm text-ink-muted",
+        "size": 14,
+        "weight": 400,
+        "text": "Marketing & social",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-4 inline-flex items-center gap-1.5 text-xs text-ink-muted",
+        "size": 12,
+        "weight": 400,
+        "text": "AI-powered",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-8 max-w-2xl text-sm text-ink-muted",
+        "size": 14,
+        "weight": 400,
+        "text": "A comprehensive operating system, not a ",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "LI",
+        "cls": "rounded-full border border-border bg-background px-3 py-1 text-sm text-foreground/80",
+        "size": 14,
+        "weight": 400,
+        "text": "Website",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "SPAN",
+        "cls": "block text-sm text-ink-muted",
+        "size": 14,
+        "weight": 400,
+        "text": "Estimate revenue at risk from missed cal",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-4 text-sm leading-relaxed text-ink-muted",
+        "size": 14,
+        "weight": 400,
+        "text": "Based on your missed calls and close rat",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-3 max-w-xl text-xs leading-relaxed text-ink-muted",
+        "size": 12,
+        "weight": 400,
+        "text": "We do not sell customer or business data",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-6 text-sm leading-relaxed text-muted-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "CAROS. We do the most, so you can do mor",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "A",
+        "cls": "transition-colors hover:text-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "+1 (631) 906-7956",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "A",
+        "cls": "group inline-flex items-center gap-1 text-sm text-muted-foreground transition-colors hover:text-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "What's Included",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "text-xs text-muted-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "© 2026 CAROS. All rights reserved.",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "text-xs text-muted-foreground underline underline-offset-4 transition-colors hover:text-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "Cookie settings",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      }
+    ]
+  },
+  {
+    "path": "/es",
+    "width": 320,
+    "count": 39,
+    "offenders": [
+      {
+        "tag": "A",
+        "cls": "text-sm text-foreground/60 transition-colors hover:text-gold min-h-11 flex items-center",
+        "size": 14,
+        "weight": 400,
+        "text": "Startups y fundadores",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "A",
+        "cls": "text-sm text-foreground/60 transition-colors hover:text-gold",
+        "size": 14,
+        "weight": 400,
+        "text": "Coaching y servicios profesionales",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "SPAN",
+        "cls": "",
+        "size": 14,
+        "weight": 400,
+        "text": "English",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "SPAN",
+        "cls": "mb-6 inline-flex items-center gap-3 font-mono text-[0.7rem] uppercase tracking-[0.18em] text-muted-foreground sm:text-sm",
+        "size": 11.2,
+        "weight": 400,
+        "text": "Sistema operativo de adquisición de clie",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "font-mono text-xs uppercase tracking-[0.14em] text-muted-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "Costo anual ilustrativo de contratación",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-2 text-xs leading-relaxed text-muted-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "Solo ilustrativo. No incluye beneficios,",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-1 text-xs leading-relaxed text-muted-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "Los salarios ilustran costos de contrata",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-1 text-sm leading-relaxed text-muted-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "Gestiona campañas, interacción en redes ",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-3 text-xs leading-relaxed text-muted-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "Estos puestos son ejemplos ilustrativos,",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "text-center font-mono text-[11px] uppercase tracking-[0.14em] text-muted-foreground",
+        "size": 11,
+        "weight": 400,
+        "text": "Un solo panel",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-3 font-mono text-xs uppercase tracking-[0.14em] text-gold",
+        "size": 12,
+        "weight": 400,
+        "text": "UN SOLO PANEL. UN SOLO SISTEMA OPERATIVO",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-2 text-sm leading-relaxed text-muted-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "Marketing, ventas, comunicación con clie",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "text-muted-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "Selecciona un marcador para ver qué mues",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "FIGCAPTION",
+        "cls": "border-t border-border px-5 py-3 font-mono text-xs uppercase tracking-[0.14em] text-muted-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "Centro de Comando de CAROS · espacio de ",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "LI",
+        "cls": "rounded-full border border-ink-border px-4 py-1.5 text-sm text-ink-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "¿Cuántas suscripciones?",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "SPAN",
+        "cls": "flex min-h-14 items-center gap-2 rounded-lg border bg-ink px-2.5 py-2 text-xs leading-tight text-ink-foreground border-d",
+        "size": 12,
+        "weight": 400,
+        "text": "Recepcionista con IA",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "LI",
+        "cls": "flex items-start gap-2 text-sm",
+        "size": 14,
+        "weight": 400,
+        "text": "Múltiples suscripciones",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "SPAN",
+        "cls": "flex min-h-14 items-center gap-2 rounded-lg border bg-ink px-2.5 py-2 text-xs leading-tight text-ink-foreground border-i",
+        "size": 12,
+        "weight": 400,
+        "text": "Recepcionista con IA",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-6 max-w-3xl text-sm text-ink-muted",
+        "size": 14,
+        "weight": 400,
+        "text": "CAROS no reemplaza todas las plataformas",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-1 text-xs text-muted-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "Solo como contexto. No se usa en el cálc",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "DD",
+        "cls": "text-xs text-muted-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "Suscripciones × costo mensual × 12",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "SPAN",
+        "cls": "",
+        "size": 12,
+        "weight": 400,
+        "text": "Software",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "text-sm leading-relaxed text-muted-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "Explora cómo consolidar flujos de trabaj",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "text-xs leading-relaxed text-muted-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "No es una cifra de ahorro ni de retorno ",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "SPAN",
+        "cls": "mt-1 block text-sm leading-relaxed text-muted-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "Campañas, interacción con la audiencia y",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-4 border-t border-border pt-4 text-sm leading-relaxed text-muted-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "Redacta, aprueba y programa publicacione",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "SPAN",
+        "cls": "font-mono text-xs text-gold",
+        "size": 12,
+        "weight": 400,
+        "text": "01",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-1 text-sm text-ink-muted",
+        "size": 14,
+        "weight": 400,
+        "text": "Marketing y redes",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-4 inline-flex items-center gap-1.5 text-xs text-ink-muted",
+        "size": 12,
+        "weight": 400,
+        "text": "Con IA",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-8 max-w-2xl text-sm text-ink-muted",
+        "size": 14,
+        "weight": 400,
+        "text": "Un sistema operativo integral, no un con",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "LI",
+        "cls": "rounded-full border border-border bg-background px-3 py-1 text-sm text-foreground/80",
+        "size": 14,
+        "weight": 400,
+        "text": "Sitio web",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "SPAN",
+        "cls": "block text-sm text-ink-muted",
+        "size": 14,
+        "weight": 400,
+        "text": "Estima los ingresos en riesgo por llamad",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-4 text-sm leading-relaxed text-ink-muted",
+        "size": 14,
+        "weight": 400,
+        "text": "Según tus llamadas perdidas y tu tasa de",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-3 max-w-xl text-xs leading-relaxed text-ink-muted",
+        "size": 12,
+        "weight": 400,
+        "text": "No vendemos datos de clientes ni de empr",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-6 text-sm leading-relaxed text-muted-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "CAROS. Hacemos lo más, para que puedas h",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "A",
+        "cls": "transition-colors hover:text-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "+1 (631) 906-7956",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "A",
+        "cls": "group inline-flex items-center gap-1 text-sm text-muted-foreground transition-colors hover:text-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "Qué incluye",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "text-xs text-muted-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "© 2026 CAROS. Todos los derechos reserva",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "text-xs text-muted-foreground underline underline-offset-4 transition-colors hover:text-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "Configuración de cookies",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      }
+    ]
+  },
+  {
+    "path": "/en/pricing",
+    "width": 320,
+    "count": 40,
+    "offenders": [
+      {
+        "tag": "A",
+        "cls": "text-sm text-foreground/60 transition-colors hover:text-gold min-h-11 flex items-center",
+        "size": 14,
+        "weight": 400,
+        "text": "Startups & Founders",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "A",
+        "cls": "text-sm text-foreground/60 transition-colors hover:text-gold",
+        "size": 14,
+        "weight": 400,
+        "text": "Coaching & Professional Services",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "SPAN",
+        "cls": "",
+        "size": 14,
+        "weight": 400,
+        "text": "Español",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "pricing-eyebrow",
+        "size": 11,
+        "weight": 400,
+        "text": "CAROS / THE CONNECTED BUSINESS",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "pricing-intro",
+        "size": 14,
+        "weight": 400,
+        "text": "Marketing, sales, communication and oper",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "pricing-audience",
+        "size": 11,
+        "weight": 400,
+        "text": "Built for service businesses, startups a",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "size": 11,
+        "weight": 400,
+        "text": "Explore CAROS for startups",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "LABEL",
+        "cls": "pricing-eyebrow",
+        "size": 11,
+        "weight": 400,
+        "text": "Your configuration",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "pricing-small",
+        "size": 12,
+        "weight": 400,
+        "text": "Monthly service",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "pricing-small pricing-implementation",
+        "size": 12,
+        "weight": 400,
+        "text": "Implementation",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "pricing-qualifier",
+        "size": 10,
+        "weight": 400,
+        "text": "One flat monthly fee for your selected c",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "A",
+        "cls": "pricing-terms-link",
+        "size": 11,
+        "weight": 400,
+        "text": "Compare all configurations & terms",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "SPAN",
+        "cls": "",
+        "size": 11,
+        "weight": 400,
+        "text": "Included capabilities, not add-ons",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "",
+        "size": 12,
+        "weight": 400,
+        "text": "Lightweight view · every capability is s",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "",
+        "size": 12,
+        "weight": 400,
+        "text": "Enable 3D experience",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "pricing-hint",
+        "size": 11,
+        "weight": 400,
+        "text": "Lightweight view · every capability is s",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "pricing-stage-value",
+        "size": 13,
+        "weight": 400,
+        "text": "Stop connecting the dots by hand. Coordi",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "",
+        "size": 14,
+        "weight": 400,
+        "text": "Choose a capability to see its role in t",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "",
+        "size": 15,
+        "weight": 400,
+        "text": "Stop connecting the dots by hand. Coordi",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "pricing-qualifier",
+        "size": 12,
+        "weight": 400,
+        "text": "Capabilities depend on agreed setup, ena",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "SUMMARY",
+        "cls": "",
+        "size": 15,
+        "weight": 400,
+        "text": "Included capabilities, not add-ons",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "DT",
+        "cls": "",
+        "size": 13,
+        "weight": 400,
+        "text": "Everything together",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "DD",
+        "cls": "",
+        "size": 13,
+        "weight": 400,
+        "text": "Stop connecting the dots by hand. Coordi",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "font-mono text-xs uppercase tracking-[0.14em] text-muted-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "Illustrative annual hiring cost",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-2 text-xs leading-relaxed text-muted-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "Illustrative only. Excludes benefits, pa",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-1 text-xs leading-relaxed text-muted-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "Salary figures illustrate hypothetical h",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-1 text-xs text-muted-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "For context only. Not used in the math.",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "DD",
+        "cls": "text-xs text-muted-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "Subscriptions × monthly cost × 12",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "SPAN",
+        "cls": "",
+        "size": 12,
+        "weight": 400,
+        "text": "Software",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "text-sm leading-relaxed text-muted-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "Explore how consolidating workflows and ",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "text-xs leading-relaxed text-muted-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "Not a savings or ROI figure. CAROS may i",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-4 text-sm leading-relaxed text-ink-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "A connected revenue operating system for",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-4 text-sm leading-relaxed text-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "CAROS Medical is deployed in a HIPAA-foc",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-10 border border-ink-border p-5 text-sm leading-relaxed text-ink-muted",
+        "size": 14,
+        "weight": 400,
+        "text": "Finance pricing is based on firm size, r",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-5 text-sm leading-relaxed text-ink-muted",
+        "size": 14,
+        "weight": 400,
+        "text": "Compliance Notice: CAROS can be configur",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-6 text-sm leading-relaxed text-muted-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "CAROS. We do the most, so you can do mor",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "A",
+        "cls": "transition-colors hover:text-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "+1 (631) 906-7956",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "A",
+        "cls": "group inline-flex items-center gap-1 text-sm text-muted-foreground transition-colors hover:text-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "What's Included",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "text-xs text-muted-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "© 2026 CAROS. All rights reserved.",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "text-xs text-muted-foreground underline underline-offset-4 transition-colors hover:text-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "Cookie settings",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      }
+    ]
+  },
+  {
+    "path": "/es/revenue-audit",
+    "width": 320,
+    "count": 13,
+    "offenders": [
+      {
+        "tag": "A",
+        "cls": "text-sm text-foreground/60 transition-colors hover:text-gold min-h-11 flex items-center",
+        "size": 14,
+        "weight": 400,
+        "text": "Startups y fundadores",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "A",
+        "cls": "text-sm text-foreground/60 transition-colors hover:text-gold",
+        "size": 14,
+        "weight": 400,
+        "text": "Coaching y servicios profesionales",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "SPAN",
+        "cls": "",
+        "size": 14,
+        "weight": 400,
+        "text": "English",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-2 text-xs leading-relaxed text-ink-muted",
+        "size": 12,
+        "weight": 400,
+        "text": "Solo preferencias de contacto; esto no a",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "LABEL",
+        "cls": "cursor-pointer text-xs leading-relaxed text-ink-muted",
+        "size": 12,
+        "weight": 400,
+        "text": "I consent to receive non-marketing text ",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-3 text-xs leading-relaxed text-ink-muted",
+        "size": 12,
+        "weight": 400,
+        "text": "El consentimiento para SMS se muestra en",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-4 text-center text-sm text-ink-muted",
+        "size": 14,
+        "weight": 400,
+        "text": "Sin costo. Sin compromiso. Solo una visi",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-5 text-sm text-ink-muted",
+        "size": 14,
+        "weight": 400,
+        "text": "Ven con preguntas. Sal con claridad sobr",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-6 text-sm leading-relaxed text-muted-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "CAROS. Hacemos lo más, para que puedas h",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "A",
+        "cls": "transition-colors hover:text-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "+1 (631) 906-7956",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "A",
+        "cls": "group inline-flex items-center gap-1 text-sm text-muted-foreground transition-colors hover:text-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "Qué incluye",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "text-xs text-muted-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "© 2026 CAROS. Todos los derechos reserva",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "text-xs text-muted-foreground underline underline-offset-4 transition-colors hover:text-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "Configuración de cookies",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      }
+    ]
+  },
+  {
+    "path": "/es/industries/startups",
+    "width": 320,
+    "count": 10,
+    "offenders": [
+      {
+        "tag": "A",
+        "cls": "text-sm text-foreground/60 transition-colors hover:text-gold min-h-11 flex items-center",
+        "size": 14,
+        "weight": 400,
+        "text": "Startups y fundadores",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "A",
+        "cls": "text-sm text-foreground/60 transition-colors hover:text-gold",
+        "size": 14,
+        "weight": 400,
+        "text": "Coaching y servicios profesionales",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "SPAN",
+        "cls": "",
+        "size": 14,
+        "weight": 400,
+        "text": "English",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "LI",
+        "cls": "rounded-full border border-border px-4 py-2 text-sm",
+        "size": 14,
+        "weight": 400,
+        "text": "Etapa inicial",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "SPAN",
+        "cls": "font-mono text-sm text-gold",
+        "size": 14,
+        "weight": 400,
+        "text": "01",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-6 text-sm leading-relaxed text-muted-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "CAROS. Hacemos lo más, para que puedas h",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "A",
+        "cls": "transition-colors hover:text-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "+1 (631) 906-7956",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "A",
+        "cls": "group inline-flex items-center gap-1 text-sm text-muted-foreground transition-colors hover:text-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "Qué incluye",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "text-xs text-muted-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "© 2026 CAROS. Todos los derechos reserva",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "text-xs text-muted-foreground underline underline-offset-4 transition-colors hover:text-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "Configuración de cookies",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      }
+    ]
+  },
+  {
+    "path": "/en/industries/roofing",
+    "width": 320,
+    "count": 17,
+    "offenders": [
+      {
+        "tag": "A",
+        "cls": "text-sm text-foreground/60 transition-colors hover:text-gold min-h-11 flex items-center",
+        "size": 14,
+        "weight": 400,
+        "text": "Startups & Founders",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "A",
+        "cls": "text-sm text-foreground/60 transition-colors hover:text-gold",
+        "size": 14,
+        "weight": 400,
+        "text": "Coaching & Professional Services",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "SPAN",
+        "cls": "",
+        "size": 14,
+        "weight": 400,
+        "text": "Español",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "SPAN",
+        "cls": "flex items-center gap-x-3",
+        "size": 11,
+        "weight": 400,
+        "text": "Storm Response",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "SPAN",
+        "cls": "text-gold/60",
+        "size": 11,
+        "weight": 400,
+        "text": "·",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "font-mono text-[10px] uppercase tracking-[0.2em] text-muted-foreground",
+        "size": 10,
+        "weight": 400,
+        "text": "Case file 01",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "SPAN",
+        "cls": "font-mono text-[11px] uppercase tracking-[0.14em]",
+        "size": 11,
+        "weight": 400,
+        "text": "Outcome",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "font-mono text-[11px] uppercase tracking-[0.14em] text-gold",
+        "size": 11,
+        "weight": 400,
+        "text": "Where CAROS keeps roofing revenue moving",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "SPAN",
+        "cls": "text-sm leading-relaxed text-muted-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "Storm-response call capture",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-2 text-sm text-ink-muted",
+        "size": 14,
+        "weight": 400,
+        "text": "Storm Calls",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "font-mono text-[11px] uppercase tracking-[0.14em] text-ink-muted",
+        "size": 11,
+        "weight": 400,
+        "text": "Questions CAROS answers for you",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "text-sm leading-relaxed text-ink-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "Which ad campaigns actually produce sign",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-6 text-sm leading-relaxed text-muted-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "CAROS. We do the most, so you can do mor",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "A",
+        "cls": "transition-colors hover:text-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "+1 (631) 906-7956",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "A",
+        "cls": "group inline-flex items-center gap-1 text-sm text-muted-foreground transition-colors hover:text-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "What's Included",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "text-xs text-muted-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "© 2026 CAROS. All rights reserved.",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "text-xs text-muted-foreground underline underline-offset-4 transition-colors hover:text-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "Cookie settings",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      }
+    ]
+  },
+  {
+    "path": "/en/faq",
+    "width": 320,
+    "count": 8,
+    "offenders": [
+      {
+        "tag": "A",
+        "cls": "text-sm text-foreground/60 transition-colors hover:text-gold min-h-11 flex items-center",
+        "size": 14,
+        "weight": 400,
+        "text": "Startups & Founders",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "A",
+        "cls": "text-sm text-foreground/60 transition-colors hover:text-gold",
+        "size": 14,
+        "weight": 400,
+        "text": "Coaching & Professional Services",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "SPAN",
+        "cls": "",
+        "size": 14,
+        "weight": 400,
+        "text": "Español",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-6 text-sm leading-relaxed text-muted-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "CAROS. We do the most, so you can do mor",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "A",
+        "cls": "transition-colors hover:text-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "+1 (631) 906-7956",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "A",
+        "cls": "group inline-flex items-center gap-1 text-sm text-muted-foreground transition-colors hover:text-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "What's Included",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "text-xs text-muted-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "© 2026 CAROS. All rights reserved.",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "text-xs text-muted-foreground underline underline-offset-4 transition-colors hover:text-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "Cookie settings",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      }
+    ]
+  },
+  {
+    "path": "/es/privacy",
+    "width": 320,
+    "count": 10,
+    "offenders": [
+      {
+        "tag": "A",
+        "cls": "text-sm text-foreground/60 transition-colors hover:text-gold min-h-11 flex items-center",
+        "size": 14,
+        "weight": 400,
+        "text": "Startups y fundadores",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "A",
+        "cls": "text-sm text-foreground/60 transition-colors hover:text-gold",
+        "size": 14,
+        "weight": 400,
+        "text": "Coaching y servicios profesionales",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "SPAN",
+        "cls": "",
+        "size": 14,
+        "weight": 400,
+        "text": "English",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "font-mono text-xs uppercase tracking-[0.16em] text-muted-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "Última actualización:",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "text-sm leading-relaxed text-muted-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "Este documento se proporciona con fines ",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-6 text-sm leading-relaxed text-muted-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "CAROS. Hacemos lo más, para que puedas h",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "A",
+        "cls": "transition-colors hover:text-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "+1 (631) 906-7956",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "A",
+        "cls": "group inline-flex items-center gap-1 text-sm text-muted-foreground transition-colors hover:text-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "Qué incluye",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "text-xs text-muted-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "© 2026 CAROS. Todos los derechos reserva",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "text-xs text-muted-foreground underline underline-offset-4 transition-colors hover:text-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "Configuración de cookies",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      }
+    ]
+  },
+  {
+    "path": "/en/resources",
+    "width": 320,
+    "count": 9,
+    "offenders": [
+      {
+        "tag": "A",
+        "cls": "text-sm text-foreground/60 transition-colors hover:text-gold min-h-11 flex items-center",
+        "size": 14,
+        "weight": 400,
+        "text": "Startups & Founders",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "A",
+        "cls": "text-sm text-foreground/60 transition-colors hover:text-gold",
+        "size": 14,
+        "weight": 400,
+        "text": "Coaching & Professional Services",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "SPAN",
+        "cls": "",
+        "size": 14,
+        "weight": 400,
+        "text": "Español",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "SPAN",
+        "cls": "rounded-full border border-gold/40 px-3 py-1 font-mono text-[10px] uppercase tracking-widest text-gold",
+        "size": 10,
+        "weight": 400,
+        "text": "Coming Soon",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-6 text-sm leading-relaxed text-muted-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "CAROS. We do the most, so you can do mor",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "A",
+        "cls": "transition-colors hover:text-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "+1 (631) 906-7956",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "A",
+        "cls": "group inline-flex items-center gap-1 text-sm text-muted-foreground transition-colors hover:text-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "What's Included",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "text-xs text-muted-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "© 2026 CAROS. All rights reserved.",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "text-xs text-muted-foreground underline underline-offset-4 transition-colors hover:text-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "Cookie settings",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      }
+    ]
+  },
+  {
+    "path": "/en/compare",
+    "width": 320,
+    "count": 10,
+    "offenders": [
+      {
+        "tag": "A",
+        "cls": "text-sm text-foreground/60 transition-colors hover:text-gold min-h-11 flex items-center",
+        "size": 14,
+        "weight": 400,
+        "text": "Startups & Founders",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "A",
+        "cls": "text-sm text-foreground/60 transition-colors hover:text-gold",
+        "size": 14,
+        "weight": 400,
+        "text": "Coaching & Professional Services",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "SPAN",
+        "cls": "",
+        "size": 14,
+        "weight": 400,
+        "text": "Español",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "SPAN",
+        "cls": "text-sm text-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "clearly offered as a core capability",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-6 max-w-3xl text-pretty text-sm leading-relaxed text-muted-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "Features and product offerings change. T",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-6 text-sm leading-relaxed text-muted-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "CAROS. We do the most, so you can do mor",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "A",
+        "cls": "transition-colors hover:text-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "+1 (631) 906-7956",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "A",
+        "cls": "group inline-flex items-center gap-1 text-sm text-muted-foreground transition-colors hover:text-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "What's Included",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "text-xs text-muted-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "© 2026 CAROS. All rights reserved.",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "text-xs text-muted-foreground underline underline-offset-4 transition-colors hover:text-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "Cookie settings",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      }
+    ]
+  },
+  {
+    "path": "/es/whats-included",
+    "width": 320,
+    "count": 10,
+    "offenders": [
+      {
+        "tag": "A",
+        "cls": "text-sm text-foreground/60 transition-colors hover:text-gold min-h-11 flex items-center",
+        "size": 14,
+        "weight": 400,
+        "text": "Startups y fundadores",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "A",
+        "cls": "text-sm text-foreground/60 transition-colors hover:text-gold",
+        "size": 14,
+        "weight": 400,
+        "text": "Coaching y servicios profesionales",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "SPAN",
+        "cls": "",
+        "size": 14,
+        "weight": 400,
+        "text": "English",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-4 text-sm leading-relaxed text-ink-muted",
+        "size": 14,
+        "weight": 400,
+        "text": "Captura clientes potenciales desde los l",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "LI",
+        "cls": "flex items-start gap-2 text-sm text-ink-foreground/80",
+        "size": 14,
+        "weight": 400,
+        "text": "Captación de clientes potenciales en Goo",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-6 text-sm leading-relaxed text-muted-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "CAROS. Hacemos lo más, para que puedas h",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "A",
+        "cls": "transition-colors hover:text-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "+1 (631) 906-7956",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "A",
+        "cls": "group inline-flex items-center gap-1 text-sm text-muted-foreground transition-colors hover:text-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "Qué incluye",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "text-xs text-muted-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "© 2026 CAROS. Todos los derechos reserva",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "text-xs text-muted-foreground underline underline-offset-4 transition-colors hover:text-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "Configuración de cookies",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      }
+    ]
+  },
+  {
+    "path": "/en/about",
+    "width": 320,
+    "count": 8,
+    "offenders": [
+      {
+        "tag": "A",
+        "cls": "text-sm text-foreground/60 transition-colors hover:text-gold min-h-11 flex items-center",
+        "size": 14,
+        "weight": 400,
+        "text": "Startups & Founders",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "A",
+        "cls": "text-sm text-foreground/60 transition-colors hover:text-gold",
+        "size": 14,
+        "weight": 400,
+        "text": "Coaching & Professional Services",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "SPAN",
+        "cls": "",
+        "size": 14,
+        "weight": 400,
+        "text": "Español",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-6 text-sm leading-relaxed text-muted-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "CAROS. We do the most, so you can do mor",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "A",
+        "cls": "transition-colors hover:text-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "+1 (631) 906-7956",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "A",
+        "cls": "group inline-flex items-center gap-1 text-sm text-muted-foreground transition-colors hover:text-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "What's Included",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "text-xs text-muted-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "© 2026 CAROS. All rights reserved.",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "text-xs text-muted-foreground underline underline-offset-4 transition-colors hover:text-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "Cookie settings",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      }
+    ]
+  },
+  {
+    "path": "/en",
+    "width": 768,
+    "count": 39,
+    "offenders": [
+      {
+        "tag": "A",
+        "cls": "text-sm text-foreground/60 transition-colors hover:text-gold min-h-11 flex items-center",
+        "size": 14,
+        "weight": 400,
+        "text": "Startups & Founders",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "A",
+        "cls": "text-sm text-foreground/60 transition-colors hover:text-gold",
+        "size": 14,
+        "weight": 400,
+        "text": "Coaching & Professional Services",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "SPAN",
+        "cls": "",
+        "size": 14,
+        "weight": 400,
+        "text": "Español",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "SPAN",
+        "cls": "mb-6 inline-flex items-center gap-3 font-mono text-[0.7rem] uppercase tracking-[0.18em] text-muted-foreground sm:text-sm",
+        "size": 14,
+        "weight": 400,
+        "text": "Customer Acquisition & Revenue Operating",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "font-mono text-xs uppercase tracking-[0.14em] text-muted-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "Illustrative annual hiring cost",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-2 text-xs leading-relaxed text-muted-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "Illustrative only. Excludes benefits, pa",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-1 text-xs leading-relaxed text-muted-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "Salary figures illustrate hypothetical h",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-1 text-sm leading-relaxed text-muted-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "Managing campaigns, social engagement, m",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-3 text-xs leading-relaxed text-muted-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "These positions are illustrative example",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "text-center font-mono text-[11px] uppercase tracking-[0.14em] text-muted-foreground",
+        "size": 11,
+        "weight": 400,
+        "text": "One dashboard",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-3 font-mono text-xs uppercase tracking-[0.14em] text-gold",
+        "size": 12,
+        "weight": 400,
+        "text": "ONE DASHBOARD. ONE UNIFIED REVENUE OPERA",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-2 text-sm leading-relaxed text-muted-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "Marketing, sales, customer communication",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "text-muted-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "Select a marker to see what that area sh",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "FIGCAPTION",
+        "cls": "border-t border-border px-5 py-3 font-mono text-xs uppercase tracking-[0.14em] text-muted-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "CAROS Command Center · demo workspace wi",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "LI",
+        "cls": "rounded-full border border-ink-border px-4 py-1.5 text-sm text-ink-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "How many subscriptions?",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "SPAN",
+        "cls": "flex min-h-14 items-center gap-2 rounded-lg border bg-ink px-2.5 py-2 text-xs leading-tight text-ink-foreground border-d",
+        "size": 12,
+        "weight": 400,
+        "text": "AI receptionist",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "LI",
+        "cls": "flex items-start gap-2 text-sm",
+        "size": 14,
+        "weight": 400,
+        "text": "Multiple subscriptions",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "SPAN",
+        "cls": "flex min-h-14 items-center gap-2 rounded-lg border bg-ink px-2.5 py-2 text-xs leading-tight text-ink-foreground border-i",
+        "size": 12,
+        "weight": 400,
+        "text": "AI receptionist",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-6 max-w-3xl text-sm text-ink-muted",
+        "size": 14,
+        "weight": 400,
+        "text": "CAROS does not replace every specialized",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-1 text-xs text-muted-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "For context only. Not used in the math.",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "DD",
+        "cls": "text-xs text-muted-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "Subscriptions × monthly cost × 12",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "SPAN",
+        "cls": "",
+        "size": 12,
+        "weight": 400,
+        "text": "Software",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "text-sm leading-relaxed text-muted-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "Explore how consolidating workflows and ",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "text-xs leading-relaxed text-muted-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "Not a savings or ROI figure. CAROS may i",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "SPAN",
+        "cls": "mt-1 block text-sm leading-relaxed text-muted-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "Campaigns, audience engagement and marke",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-4 border-t border-border pt-4 text-sm leading-relaxed text-muted-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "Draft, approve and schedule posts to con",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "SPAN",
+        "cls": "font-mono text-xs text-gold",
+        "size": 12,
+        "weight": 400,
+        "text": "01",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-1 text-sm text-ink-muted",
+        "size": 14,
+        "weight": 400,
+        "text": "Marketing & social",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-4 inline-flex items-center gap-1.5 text-xs text-ink-muted",
+        "size": 12,
+        "weight": 400,
+        "text": "AI-powered",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-8 max-w-2xl text-sm text-ink-muted",
+        "size": 14,
+        "weight": 400,
+        "text": "A comprehensive operating system, not a ",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "LI",
+        "cls": "rounded-full border border-border bg-background px-3 py-1 text-sm text-foreground/80",
+        "size": 14,
+        "weight": 400,
+        "text": "Website",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "SPAN",
+        "cls": "block text-sm text-ink-muted",
+        "size": 14,
+        "weight": 400,
+        "text": "Estimate revenue at risk from missed cal",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-4 text-sm leading-relaxed text-ink-muted",
+        "size": 14,
+        "weight": 400,
+        "text": "Based on your missed calls and close rat",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-3 max-w-xl text-xs leading-relaxed text-ink-muted",
+        "size": 12,
+        "weight": 400,
+        "text": "We do not sell customer or business data",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-6 text-sm leading-relaxed text-muted-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "CAROS. We do the most, so you can do mor",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "A",
+        "cls": "transition-colors hover:text-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "+1 (631) 906-7956",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "A",
+        "cls": "group inline-flex items-center gap-1 text-sm text-muted-foreground transition-colors hover:text-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "What's Included",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "text-xs text-muted-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "© 2026 CAROS. All rights reserved.",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "text-xs text-muted-foreground underline underline-offset-4 transition-colors hover:text-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "Cookie settings",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      }
+    ]
+  },
+  {
+    "path": "/es",
+    "width": 768,
+    "count": 39,
+    "offenders": [
+      {
+        "tag": "A",
+        "cls": "text-sm text-foreground/60 transition-colors hover:text-gold min-h-11 flex items-center",
+        "size": 14,
+        "weight": 400,
+        "text": "Startups y fundadores",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "A",
+        "cls": "text-sm text-foreground/60 transition-colors hover:text-gold",
+        "size": 14,
+        "weight": 400,
+        "text": "Coaching y servicios profesionales",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "SPAN",
+        "cls": "",
+        "size": 14,
+        "weight": 400,
+        "text": "English",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "SPAN",
+        "cls": "mb-6 inline-flex items-center gap-3 font-mono text-[0.7rem] uppercase tracking-[0.18em] text-muted-foreground sm:text-sm",
+        "size": 14,
+        "weight": 400,
+        "text": "Sistema operativo de adquisición de clie",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "font-mono text-xs uppercase tracking-[0.14em] text-muted-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "Costo anual ilustrativo de contratación",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-2 text-xs leading-relaxed text-muted-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "Solo ilustrativo. No incluye beneficios,",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-1 text-xs leading-relaxed text-muted-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "Los salarios ilustran costos de contrata",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-1 text-sm leading-relaxed text-muted-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "Gestiona campañas, interacción en redes ",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-3 text-xs leading-relaxed text-muted-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "Estos puestos son ejemplos ilustrativos,",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "text-center font-mono text-[11px] uppercase tracking-[0.14em] text-muted-foreground",
+        "size": 11,
+        "weight": 400,
+        "text": "Un solo panel",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-3 font-mono text-xs uppercase tracking-[0.14em] text-gold",
+        "size": 12,
+        "weight": 400,
+        "text": "UN SOLO PANEL. UN SOLO SISTEMA OPERATIVO",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-2 text-sm leading-relaxed text-muted-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "Marketing, ventas, comunicación con clie",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "text-muted-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "Selecciona un marcador para ver qué mues",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "FIGCAPTION",
+        "cls": "border-t border-border px-5 py-3 font-mono text-xs uppercase tracking-[0.14em] text-muted-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "Centro de Comando de CAROS · espacio de ",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "LI",
+        "cls": "rounded-full border border-ink-border px-4 py-1.5 text-sm text-ink-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "¿Cuántas suscripciones?",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "SPAN",
+        "cls": "flex min-h-14 items-center gap-2 rounded-lg border bg-ink px-2.5 py-2 text-xs leading-tight text-ink-foreground border-d",
+        "size": 12,
+        "weight": 400,
+        "text": "Recepcionista con IA",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "LI",
+        "cls": "flex items-start gap-2 text-sm",
+        "size": 14,
+        "weight": 400,
+        "text": "Múltiples suscripciones",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "SPAN",
+        "cls": "flex min-h-14 items-center gap-2 rounded-lg border bg-ink px-2.5 py-2 text-xs leading-tight text-ink-foreground border-i",
+        "size": 12,
+        "weight": 400,
+        "text": "Recepcionista con IA",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-6 max-w-3xl text-sm text-ink-muted",
+        "size": 14,
+        "weight": 400,
+        "text": "CAROS no reemplaza todas las plataformas",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-1 text-xs text-muted-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "Solo como contexto. No se usa en el cálc",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "DD",
+        "cls": "text-xs text-muted-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "Suscripciones × costo mensual × 12",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "SPAN",
+        "cls": "",
+        "size": 12,
+        "weight": 400,
+        "text": "Software",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "text-sm leading-relaxed text-muted-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "Explora cómo consolidar flujos de trabaj",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "text-xs leading-relaxed text-muted-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "No es una cifra de ahorro ni de retorno ",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "SPAN",
+        "cls": "mt-1 block text-sm leading-relaxed text-muted-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "Campañas, interacción con la audiencia y",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-4 border-t border-border pt-4 text-sm leading-relaxed text-muted-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "Redacta, aprueba y programa publicacione",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "SPAN",
+        "cls": "font-mono text-xs text-gold",
+        "size": 12,
+        "weight": 400,
+        "text": "01",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-1 text-sm text-ink-muted",
+        "size": 14,
+        "weight": 400,
+        "text": "Marketing y redes",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-4 inline-flex items-center gap-1.5 text-xs text-ink-muted",
+        "size": 12,
+        "weight": 400,
+        "text": "Con IA",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-8 max-w-2xl text-sm text-ink-muted",
+        "size": 14,
+        "weight": 400,
+        "text": "Un sistema operativo integral, no un con",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "LI",
+        "cls": "rounded-full border border-border bg-background px-3 py-1 text-sm text-foreground/80",
+        "size": 14,
+        "weight": 400,
+        "text": "Sitio web",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "SPAN",
+        "cls": "block text-sm text-ink-muted",
+        "size": 14,
+        "weight": 400,
+        "text": "Estima los ingresos en riesgo por llamad",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-4 text-sm leading-relaxed text-ink-muted",
+        "size": 14,
+        "weight": 400,
+        "text": "Según tus llamadas perdidas y tu tasa de",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-3 max-w-xl text-xs leading-relaxed text-ink-muted",
+        "size": 12,
+        "weight": 400,
+        "text": "No vendemos datos de clientes ni de empr",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-6 text-sm leading-relaxed text-muted-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "CAROS. Hacemos lo más, para que puedas h",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "A",
+        "cls": "transition-colors hover:text-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "+1 (631) 906-7956",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "A",
+        "cls": "group inline-flex items-center gap-1 text-sm text-muted-foreground transition-colors hover:text-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "Qué incluye",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "text-xs text-muted-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "© 2026 CAROS. Todos los derechos reserva",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "text-xs text-muted-foreground underline underline-offset-4 transition-colors hover:text-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "Configuración de cookies",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      }
+    ]
+  },
+  {
+    "path": "/en/pricing",
+    "width": 768,
+    "count": 39,
+    "offenders": [
+      {
+        "tag": "A",
+        "cls": "text-sm text-foreground/60 transition-colors hover:text-gold min-h-11 flex items-center",
+        "size": 14,
+        "weight": 400,
+        "text": "Startups & Founders",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "A",
+        "cls": "text-sm text-foreground/60 transition-colors hover:text-gold",
+        "size": 14,
+        "weight": 400,
+        "text": "Coaching & Professional Services",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "SPAN",
+        "cls": "",
+        "size": 14,
+        "weight": 400,
+        "text": "Español",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "pricing-eyebrow",
+        "size": 11,
+        "weight": 400,
+        "text": "CAROS / THE CONNECTED BUSINESS",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "pricing-audience",
+        "size": 13,
+        "weight": 400,
+        "text": "Built for service businesses, startups a",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "size": 13,
+        "weight": 400,
+        "text": "Explore CAROS for startups",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "LABEL",
+        "cls": "pricing-eyebrow",
+        "size": 11,
+        "weight": 400,
+        "text": "Your configuration",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "pricing-small",
+        "size": 12,
+        "weight": 400,
+        "text": "Monthly service",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "pricing-small pricing-implementation",
+        "size": 12,
+        "weight": 400,
+        "text": "Implementation",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "pricing-qualifier",
+        "size": 12,
+        "weight": 400,
+        "text": "One flat monthly fee for your selected c",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "A",
+        "cls": "pricing-secondary",
+        "size": 14,
+        "weight": 400,
+        "text": "Book a Business Review",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "A",
+        "cls": "pricing-terms-link",
+        "size": 12,
+        "weight": 400,
+        "text": "Compare all configurations & terms",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "SPAN",
+        "cls": "",
+        "size": 11,
+        "weight": 400,
+        "text": "Included capabilities, not add-ons",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "",
+        "size": 12,
+        "weight": 400,
+        "text": "Lightweight view · every capability is s",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "",
+        "size": 12,
+        "weight": 400,
+        "text": "Enable 3D experience",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "pricing-hint",
+        "size": 11,
+        "weight": 400,
+        "text": "Lightweight view · every capability is s",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "pricing-stage-value",
+        "size": 13,
+        "weight": 400,
+        "text": "Stop connecting the dots by hand. Coordi",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "",
+        "size": 14,
+        "weight": 400,
+        "text": "Choose a capability to see its role in t",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "",
+        "size": 13,
+        "weight": 400,
+        "text": "Everything together",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "SUMMARY",
+        "cls": "",
+        "size": 15,
+        "weight": 400,
+        "text": "Included capabilities, not add-ons",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "DT",
+        "cls": "",
+        "size": 13,
+        "weight": 400,
+        "text": "Everything together",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "DD",
+        "cls": "",
+        "size": 13,
+        "weight": 400,
+        "text": "Stop connecting the dots by hand. Coordi",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "font-mono text-xs uppercase tracking-[0.14em] text-muted-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "Illustrative annual hiring cost",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-2 text-xs leading-relaxed text-muted-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "Illustrative only. Excludes benefits, pa",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-1 text-xs leading-relaxed text-muted-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "Salary figures illustrate hypothetical h",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-1 text-xs text-muted-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "For context only. Not used in the math.",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "DD",
+        "cls": "text-xs text-muted-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "Subscriptions × monthly cost × 12",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "SPAN",
+        "cls": "",
+        "size": 12,
+        "weight": 400,
+        "text": "Software",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "text-sm leading-relaxed text-muted-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "Explore how consolidating workflows and ",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "text-xs leading-relaxed text-muted-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "Not a savings or ROI figure. CAROS may i",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-4 text-sm leading-relaxed text-ink-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "A connected revenue operating system for",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-4 text-sm leading-relaxed text-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "CAROS Medical is deployed in a HIPAA-foc",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-10 border border-ink-border p-5 text-sm leading-relaxed text-ink-muted",
+        "size": 14,
+        "weight": 400,
+        "text": "Finance pricing is based on firm size, r",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-5 text-sm leading-relaxed text-ink-muted",
+        "size": 14,
+        "weight": 400,
+        "text": "Compliance Notice: CAROS can be configur",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-6 text-sm leading-relaxed text-muted-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "CAROS. We do the most, so you can do mor",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "A",
+        "cls": "transition-colors hover:text-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "+1 (631) 906-7956",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "A",
+        "cls": "group inline-flex items-center gap-1 text-sm text-muted-foreground transition-colors hover:text-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "What's Included",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "text-xs text-muted-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "© 2026 CAROS. All rights reserved.",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "text-xs text-muted-foreground underline underline-offset-4 transition-colors hover:text-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "Cookie settings",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      }
+    ]
+  },
+  {
+    "path": "/es/revenue-audit",
+    "width": 768,
+    "count": 13,
+    "offenders": [
+      {
+        "tag": "A",
+        "cls": "text-sm text-foreground/60 transition-colors hover:text-gold min-h-11 flex items-center",
+        "size": 14,
+        "weight": 400,
+        "text": "Startups y fundadores",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "A",
+        "cls": "text-sm text-foreground/60 transition-colors hover:text-gold",
+        "size": 14,
+        "weight": 400,
+        "text": "Coaching y servicios profesionales",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "SPAN",
+        "cls": "",
+        "size": 14,
+        "weight": 400,
+        "text": "English",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-2 text-xs leading-relaxed text-ink-muted",
+        "size": 12,
+        "weight": 400,
+        "text": "Solo preferencias de contacto; esto no a",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "LABEL",
+        "cls": "cursor-pointer text-xs leading-relaxed text-ink-muted",
+        "size": 12,
+        "weight": 400,
+        "text": "I consent to receive non-marketing text ",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-3 text-xs leading-relaxed text-ink-muted",
+        "size": 12,
+        "weight": 400,
+        "text": "El consentimiento para SMS se muestra en",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-4 text-center text-sm text-ink-muted",
+        "size": 14,
+        "weight": 400,
+        "text": "Sin costo. Sin compromiso. Solo una visi",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-5 text-sm text-ink-muted",
+        "size": 14,
+        "weight": 400,
+        "text": "Ven con preguntas. Sal con claridad sobr",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-6 text-sm leading-relaxed text-muted-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "CAROS. Hacemos lo más, para que puedas h",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "A",
+        "cls": "transition-colors hover:text-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "+1 (631) 906-7956",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "A",
+        "cls": "group inline-flex items-center gap-1 text-sm text-muted-foreground transition-colors hover:text-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "Qué incluye",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "text-xs text-muted-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "© 2026 CAROS. Todos los derechos reserva",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "text-xs text-muted-foreground underline underline-offset-4 transition-colors hover:text-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "Configuración de cookies",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      }
+    ]
+  },
+  {
+    "path": "/es/industries/startups",
+    "width": 768,
+    "count": 10,
+    "offenders": [
+      {
+        "tag": "A",
+        "cls": "text-sm text-foreground/60 transition-colors hover:text-gold min-h-11 flex items-center",
+        "size": 14,
+        "weight": 400,
+        "text": "Startups y fundadores",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "A",
+        "cls": "text-sm text-foreground/60 transition-colors hover:text-gold",
+        "size": 14,
+        "weight": 400,
+        "text": "Coaching y servicios profesionales",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "SPAN",
+        "cls": "",
+        "size": 14,
+        "weight": 400,
+        "text": "English",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "LI",
+        "cls": "rounded-full border border-border px-4 py-2 text-sm",
+        "size": 14,
+        "weight": 400,
+        "text": "Etapa inicial",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "SPAN",
+        "cls": "font-mono text-sm text-gold",
+        "size": 14,
+        "weight": 400,
+        "text": "01",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-6 text-sm leading-relaxed text-muted-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "CAROS. Hacemos lo más, para que puedas h",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "A",
+        "cls": "transition-colors hover:text-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "+1 (631) 906-7956",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "A",
+        "cls": "group inline-flex items-center gap-1 text-sm text-muted-foreground transition-colors hover:text-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "Qué incluye",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "text-xs text-muted-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "© 2026 CAROS. Todos los derechos reserva",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "text-xs text-muted-foreground underline underline-offset-4 transition-colors hover:text-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "Configuración de cookies",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      }
+    ]
+  },
+  {
+    "path": "/en/industries/roofing",
+    "width": 768,
+    "count": 17,
+    "offenders": [
+      {
+        "tag": "A",
+        "cls": "text-sm text-foreground/60 transition-colors hover:text-gold min-h-11 flex items-center",
+        "size": 14,
+        "weight": 400,
+        "text": "Startups & Founders",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "A",
+        "cls": "text-sm text-foreground/60 transition-colors hover:text-gold",
+        "size": 14,
+        "weight": 400,
+        "text": "Coaching & Professional Services",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "SPAN",
+        "cls": "",
+        "size": 14,
+        "weight": 400,
+        "text": "Español",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "SPAN",
+        "cls": "flex items-center gap-x-3",
+        "size": 11,
+        "weight": 400,
+        "text": "Storm Response",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "SPAN",
+        "cls": "text-gold/60",
+        "size": 11,
+        "weight": 400,
+        "text": "·",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "font-mono text-[10px] uppercase tracking-[0.2em] text-muted-foreground",
+        "size": 10,
+        "weight": 400,
+        "text": "Case file 01",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "SPAN",
+        "cls": "font-mono text-[11px] uppercase tracking-[0.14em]",
+        "size": 11,
+        "weight": 400,
+        "text": "Outcome",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "font-mono text-[11px] uppercase tracking-[0.14em] text-gold",
+        "size": 11,
+        "weight": 400,
+        "text": "Where CAROS keeps roofing revenue moving",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "SPAN",
+        "cls": "text-sm leading-relaxed text-muted-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "Storm-response call capture",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-2 text-sm text-ink-muted",
+        "size": 14,
+        "weight": 400,
+        "text": "Storm Calls",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "font-mono text-[11px] uppercase tracking-[0.14em] text-ink-muted",
+        "size": 11,
+        "weight": 400,
+        "text": "Questions CAROS answers for you",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "text-sm leading-relaxed text-ink-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "Which ad campaigns actually produce sign",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-6 text-sm leading-relaxed text-muted-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "CAROS. We do the most, so you can do mor",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "A",
+        "cls": "transition-colors hover:text-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "+1 (631) 906-7956",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "A",
+        "cls": "group inline-flex items-center gap-1 text-sm text-muted-foreground transition-colors hover:text-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "What's Included",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "text-xs text-muted-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "© 2026 CAROS. All rights reserved.",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "text-xs text-muted-foreground underline underline-offset-4 transition-colors hover:text-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "Cookie settings",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      }
+    ]
+  },
+  {
+    "path": "/en/faq",
+    "width": 768,
+    "count": 8,
+    "offenders": [
+      {
+        "tag": "A",
+        "cls": "text-sm text-foreground/60 transition-colors hover:text-gold min-h-11 flex items-center",
+        "size": 14,
+        "weight": 400,
+        "text": "Startups & Founders",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "A",
+        "cls": "text-sm text-foreground/60 transition-colors hover:text-gold",
+        "size": 14,
+        "weight": 400,
+        "text": "Coaching & Professional Services",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "SPAN",
+        "cls": "",
+        "size": 14,
+        "weight": 400,
+        "text": "Español",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-6 text-sm leading-relaxed text-muted-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "CAROS. We do the most, so you can do mor",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "A",
+        "cls": "transition-colors hover:text-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "+1 (631) 906-7956",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "A",
+        "cls": "group inline-flex items-center gap-1 text-sm text-muted-foreground transition-colors hover:text-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "What's Included",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "text-xs text-muted-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "© 2026 CAROS. All rights reserved.",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "text-xs text-muted-foreground underline underline-offset-4 transition-colors hover:text-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "Cookie settings",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      }
+    ]
+  },
+  {
+    "path": "/es/privacy",
+    "width": 768,
+    "count": 10,
+    "offenders": [
+      {
+        "tag": "A",
+        "cls": "text-sm text-foreground/60 transition-colors hover:text-gold min-h-11 flex items-center",
+        "size": 14,
+        "weight": 400,
+        "text": "Startups y fundadores",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "A",
+        "cls": "text-sm text-foreground/60 transition-colors hover:text-gold",
+        "size": 14,
+        "weight": 400,
+        "text": "Coaching y servicios profesionales",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "SPAN",
+        "cls": "",
+        "size": 14,
+        "weight": 400,
+        "text": "English",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "font-mono text-xs uppercase tracking-[0.16em] text-muted-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "Última actualización:",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "text-sm leading-relaxed text-muted-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "Este documento se proporciona con fines ",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-6 text-sm leading-relaxed text-muted-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "CAROS. Hacemos lo más, para que puedas h",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "A",
+        "cls": "transition-colors hover:text-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "+1 (631) 906-7956",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "A",
+        "cls": "group inline-flex items-center gap-1 text-sm text-muted-foreground transition-colors hover:text-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "Qué incluye",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "text-xs text-muted-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "© 2026 CAROS. Todos los derechos reserva",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "text-xs text-muted-foreground underline underline-offset-4 transition-colors hover:text-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "Configuración de cookies",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      }
+    ]
+  },
+  {
+    "path": "/en/resources",
+    "width": 768,
+    "count": 9,
+    "offenders": [
+      {
+        "tag": "A",
+        "cls": "text-sm text-foreground/60 transition-colors hover:text-gold min-h-11 flex items-center",
+        "size": 14,
+        "weight": 400,
+        "text": "Startups & Founders",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "A",
+        "cls": "text-sm text-foreground/60 transition-colors hover:text-gold",
+        "size": 14,
+        "weight": 400,
+        "text": "Coaching & Professional Services",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "SPAN",
+        "cls": "",
+        "size": 14,
+        "weight": 400,
+        "text": "Español",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "SPAN",
+        "cls": "rounded-full border border-gold/40 px-3 py-1 font-mono text-[10px] uppercase tracking-widest text-gold",
+        "size": 10,
+        "weight": 400,
+        "text": "Coming Soon",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-6 text-sm leading-relaxed text-muted-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "CAROS. We do the most, so you can do mor",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "A",
+        "cls": "transition-colors hover:text-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "+1 (631) 906-7956",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "A",
+        "cls": "group inline-flex items-center gap-1 text-sm text-muted-foreground transition-colors hover:text-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "What's Included",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "text-xs text-muted-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "© 2026 CAROS. All rights reserved.",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "text-xs text-muted-foreground underline underline-offset-4 transition-colors hover:text-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "Cookie settings",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      }
+    ]
+  },
+  {
+    "path": "/en/compare",
+    "width": 768,
+    "count": 10,
+    "offenders": [
+      {
+        "tag": "A",
+        "cls": "text-sm text-foreground/60 transition-colors hover:text-gold min-h-11 flex items-center",
+        "size": 14,
+        "weight": 400,
+        "text": "Startups & Founders",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "A",
+        "cls": "text-sm text-foreground/60 transition-colors hover:text-gold",
+        "size": 14,
+        "weight": 400,
+        "text": "Coaching & Professional Services",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "SPAN",
+        "cls": "",
+        "size": 14,
+        "weight": 400,
+        "text": "Español",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "SPAN",
+        "cls": "text-sm text-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "clearly offered as a core capability",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-6 max-w-3xl text-pretty text-sm leading-relaxed text-muted-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "Features and product offerings change. T",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-6 text-sm leading-relaxed text-muted-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "CAROS. We do the most, so you can do mor",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "A",
+        "cls": "transition-colors hover:text-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "+1 (631) 906-7956",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "A",
+        "cls": "group inline-flex items-center gap-1 text-sm text-muted-foreground transition-colors hover:text-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "What's Included",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "text-xs text-muted-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "© 2026 CAROS. All rights reserved.",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "text-xs text-muted-foreground underline underline-offset-4 transition-colors hover:text-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "Cookie settings",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      }
+    ]
+  },
+  {
+    "path": "/es/whats-included",
+    "width": 768,
+    "count": 10,
+    "offenders": [
+      {
+        "tag": "A",
+        "cls": "text-sm text-foreground/60 transition-colors hover:text-gold min-h-11 flex items-center",
+        "size": 14,
+        "weight": 400,
+        "text": "Startups y fundadores",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "A",
+        "cls": "text-sm text-foreground/60 transition-colors hover:text-gold",
+        "size": 14,
+        "weight": 400,
+        "text": "Coaching y servicios profesionales",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "SPAN",
+        "cls": "",
+        "size": 14,
+        "weight": 400,
+        "text": "English",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-4 text-sm leading-relaxed text-ink-muted",
+        "size": 14,
+        "weight": 400,
+        "text": "Captura clientes potenciales desde los l",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "LI",
+        "cls": "flex items-start gap-2 text-sm text-ink-foreground/80",
+        "size": 14,
+        "weight": 400,
+        "text": "Captación de clientes potenciales en Goo",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-6 text-sm leading-relaxed text-muted-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "CAROS. Hacemos lo más, para que puedas h",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "A",
+        "cls": "transition-colors hover:text-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "+1 (631) 906-7956",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "A",
+        "cls": "group inline-flex items-center gap-1 text-sm text-muted-foreground transition-colors hover:text-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "Qué incluye",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "text-xs text-muted-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "© 2026 CAROS. Todos los derechos reserva",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "text-xs text-muted-foreground underline underline-offset-4 transition-colors hover:text-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "Configuración de cookies",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      }
+    ]
+  },
+  {
+    "path": "/en/about",
+    "width": 768,
+    "count": 8,
+    "offenders": [
+      {
+        "tag": "A",
+        "cls": "text-sm text-foreground/60 transition-colors hover:text-gold min-h-11 flex items-center",
+        "size": 14,
+        "weight": 400,
+        "text": "Startups & Founders",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "A",
+        "cls": "text-sm text-foreground/60 transition-colors hover:text-gold",
+        "size": 14,
+        "weight": 400,
+        "text": "Coaching & Professional Services",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "SPAN",
+        "cls": "",
+        "size": 14,
+        "weight": 400,
+        "text": "Español",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-6 text-sm leading-relaxed text-muted-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "CAROS. We do the most, so you can do mor",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "A",
+        "cls": "transition-colors hover:text-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "+1 (631) 906-7956",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "A",
+        "cls": "group inline-flex items-center gap-1 text-sm text-muted-foreground transition-colors hover:text-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "What's Included",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "text-xs text-muted-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "© 2026 CAROS. All rights reserved.",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "text-xs text-muted-foreground underline underline-offset-4 transition-colors hover:text-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "Cookie settings",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      }
+    ]
+  },
+  {
+    "path": "/en",
+    "width": 1440,
+    "count": 39,
+    "offenders": [
+      {
+        "tag": "A",
+        "cls": "group relative text-sm text-foreground/70 transition-colors duration-300 hover:text-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "Home",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "A",
+        "cls": "flex items-center gap-1 text-sm text-foreground/70 transition-colors duration-300 hover:text-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "Industries",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "SPAN",
+        "cls": "mb-6 inline-flex items-center gap-3 font-mono text-[0.7rem] uppercase tracking-[0.18em] text-muted-foreground sm:text-sm",
+        "size": 14,
+        "weight": 400,
+        "text": "Customer Acquisition & Revenue Operating",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "font-mono text-xs uppercase tracking-[0.14em] text-muted-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "Illustrative annual hiring cost",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-2 text-xs leading-relaxed text-muted-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "Illustrative only. Excludes benefits, pa",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-1 text-xs leading-relaxed text-muted-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "Salary figures illustrate hypothetical h",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-1 text-sm leading-relaxed text-muted-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "Managing campaigns, social engagement, m",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-3 text-xs leading-relaxed text-muted-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "These positions are illustrative example",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "text-center font-mono text-[11px] uppercase tracking-[0.14em] text-muted-foreground",
+        "size": 11,
+        "weight": 400,
+        "text": "One dashboard",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-3 font-mono text-xs uppercase tracking-[0.14em] text-gold",
+        "size": 12,
+        "weight": 400,
+        "text": "ONE DASHBOARD. ONE UNIFIED REVENUE OPERA",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-2 text-sm leading-relaxed text-muted-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "Marketing, sales, customer communication",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "text-muted-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "Select a marker to see what that area sh",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "FIGCAPTION",
+        "cls": "border-t border-border px-5 py-3 font-mono text-xs uppercase tracking-[0.14em] text-muted-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "CAROS Command Center · demo workspace wi",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "LI",
+        "cls": "rounded-full border border-ink-border px-4 py-1.5 text-sm text-ink-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "How many subscriptions?",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "SPAN",
+        "cls": "flex min-h-14 items-center gap-2 rounded-lg border bg-ink px-2.5 py-2 text-xs leading-tight text-ink-foreground border-d",
+        "size": 12,
+        "weight": 400,
+        "text": "AI receptionist",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "LI",
+        "cls": "flex items-start gap-2 text-sm",
+        "size": 14,
+        "weight": 400,
+        "text": "Multiple subscriptions",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "SPAN",
+        "cls": "flex min-h-14 items-center gap-2 rounded-lg border bg-ink px-2.5 py-2 text-xs leading-tight text-ink-foreground border-i",
+        "size": 12,
+        "weight": 400,
+        "text": "AI receptionist",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-6 max-w-3xl text-sm text-ink-muted",
+        "size": 14,
+        "weight": 400,
+        "text": "CAROS does not replace every specialized",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-1 text-xs text-muted-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "For context only. Not used in the math.",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "DD",
+        "cls": "text-xs text-muted-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "Subscriptions × monthly cost × 12",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "SPAN",
+        "cls": "",
+        "size": 12,
+        "weight": 400,
+        "text": "Software",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "text-sm leading-relaxed text-muted-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "Explore how consolidating workflows and ",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "text-xs leading-relaxed text-muted-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "Not a savings or ROI figure. CAROS may i",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "SPAN",
+        "cls": "mt-1 block text-sm leading-relaxed text-muted-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "Campaigns, audience engagement and marke",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-4 border-t border-border pt-4 text-sm leading-relaxed text-muted-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "Draft, approve and schedule posts to con",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "SPAN",
+        "cls": "font-mono text-xs text-gold",
+        "size": 12,
+        "weight": 400,
+        "text": "01",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-1 text-sm text-ink-muted",
+        "size": 14,
+        "weight": 400,
+        "text": "Marketing & social",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-4 inline-flex items-center gap-1.5 text-xs text-ink-muted",
+        "size": 12,
+        "weight": 400,
+        "text": "AI-powered",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-8 max-w-2xl text-sm text-ink-muted",
+        "size": 14,
+        "weight": 400,
+        "text": "A comprehensive operating system, not a ",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "LI",
+        "cls": "rounded-full border border-border bg-background px-3 py-1 text-sm text-foreground/80",
+        "size": 14,
+        "weight": 400,
+        "text": "Website",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "SPAN",
+        "cls": "block text-sm text-ink-muted",
+        "size": 14,
+        "weight": 400,
+        "text": "Estimate revenue at risk from missed cal",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-4 text-sm leading-relaxed text-ink-muted",
+        "size": 14,
+        "weight": 400,
+        "text": "Based on your missed calls and close rat",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-3 max-w-xl text-xs leading-relaxed text-ink-muted",
+        "size": 12,
+        "weight": 400,
+        "text": "We do not sell customer or business data",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-6 text-sm leading-relaxed text-muted-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "CAROS. We do the most, so you can do mor",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "SPAN",
+        "cls": "",
+        "size": 14,
+        "weight": 400,
+        "text": "418 Broadway, Ste. N, Albany, NY 12207",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "A",
+        "cls": "transition-colors hover:text-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "+1 (631) 906-7956",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "A",
+        "cls": "group inline-flex items-center gap-1 text-sm text-muted-foreground transition-colors hover:text-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "What's Included",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "text-xs text-muted-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "© 2026 CAROS. All rights reserved.",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "text-xs text-muted-foreground underline underline-offset-4 transition-colors hover:text-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "Cookie settings",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      }
+    ]
+  },
+  {
+    "path": "/es",
+    "width": 1440,
+    "count": 39,
+    "offenders": [
+      {
+        "tag": "A",
+        "cls": "group relative text-sm text-foreground/70 transition-colors duration-300 hover:text-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "Inicio",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "A",
+        "cls": "flex items-center gap-1 text-sm text-foreground/70 transition-colors duration-300 hover:text-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "Industrias",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "SPAN",
+        "cls": "mb-6 inline-flex items-center gap-3 font-mono text-[0.7rem] uppercase tracking-[0.18em] text-muted-foreground sm:text-sm",
+        "size": 14,
+        "weight": 400,
+        "text": "Sistema operativo de adquisición de clie",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "font-mono text-xs uppercase tracking-[0.14em] text-muted-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "Costo anual ilustrativo de contratación",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-2 text-xs leading-relaxed text-muted-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "Solo ilustrativo. No incluye beneficios,",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-1 text-xs leading-relaxed text-muted-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "Los salarios ilustran costos de contrata",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-1 text-sm leading-relaxed text-muted-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "Gestiona campañas, interacción en redes ",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-3 text-xs leading-relaxed text-muted-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "Estos puestos son ejemplos ilustrativos,",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "text-center font-mono text-[11px] uppercase tracking-[0.14em] text-muted-foreground",
+        "size": 11,
+        "weight": 400,
+        "text": "Un solo panel",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-3 font-mono text-xs uppercase tracking-[0.14em] text-gold",
+        "size": 12,
+        "weight": 400,
+        "text": "UN SOLO PANEL. UN SOLO SISTEMA OPERATIVO",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-2 text-sm leading-relaxed text-muted-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "Marketing, ventas, comunicación con clie",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "text-muted-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "Selecciona un marcador para ver qué mues",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "FIGCAPTION",
+        "cls": "border-t border-border px-5 py-3 font-mono text-xs uppercase tracking-[0.14em] text-muted-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "Centro de Comando de CAROS · espacio de ",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "LI",
+        "cls": "rounded-full border border-ink-border px-4 py-1.5 text-sm text-ink-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "¿Cuántas suscripciones?",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "SPAN",
+        "cls": "flex min-h-14 items-center gap-2 rounded-lg border bg-ink px-2.5 py-2 text-xs leading-tight text-ink-foreground border-d",
+        "size": 12,
+        "weight": 400,
+        "text": "Recepcionista con IA",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "LI",
+        "cls": "flex items-start gap-2 text-sm",
+        "size": 14,
+        "weight": 400,
+        "text": "Múltiples suscripciones",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "SPAN",
+        "cls": "flex min-h-14 items-center gap-2 rounded-lg border bg-ink px-2.5 py-2 text-xs leading-tight text-ink-foreground border-i",
+        "size": 12,
+        "weight": 400,
+        "text": "Recepcionista con IA",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-6 max-w-3xl text-sm text-ink-muted",
+        "size": 14,
+        "weight": 400,
+        "text": "CAROS no reemplaza todas las plataformas",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-1 text-xs text-muted-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "Solo como contexto. No se usa en el cálc",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "DD",
+        "cls": "text-xs text-muted-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "Suscripciones × costo mensual × 12",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "SPAN",
+        "cls": "",
+        "size": 12,
+        "weight": 400,
+        "text": "Software",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "text-sm leading-relaxed text-muted-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "Explora cómo consolidar flujos de trabaj",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "text-xs leading-relaxed text-muted-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "No es una cifra de ahorro ni de retorno ",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "SPAN",
+        "cls": "mt-1 block text-sm leading-relaxed text-muted-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "Campañas, interacción con la audiencia y",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-4 border-t border-border pt-4 text-sm leading-relaxed text-muted-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "Redacta, aprueba y programa publicacione",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "SPAN",
+        "cls": "font-mono text-xs text-gold",
+        "size": 12,
+        "weight": 400,
+        "text": "01",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-1 text-sm text-ink-muted",
+        "size": 14,
+        "weight": 400,
+        "text": "Marketing y redes",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-4 inline-flex items-center gap-1.5 text-xs text-ink-muted",
+        "size": 12,
+        "weight": 400,
+        "text": "Con IA",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-8 max-w-2xl text-sm text-ink-muted",
+        "size": 14,
+        "weight": 400,
+        "text": "Un sistema operativo integral, no un con",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "LI",
+        "cls": "rounded-full border border-border bg-background px-3 py-1 text-sm text-foreground/80",
+        "size": 14,
+        "weight": 400,
+        "text": "Sitio web",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "SPAN",
+        "cls": "block text-sm text-ink-muted",
+        "size": 14,
+        "weight": 400,
+        "text": "Estima los ingresos en riesgo por llamad",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-4 text-sm leading-relaxed text-ink-muted",
+        "size": 14,
+        "weight": 400,
+        "text": "Según tus llamadas perdidas y tu tasa de",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-3 max-w-xl text-xs leading-relaxed text-ink-muted",
+        "size": 12,
+        "weight": 400,
+        "text": "No vendemos datos de clientes ni de empr",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-6 text-sm leading-relaxed text-muted-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "CAROS. Hacemos lo más, para que puedas h",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "SPAN",
+        "cls": "",
+        "size": 14,
+        "weight": 400,
+        "text": "418 Broadway, Ste. N, Albany, NY 12207",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "A",
+        "cls": "transition-colors hover:text-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "+1 (631) 906-7956",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "A",
+        "cls": "group inline-flex items-center gap-1 text-sm text-muted-foreground transition-colors hover:text-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "Qué incluye",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "text-xs text-muted-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "© 2026 CAROS. Todos los derechos reserva",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "text-xs text-muted-foreground underline underline-offset-4 transition-colors hover:text-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "Configuración de cookies",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      }
+    ]
+  },
+  {
+    "path": "/en/pricing",
+    "width": 1440,
+    "count": 40,
+    "offenders": [
+      {
+        "tag": "A",
+        "cls": "group relative text-sm text-foreground/70 transition-colors duration-300 hover:text-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "Home",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "A",
+        "cls": "flex items-center gap-1 text-sm text-foreground/70 transition-colors duration-300 hover:text-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "Industries",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "A",
+        "cls": "group relative text-sm transition-colors duration-300 hover:text-foreground text-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "Pricing",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "pricing-eyebrow",
+        "size": 11,
+        "weight": 400,
+        "text": "CAROS / THE CONNECTED BUSINESS",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "pricing-audience",
+        "size": 13,
+        "weight": 400,
+        "text": "Built for service businesses, startups a",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "size": 13,
+        "weight": 400,
+        "text": "Explore CAROS for startups",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "LABEL",
+        "cls": "pricing-eyebrow",
+        "size": 11,
+        "weight": 400,
+        "text": "Your configuration",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "pricing-small",
+        "size": 12,
+        "weight": 400,
+        "text": "Monthly service",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "pricing-small pricing-implementation",
+        "size": 12,
+        "weight": 400,
+        "text": "Implementation",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "pricing-qualifier",
+        "size": 12,
+        "weight": 400,
+        "text": "One flat monthly fee for your selected c",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "A",
+        "cls": "pricing-secondary",
+        "size": 14,
+        "weight": 400,
+        "text": "Book a Business Review",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "A",
+        "cls": "pricing-terms-link",
+        "size": 12,
+        "weight": 400,
+        "text": "Compare all configurations & terms",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "SPAN",
+        "cls": "",
+        "size": 11,
+        "weight": 400,
+        "text": "Included capabilities, not add-ons",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "",
+        "size": 12,
+        "weight": 400,
+        "text": "Lightweight view · every capability is s",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "",
+        "size": 12,
+        "weight": 400,
+        "text": "Enable 3D experience",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "pricing-hint",
+        "size": 11,
+        "weight": 400,
+        "text": "Lightweight view · every capability is s",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "pricing-stage-value",
+        "size": 13,
+        "weight": 400,
+        "text": "Stop connecting the dots by hand. Coordi",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "",
+        "size": 14,
+        "weight": 400,
+        "text": "Choose a capability to see its role in t",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "",
+        "size": 13,
+        "weight": 400,
+        "text": "Everything together",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "SUMMARY",
+        "cls": "",
+        "size": 15,
+        "weight": 400,
+        "text": "Included capabilities, not add-ons",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "DT",
+        "cls": "",
+        "size": 13,
+        "weight": 400,
+        "text": "Everything together",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "DD",
+        "cls": "",
+        "size": 13,
+        "weight": 400,
+        "text": "Stop connecting the dots by hand. Coordi",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "font-mono text-xs uppercase tracking-[0.14em] text-muted-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "Illustrative annual hiring cost",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-2 text-xs leading-relaxed text-muted-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "Illustrative only. Excludes benefits, pa",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-1 text-xs leading-relaxed text-muted-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "Salary figures illustrate hypothetical h",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-1 text-xs text-muted-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "For context only. Not used in the math.",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "DD",
+        "cls": "text-xs text-muted-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "Subscriptions × monthly cost × 12",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "SPAN",
+        "cls": "",
+        "size": 12,
+        "weight": 400,
+        "text": "Software",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "text-sm leading-relaxed text-muted-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "Explore how consolidating workflows and ",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "text-xs leading-relaxed text-muted-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "Not a savings or ROI figure. CAROS may i",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-4 text-sm leading-relaxed text-ink-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "A connected revenue operating system for",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "SPAN",
+        "cls": "",
+        "size": 14,
+        "weight": 400,
+        "text": "Revenue operating system",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-4 text-sm leading-relaxed text-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "CAROS Medical is deployed in a HIPAA-foc",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-10 border border-ink-border p-5 text-sm leading-relaxed text-ink-muted",
+        "size": 14,
+        "weight": 400,
+        "text": "Finance pricing is based on firm size, r",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-5 text-sm leading-relaxed text-ink-muted",
+        "size": 14,
+        "weight": 400,
+        "text": "Compliance Notice: CAROS can be configur",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-6 text-sm leading-relaxed text-muted-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "CAROS. We do the most, so you can do mor",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "A",
+        "cls": "transition-colors hover:text-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "+1 (631) 906-7956",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "A",
+        "cls": "group inline-flex items-center gap-1 text-sm text-muted-foreground transition-colors hover:text-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "What's Included",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "text-xs text-muted-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "© 2026 CAROS. All rights reserved.",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "text-xs text-muted-foreground underline underline-offset-4 transition-colors hover:text-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "Cookie settings",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      }
+    ]
+  },
+  {
+    "path": "/es/revenue-audit",
+    "width": 1440,
+    "count": 13,
+    "offenders": [
+      {
+        "tag": "A",
+        "cls": "group relative text-sm text-foreground/70 transition-colors duration-300 hover:text-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "Inicio",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "A",
+        "cls": "flex items-center gap-1 text-sm text-foreground/70 transition-colors duration-300 hover:text-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "Industrias",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-2 text-xs leading-relaxed text-ink-muted",
+        "size": 12,
+        "weight": 400,
+        "text": "Solo preferencias de contacto; esto no a",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "LABEL",
+        "cls": "cursor-pointer text-xs leading-relaxed text-ink-muted",
+        "size": 12,
+        "weight": 400,
+        "text": "I consent to receive non-marketing text ",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-3 text-xs leading-relaxed text-ink-muted",
+        "size": 12,
+        "weight": 400,
+        "text": "El consentimiento para SMS se muestra en",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-4 text-center text-sm text-ink-muted",
+        "size": 14,
+        "weight": 400,
+        "text": "Sin costo. Sin compromiso. Solo una visi",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-5 text-sm text-ink-muted",
+        "size": 14,
+        "weight": 400,
+        "text": "Ven con preguntas. Sal con claridad sobr",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-6 text-sm leading-relaxed text-muted-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "CAROS. Hacemos lo más, para que puedas h",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "SPAN",
+        "cls": "",
+        "size": 14,
+        "weight": 400,
+        "text": "418 Broadway, Ste. N, Albany, NY 12207",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "A",
+        "cls": "transition-colors hover:text-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "+1 (631) 906-7956",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "A",
+        "cls": "group inline-flex items-center gap-1 text-sm text-muted-foreground transition-colors hover:text-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "Qué incluye",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "text-xs text-muted-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "© 2026 CAROS. Todos los derechos reserva",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "text-xs text-muted-foreground underline underline-offset-4 transition-colors hover:text-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "Configuración de cookies",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      }
+    ]
+  },
+  {
+    "path": "/es/industries/startups",
+    "width": 1440,
+    "count": 10,
+    "offenders": [
+      {
+        "tag": "A",
+        "cls": "group relative text-sm text-foreground/70 transition-colors duration-300 hover:text-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "Inicio",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "A",
+        "cls": "flex items-center gap-1 text-sm transition-colors duration-300 hover:text-foreground text-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "Industrias",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "LI",
+        "cls": "rounded-full border border-border px-4 py-2 text-sm",
+        "size": 14,
+        "weight": 400,
+        "text": "Etapa inicial",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "SPAN",
+        "cls": "font-mono text-sm text-gold",
+        "size": 14,
+        "weight": 400,
+        "text": "01",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-6 text-sm leading-relaxed text-muted-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "CAROS. Hacemos lo más, para que puedas h",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "SPAN",
+        "cls": "",
+        "size": 14,
+        "weight": 400,
+        "text": "418 Broadway, Ste. N, Albany, NY 12207",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "A",
+        "cls": "transition-colors hover:text-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "+1 (631) 906-7956",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "A",
+        "cls": "group inline-flex items-center gap-1 text-sm text-muted-foreground transition-colors hover:text-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "Qué incluye",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "text-xs text-muted-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "© 2026 CAROS. Todos los derechos reserva",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "text-xs text-muted-foreground underline underline-offset-4 transition-colors hover:text-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "Configuración de cookies",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      }
+    ]
+  },
+  {
+    "path": "/en/industries/roofing",
+    "width": 1440,
+    "count": 17,
+    "offenders": [
+      {
+        "tag": "A",
+        "cls": "group relative text-sm text-foreground/70 transition-colors duration-300 hover:text-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "Home",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "A",
+        "cls": "flex items-center gap-1 text-sm transition-colors duration-300 hover:text-foreground text-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "Industries",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "SPAN",
+        "cls": "flex items-center gap-x-3",
+        "size": 11,
+        "weight": 400,
+        "text": "Storm Response",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "SPAN",
+        "cls": "text-gold/60",
+        "size": 11,
+        "weight": 400,
+        "text": "·",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "font-mono text-[10px] uppercase tracking-[0.2em] text-muted-foreground",
+        "size": 10,
+        "weight": 400,
+        "text": "Case file 01",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "SPAN",
+        "cls": "font-mono text-[11px] uppercase tracking-[0.14em]",
+        "size": 11,
+        "weight": 400,
+        "text": "Outcome",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "font-mono text-[11px] uppercase tracking-[0.14em] text-gold",
+        "size": 11,
+        "weight": 400,
+        "text": "Where CAROS keeps roofing revenue moving",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "SPAN",
+        "cls": "text-sm leading-relaxed text-muted-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "Storm-response call capture",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-2 text-sm text-ink-muted",
+        "size": 14,
+        "weight": 400,
+        "text": "Storm Calls",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "font-mono text-[11px] uppercase tracking-[0.14em] text-ink-muted",
+        "size": 11,
+        "weight": 400,
+        "text": "Questions CAROS answers for you",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "text-sm leading-relaxed text-ink-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "Which ad campaigns actually produce sign",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-6 text-sm leading-relaxed text-muted-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "CAROS. We do the most, so you can do mor",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "SPAN",
+        "cls": "",
+        "size": 14,
+        "weight": 400,
+        "text": "418 Broadway, Ste. N, Albany, NY 12207",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "A",
+        "cls": "transition-colors hover:text-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "+1 (631) 906-7956",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "A",
+        "cls": "group inline-flex items-center gap-1 text-sm text-muted-foreground transition-colors hover:text-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "What's Included",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "text-xs text-muted-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "© 2026 CAROS. All rights reserved.",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "text-xs text-muted-foreground underline underline-offset-4 transition-colors hover:text-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "Cookie settings",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      }
+    ]
+  },
+  {
+    "path": "/en/faq",
+    "width": 1440,
+    "count": 8,
+    "offenders": [
+      {
+        "tag": "A",
+        "cls": "group relative text-sm text-foreground/70 transition-colors duration-300 hover:text-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "Home",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "A",
+        "cls": "flex items-center gap-1 text-sm text-foreground/70 transition-colors duration-300 hover:text-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "Industries",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-6 text-sm leading-relaxed text-muted-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "CAROS. We do the most, so you can do mor",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "SPAN",
+        "cls": "",
+        "size": 14,
+        "weight": 400,
+        "text": "418 Broadway, Ste. N, Albany, NY 12207",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "A",
+        "cls": "transition-colors hover:text-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "+1 (631) 906-7956",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "A",
+        "cls": "group inline-flex items-center gap-1 text-sm text-muted-foreground transition-colors hover:text-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "What's Included",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "text-xs text-muted-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "© 2026 CAROS. All rights reserved.",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "text-xs text-muted-foreground underline underline-offset-4 transition-colors hover:text-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "Cookie settings",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      }
+    ]
+  },
+  {
+    "path": "/es/privacy",
+    "width": 1440,
+    "count": 11,
+    "offenders": [
+      {
+        "tag": "A",
+        "cls": "group relative text-sm text-foreground/70 transition-colors duration-300 hover:text-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "Inicio",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "A",
+        "cls": "flex items-center gap-1 text-sm text-foreground/70 transition-colors duration-300 hover:text-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "Industrias",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "font-mono text-xs uppercase tracking-[0.16em] text-muted-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "Última actualización:",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "text-sm leading-relaxed text-muted-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "Este documento se proporciona con fines ",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "A",
+        "cls": "-ml-px block border-l-2 py-1.5 pl-4 text-sm leading-snug transition-colors border-transparent text-muted-foreground hove",
+        "size": 14,
+        "weight": 400,
+        "text": "2. Información que recopilamos",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-6 text-sm leading-relaxed text-muted-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "CAROS. Hacemos lo más, para que puedas h",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "SPAN",
+        "cls": "",
+        "size": 14,
+        "weight": 400,
+        "text": "418 Broadway, Ste. N, Albany, NY 12207",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "A",
+        "cls": "transition-colors hover:text-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "+1 (631) 906-7956",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "A",
+        "cls": "group inline-flex items-center gap-1 text-sm text-muted-foreground transition-colors hover:text-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "Qué incluye",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "text-xs text-muted-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "© 2026 CAROS. Todos los derechos reserva",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "text-xs text-muted-foreground underline underline-offset-4 transition-colors hover:text-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "Configuración de cookies",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      }
+    ]
+  },
+  {
+    "path": "/en/resources",
+    "width": 1440,
+    "count": 10,
+    "offenders": [
+      {
+        "tag": "A",
+        "cls": "group relative text-sm text-foreground/70 transition-colors duration-300 hover:text-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "Home",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "A",
+        "cls": "flex items-center gap-1 text-sm text-foreground/70 transition-colors duration-300 hover:text-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "Industries",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "A",
+        "cls": "group relative text-sm transition-colors duration-300 hover:text-foreground text-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "Free Resources",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "SPAN",
+        "cls": "rounded-full border border-gold/40 px-3 py-1 font-mono text-[10px] uppercase tracking-widest text-gold",
+        "size": 10,
+        "weight": 400,
+        "text": "Coming Soon",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-6 text-sm leading-relaxed text-muted-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "CAROS. We do the most, so you can do mor",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "SPAN",
+        "cls": "",
+        "size": 14,
+        "weight": 400,
+        "text": "418 Broadway, Ste. N, Albany, NY 12207",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "A",
+        "cls": "transition-colors hover:text-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "+1 (631) 906-7956",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "A",
+        "cls": "group inline-flex items-center gap-1 text-sm text-muted-foreground transition-colors hover:text-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "What's Included",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "text-xs text-muted-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "© 2026 CAROS. All rights reserved.",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "text-xs text-muted-foreground underline underline-offset-4 transition-colors hover:text-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "Cookie settings",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      }
+    ]
+  },
+  {
+    "path": "/en/compare",
+    "width": 1440,
+    "count": 10,
+    "offenders": [
+      {
+        "tag": "A",
+        "cls": "group relative text-sm text-foreground/70 transition-colors duration-300 hover:text-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "Home",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "A",
+        "cls": "flex items-center gap-1 text-sm text-foreground/70 transition-colors duration-300 hover:text-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "Industries",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "SPAN",
+        "cls": "text-sm text-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "clearly offered as a core capability",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-6 max-w-3xl text-pretty text-sm leading-relaxed text-muted-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "Features and product offerings change. T",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-6 text-sm leading-relaxed text-muted-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "CAROS. We do the most, so you can do mor",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "SPAN",
+        "cls": "",
+        "size": 14,
+        "weight": 400,
+        "text": "418 Broadway, Ste. N, Albany, NY 12207",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "A",
+        "cls": "transition-colors hover:text-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "+1 (631) 906-7956",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "A",
+        "cls": "group inline-flex items-center gap-1 text-sm text-muted-foreground transition-colors hover:text-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "What's Included",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "text-xs text-muted-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "© 2026 CAROS. All rights reserved.",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "text-xs text-muted-foreground underline underline-offset-4 transition-colors hover:text-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "Cookie settings",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      }
+    ]
+  },
+  {
+    "path": "/es/whats-included",
+    "width": 1440,
+    "count": 11,
+    "offenders": [
+      {
+        "tag": "A",
+        "cls": "group relative text-sm text-foreground/70 transition-colors duration-300 hover:text-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "Inicio",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "A",
+        "cls": "group relative text-sm transition-colors duration-300 hover:text-foreground text-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "Qué incluye",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "A",
+        "cls": "flex items-center gap-1 text-sm text-foreground/70 transition-colors duration-300 hover:text-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "Industrias",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-4 text-sm leading-relaxed text-ink-muted",
+        "size": 14,
+        "weight": 400,
+        "text": "Captura clientes potenciales desde los l",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "LI",
+        "cls": "flex items-start gap-2 text-sm text-ink-foreground/80",
+        "size": 14,
+        "weight": 400,
+        "text": "Captación de clientes potenciales en Goo",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-6 text-sm leading-relaxed text-muted-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "CAROS. Hacemos lo más, para que puedas h",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "SPAN",
+        "cls": "",
+        "size": 14,
+        "weight": 400,
+        "text": "418 Broadway, Ste. N, Albany, NY 12207",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "A",
+        "cls": "transition-colors hover:text-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "+1 (631) 906-7956",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "A",
+        "cls": "group inline-flex items-center gap-1 text-sm text-muted-foreground transition-colors hover:text-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "Qué incluye",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "text-xs text-muted-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "© 2026 CAROS. Todos los derechos reserva",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "text-xs text-muted-foreground underline underline-offset-4 transition-colors hover:text-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "Configuración de cookies",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      }
+    ]
+  },
+  {
+    "path": "/en/about",
+    "width": 1440,
+    "count": 9,
+    "offenders": [
+      {
+        "tag": "A",
+        "cls": "group relative text-sm text-foreground/70 transition-colors duration-300 hover:text-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "Home",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "A",
+        "cls": "flex items-center gap-1 text-sm text-foreground/70 transition-colors duration-300 hover:text-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "Industries",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "A",
+        "cls": "group relative text-sm transition-colors duration-300 hover:text-foreground text-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "About",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "mt-6 text-sm leading-relaxed text-muted-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "CAROS. We do the most, so you can do mor",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "SPAN",
+        "cls": "",
+        "size": 14,
+        "weight": 400,
+        "text": "418 Broadway, Ste. N, Albany, NY 12207",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "A",
+        "cls": "transition-colors hover:text-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "+1 (631) 906-7956",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "A",
+        "cls": "group inline-flex items-center gap-1 text-sm text-muted-foreground transition-colors hover:text-foreground",
+        "size": 14,
+        "weight": 400,
+        "text": "What's Included",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "P",
+        "cls": "text-xs text-muted-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "© 2026 CAROS. All rights reserved.",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "text-xs text-muted-foreground underline underline-offset-4 transition-colors hover:text-foreground",
+        "size": 12,
+        "weight": 400,
+        "text": "Cookie settings",
+        "font": "Archivo, \"Archivo Fallback\", Archivo, sy"
+      }
+    ]
+  }
+]

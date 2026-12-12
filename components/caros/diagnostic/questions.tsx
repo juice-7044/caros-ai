@@ -7,6 +7,7 @@ import { useMemo, useState } from "react"
 import { useTranslations } from "next-intl"
 import { Eyebrow, AuditButton } from "@/components/caros/ui-bits"
 import { cn } from "@/lib/utils"
+import { TriangleAlert } from "lucide-react"
 
 
 type Answer = "yes" | "no" | "unsure"
@@ -129,7 +130,8 @@ export function DiagnosticQuestions() {
                   ? tr("Your result appears here")
                   : tr(leaks === 1 ? "{leaks} potential leak · {answered}/8 answered" : "{leaks} potential leaks · {answered}/8 answered", { leaks, answered })}
               </p>
-              <p className="mt-3 text-balance text-2xl font-bold leading-tight tracking-tight lg:text-3xl">
+              <p className={cn("mt-3 text-balance text-2xl font-bold leading-tight tracking-tight lg:text-3xl", result?.tone === "alarm" && "flex items-start gap-3 font-extrabold")}>
+                {result?.tone === "alarm" ? <TriangleAlert className="mt-1 h-7 w-7 shrink-0 text-danger" aria-hidden="true" /> : null}
                 {result ? result.text : tr("Start answering above to see where your revenue may be leaking.")}
               </p>
             </div>

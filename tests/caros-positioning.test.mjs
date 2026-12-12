@@ -37,8 +37,8 @@ test('social metadata retains branding and share images when localized', async (
     assert.equal(social.openGraph.description, description)
     assert.equal(social.twitter.description, description)
     assert.equal(social.openGraph.locale, lang === 'es' ? 'es_419' : 'en_US')
-    assert.equal(social.openGraph.images[0].url, '/caros-logo.png')
-    assert.equal(social.twitter.images[0], '/caros-logo.png')
+    assert.equal(social.openGraph.images[0].url, '/caros-social-preview.png')
+    assert.equal(social.twitter.images[0], '/caros-social-preview.png')
   }
 })
 

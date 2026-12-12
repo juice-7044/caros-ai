@@ -1,3 +1,4 @@
+import { withRequestSocialPreview } from "@/lib/social-preview"
 import { withApprovedSeo } from "@/lib/approved-seo"
 import { positioningSocialMetadata } from "@/lib/positioning-metadata"
 import spanishCatalog from "@/messages/full/home-general.es.json"
@@ -12,7 +13,7 @@ import { PillarsGrid } from "@/components/caros/pillars-grid"
 import { Reveal } from "@/components/caros/reveal"
 import { CtaBand } from "@/components/caros/cta-band"
 
-export async function generateMetadata(): Promise<Metadata> {
+async function pageMetadata(): Promise<Metadata> {
   const locale = await getLocale()
   const metadata = translateSpanishData({
   title: "How It Works",
@@ -104,4 +105,8 @@ export default function HowItWorksPage() {
       <CtaBand />
     </>
   )
+}
+
+export async function generateMetadata(...args: Parameters<typeof pageMetadata>): Promise<Metadata> {
+  return withRequestSocialPreview(await pageMetadata(...args))
 }

@@ -1,3 +1,4 @@
+import { withRequestSocialPreview } from "@/lib/social-preview"
 import { withApprovedSeo } from "@/lib/approved-seo"
 import catalog from "@/messages/full/forms-legal.es.json"
 import { getLocale } from "next-intl/server"
@@ -9,7 +10,7 @@ import { AuditForm } from "@/components/caros/audit-form"
 import { Reveal } from "@/components/caros/reveal"
 import { Sunburst } from "@/components/caros/sunburst"
 
-export async function generateMetadata(): Promise<Metadata> {
+async function pageMetadata(): Promise<Metadata> {
   const locale = await getLocale()
   return withApprovedSeo(`/${locale}/revenue-audit`, translateSpanishData({
   title: "Revenue Audit Review",
@@ -224,4 +225,8 @@ export default async function RevenueAuditPage() {
 
     </>
   )
+}
+
+export async function generateMetadata(...args: Parameters<typeof pageMetadata>): Promise<Metadata> {
+  return withRequestSocialPreview(await pageMetadata(...args))
 }

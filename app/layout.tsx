@@ -39,7 +39,6 @@ export const metadata: Metadata = {
   },
   description: SITE_DESCRIPTION,
   applicationName: "CAROS",
-  generator: "v0.app",
   keywords: [
     "customer relationship management",
     "lead and inquiry management software",
@@ -76,9 +75,9 @@ export const metadata: Metadata = {
     locale: "en_US",
     images: [
       {
-        url: "/caros-logo.png",
+        url: "/caros-social-preview.png",
         width: 1200,
-        height: 800,
+        height: 630,
         alt: "CAROS — Customer Acquisition & Revenue Operating System",
       },
     ],
@@ -87,7 +86,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "CAROS — One Dashboard. One Unified Revenue Operating System.",
     description: SITE_DESCRIPTION,
-    images: ["/caros-logo.png"],
+    images: ["/caros-social-preview.png"],
   },
   robots: {
     index: true,

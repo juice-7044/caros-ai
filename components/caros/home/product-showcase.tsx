@@ -61,7 +61,7 @@ export function ProductShowcase() {
                 style={{ left: pct(h.x, IMG_W), top: pct(h.y, VISIBLE_H) }}
                 className="caros-hotspot absolute z-10 flex size-8 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold"
               >
-                <span aria-hidden className={`caros-hotspot-dot block size-4 rounded-full border-2 border-white bg-gold shadow-md transition-transform ${isOn ? "scale-125" : ""}`} />
+                <span aria-hidden className={`caros-hotspot-dot block size-4 rounded-full border-2 border-white bg-gold shadow-md shadow-shadow-gold transition-transform ${isOn ? "scale-125" : ""}`} />
               </button>
             )
           })}

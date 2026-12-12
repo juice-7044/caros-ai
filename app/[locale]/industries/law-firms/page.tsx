@@ -1,3 +1,4 @@
+import { withRequestSocialPreview } from "@/lib/social-preview"
 import { withApprovedSeo } from "@/lib/approved-seo"
 import { getLocale } from "next-intl/server"
 import { spanishTranslator, translateSpanishData, localeHref } from "@/lib/spanish"
@@ -63,7 +64,7 @@ const englishMetadata: Metadata = {
   },
 }
 
-export async function generateMetadata(_props: unknown, parent: ResolvingMetadata): Promise<Metadata> {
+async function pageMetadata(_props: unknown, parent: ResolvingMetadata): Promise<Metadata> {
   const locale = await getLocale()
   const metadata = translateSpanishData(englishMetadata, locale, catalog)
   const path = "/industries/law-firms"
@@ -172,4 +173,8 @@ export default async function LawFirmsPage() {
       />
     </>
   )
+}
+
+export async function generateMetadata(...args: Parameters<typeof pageMetadata>): Promise<Metadata> {
+  return withRequestSocialPreview(await pageMetadata(...args))
 }

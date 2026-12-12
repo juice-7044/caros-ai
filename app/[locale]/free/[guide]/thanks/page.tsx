@@ -1,3 +1,4 @@
+import { withRequestSocialPreview } from "@/lib/social-preview"
 import type { Metadata } from "next"
 import { notFound } from "next/navigation"
 import { Download, CalendarCheck } from "lucide-react"
@@ -12,7 +13,7 @@ export function generateStaticParams() {
   return LEAD_MAGNETS.map((m) => ({ guide: m.slug }))
 }
 
-export async function generateMetadata({ params }: Params): Promise<Metadata> {
+async function pageMetadata({ params }: Params): Promise<Metadata> {
   const { guide } = await params
   const m = leadMagnet(guide)
   return m ? { title: m.thanksTitle, robots: { index: false, follow: false } } : {}
@@ -46,4 +47,8 @@ export default async function LeadMagnetThanks({ params }: Params) {
       </section>
     </main>
   )
+}
+
+export async function generateMetadata(...args: Parameters<typeof pageMetadata>): Promise<Metadata> {
+  return withRequestSocialPreview(await pageMetadata(...args))
 }

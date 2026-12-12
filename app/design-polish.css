@@ -1,0 +1,64 @@
+/* Numbered polish rules extend, not replace, the existing CAROS system. */
+:root {
+  --motion-fast: 150ms;
+  --motion-ui: 300ms;
+  --motion-reveal: 800ms;
+  --ease-ui: cubic-bezier(.22,1,.36,1);
+}
+/* 03: zero motion is an accessibility choice, not a slow animation. */
+@media (prefers-reduced-motion:reduce) {
+  *,*::before,*::after { animation:none!important; transition:none!important; scroll-behavior:auto!important; }
+  .reveal { opacity:1!important; transform:none!important; }
+}
+/* 05: action labels stay on one line; long-form disclosure questions remain readable. */
+:is(a.inline-flex,.pricing-primary,.pricing-secondary,button[type=submit],button:not([aria-controls]):not(:has(p,h2,h3))) { white-space:nowrap; }
+:is(a.inline-flex,.pricing-primary,.pricing-secondary,button[type=submit]) { max-inline-size:100%; min-inline-size:0; }
+[data-caros-footer-bar]>div { flex-wrap:wrap; }
+[data-caros-footer-bar] button { flex-shrink:0; }
+@media(max-width:767px) {
+  :is(a.inline-flex,.pricing-primary,.pricing-secondary,button[type=submit]) {
+    font-size:clamp(var(--action-font-min),3.5vw,1rem)!important;
+    padding-inline:var(--action-inline-compact)!important; gap:var(--action-gap-compact)!important;
+  }
+}
+.pricing-page .pricing-capability-buttons { grid-template-columns:repeat(auto-fit,minmax(min(100%,var(--action-grid-min)),1fr)); }
+.pricing-page .pricing-capability-buttons button { min-inline-size:0; }
+/* 07: use the loaded JetBrains family and its zero feature for identifiers. */
+:is(code,pre,kbd,samp,.font-mono,[data-identifier],input[autocomplete=one-time-code],.pricing-stage-index,.pricing-capability-buttons button span) {
+  font-family:var(--font-mono); font-variant-numeric:slashed-zero tabular-nums; font-feature-settings:"zero" 1;
+}
+/* 08: overlapping menu layers fade once at the parent, never multiply opacity. */
+#caros-mobile-menu * { transition-property:transform,color,background-color,border-color; }
+.reveal .reveal { opacity:1; transition-property:transform; }
+html:has(header [aria-controls=caros-mobile-menu][aria-expanded=true]) [data-caros-voice-widget][data-phase=idle] { visibility:hidden; pointer-events:none; }
+/* 09: indicators overhang their labels and animate in place, not by width/left. */
+.nav-indicator { inset-inline:calc(var(--nav-indicator-overhang) * -1); }
+/* 11: one visible keyboard ring for native and custom interactive elements. */
+:where(a[href],button,input:not([type=hidden]),select,textarea,summary,[tabindex]:not([tabindex="-1"]),[role=button],[role=link],[role=menuitem],[role=tab],[role=option]):focus-visible {
+  outline:var(--focus-ring-width) solid var(--ring)!important;
+  outline-offset:var(--focus-ring-offset)!important;
+}
+.bg-ink :where(a[href],button,input,select,textarea,summary):focus-visible,
+.pricing-studio :where(a[href],button,select,summary):focus-visible { outline-color:var(--gold-champagne)!important; }
+/* 12: clip accidental document overflow without breaking sticky UI; content wraps or scrolls locally. */
+html,body { overflow-x:clip; max-inline-size:100%; }
+/* Base-layer defaults: Tailwind utilities (break-*, font-semibold/bold) still win. */
+@layer base {
+  body { overflow-wrap:break-word; }
+  :where(main,footer) :where(p,li,dd,dt,td,th,a,h1,h2,h3,h4,label) { overflow-wrap:break-word; }
+  :where(pre,code) { max-inline-size:100%; overflow-x:auto; }
+  :where(main,footer) table { max-inline-size:100%; }
+  :where(main,footer) :where(img,video,canvas,svg,iframe) { max-inline-size:100%; }
+  /* 13: text under 16px is never regular/light. */
+  /* Class specificity beats preflight's button font reset; utilities layer still wins. */
+  :is(.text-xs,.text-sm,[class*="text-[0."],[class*="text-[9px]"],[class*="text-[10px]"],[class*="text-[11px]"],[class*="text-[12px]"],[class*="text-[13px]"],[class*="text-[14px]"],[class*="text-[15px]"]) { font-weight:var(--small-text-weight); }
+}
+:where(.pricing-secondary,.pricing-eyebrow,.pricing-audience,.pricing-small,.pricing-qualifier,.pricing-terms-link,.pricing-hint,.pricing-stage-value,.pricing-stage-selector,.pricing-stage-index,.pricing-capability-buttons button,.pricing-all-capabilities,.pricing-explorer-heading>p,.pricing-motion-controls button,.pricing-commercial,.pricing-page summary,.pricing-toolbar p,.pricing-workbench-intro,.pricing-fallback p) { font-weight:var(--small-text-weight); }
+@media(max-width:767px){ :where(.pricing-intro,.pricing-capability-copy p) { font-weight:var(--small-text-weight); } }
+/* 14: alerts carry an icon, words and heavier type, so colour is never the only signal. */
+.status-alert { display:flex; align-items:flex-start; gap:.5rem; font-weight:700; }
+.status-alert svg { margin-block-start:.15em; }
+/* 16: default shadows are re-based on the site neutral hue in polish-tokens.css (@theme). */
+/* 17: opening quotes hang outside the measure so the first letter aligns with the column. */
+@layer base { :where(p,li,dd,blockquote,figcaption) { hanging-punctuation:first allow-end; } }
+@supports not (hanging-punctuation:first) { .hang-quote { text-indent:var(--hang-quote-indent); } }

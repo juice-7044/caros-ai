@@ -1,6 +1,7 @@
 "use client"
 
 import { useEffect, useRef } from "react"
+import { createMotionBudget } from "@/lib/motion-budget"
 
 /**
  * Rotating ASCII globe (from the Optimus template hero), retinted for the
@@ -37,8 +38,11 @@ export function AnimatedGlobe() {
     let running = false
     let visible = true
     let frames = 0
+    const budget = createMotionBudget()
 
     const render = () => {
+      const limited = budget.sample(performance.now())
+      canvas.dataset.motionQuality = limited ? "static-low-fps" : "animated"
       const rect = canvas.getBoundingClientRect()
       ctx.clearRect(0, 0, rect.width, rect.height)
 
@@ -52,8 +56,9 @@ export function AnimatedGlobe() {
 
       const points: { x: number; y: number; z: number; char: string }[] = []
 
-      for (let phi = 0; phi < Math.PI * 2; phi += 0.15) {
-        for (let theta = 0; theta < Math.PI; theta += 0.15) {
+      const detail = rect.width < 600 ? 0.3 : 0.22
+      for (let phi = 0; phi < Math.PI * 2; phi += detail) {
+        for (let theta = 0; theta < Math.PI; theta += detail) {
           const x = Math.sin(theta) * Math.cos(phi + time * 0.5)
           const y = Math.sin(theta) * Math.sin(phi + time * 0.5)
           const z = Math.cos(theta)
@@ -95,7 +100,7 @@ export function AnimatedGlobe() {
       // Exposed for browser checks: proves the orb painted and, in normal motion, keeps advancing.
       canvas.dataset.frame = String((frames += 1))
 
-      if (reduceMotion) {
+      if (reduceMotion || limited) {
         running = false
         return
       }
@@ -104,7 +109,7 @@ export function AnimatedGlobe() {
     }
 
     const start = () => {
-      if (running) return
+      if (running || budget.limited) return
       running = true
       render()
     }

@@ -1,3 +1,4 @@
+import { withRequestSocialPreview } from "@/lib/social-preview"
 import { withApprovedSeo } from "@/lib/approved-seo"
 import type { Metadata } from "next";
 import { getTranslations } from "next-intl/server";
@@ -10,7 +11,7 @@ import { DEMO_URL } from "@/lib/home-nav";
 import { AUDIT_HREF } from "@/lib/site";
 import { positioningSocialMetadata } from "@/lib/positioning-metadata";
 
-export async function generateMetadata({
+async function pageMetadata({
   params,
 }: {
   params: Promise<{ locale: string }>;
@@ -286,4 +287,8 @@ function Section({
       </div>
     </section>
   );
+}
+
+export async function generateMetadata(...args: Parameters<typeof pageMetadata>): Promise<Metadata> {
+  return withRequestSocialPreview(await pageMetadata(...args))
 }

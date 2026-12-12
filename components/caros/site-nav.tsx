@@ -53,7 +53,7 @@ export function SiteNav() {
     >
       <nav
         className={cn(
-          "mx-auto transition-all duration-500",
+          "relative z-50 mx-auto transition-all duration-500",
           scrolled || open
             ? "max-w-[1200px] xl:max-w-[min(92vw,1800px)] rounded-2xl border border-foreground/10 bg-background/80 shadow-lg backdrop-blur-xl"
             : "max-w-[1400px] xl:max-w-[min(94vw,2560px)] border border-transparent bg-transparent",
@@ -144,7 +144,7 @@ export function SiteNav() {
                     className="group relative text-sm text-foreground/70 transition-colors duration-300 hover:text-foreground"
                   >
                     {navLabels[link.href] ?? t(link.labelKey)}
-                    <span className="absolute -bottom-1 left-0 h-px w-0 bg-gold transition-all duration-300 group-hover:w-full" />
+                    <span className="nav-indicator absolute -bottom-1 h-px origin-center scale-x-0 bg-gold transition-transform duration-300 group-hover:scale-x-100" />
                   </a>
                 )
               }
@@ -161,8 +161,8 @@ export function SiteNav() {
                   {navLabels[link.href] ?? t(link.labelKey)}
                   <span
                     className={cn(
-                      "absolute -bottom-1 left-0 h-px bg-gold transition-all duration-300",
-                      active ? "w-full" : "w-0 group-hover:w-full",
+                      "nav-indicator absolute -bottom-1 h-px origin-center bg-gold transition-transform duration-300",
+                      active ? "scale-x-100" : "scale-x-0 group-hover:scale-x-100",
                     )}
                   />
                 </Link>
@@ -190,6 +190,7 @@ export function SiteNav() {
             className="p-2 text-foreground lg:hidden"
             aria-label={t("toggleMenu")}
             aria-expanded={open}
+            aria-controls="caros-mobile-menu"
           >
             {open ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
           </button>
@@ -198,6 +199,8 @@ export function SiteNav() {
 
       {/* Mobile full-screen overlay (light) */}
       <div
+        id="caros-mobile-menu"
+        inert={!open}
         className={cn(
           "fixed inset-0 top-0 z-40 flex flex-col bg-background px-8 pb-8 pt-28 transition-all duration-500 lg:hidden",
           open ? "pointer-events-auto opacity-100" : "pointer-events-none opacity-0",
@@ -211,7 +214,7 @@ export function SiteNav() {
                   key={link.href}
                   className={cn(
                     "transition-all duration-500",
-                    open ? "translate-y-0 opacity-100" : "translate-y-4 opacity-0",
+                    open ? "translate-y-0" : "translate-y-4",
                   )}
                   style={{ transitionDelay: open ? `${i * 60}ms` : "0ms" }}
                 >
@@ -245,7 +248,7 @@ export function SiteNav() {
                   onClick={() => setOpen(false)}
                   className={cn(
                     "font-display text-4xl text-foreground transition-all duration-500 hover:text-gold",
-                    open ? "translate-y-0 opacity-100" : "translate-y-4 opacity-0",
+                    open ? "translate-y-0" : "translate-y-4",
                   )}
                   style={{ transitionDelay: open ? `${i * 60}ms` : "0ms" }}
                 >
@@ -260,7 +263,7 @@ export function SiteNav() {
                 onClick={() => setOpen(false)}
                 className={cn(
                   "font-display text-4xl text-foreground transition-all duration-500 hover:text-gold",
-                  open ? "translate-y-0 opacity-100" : "translate-y-4 opacity-0",
+                  open ? "translate-y-0" : "translate-y-4",
                 )}
                 style={{ transitionDelay: open ? `${i * 60}ms` : "0ms" }}
               >
@@ -273,7 +276,7 @@ export function SiteNav() {
             onClick={() => setOpen(false)}
             className={cn(
               "font-display text-4xl text-gold transition-all duration-500",
-              open ? "translate-y-0 opacity-100" : "translate-y-4 opacity-0",
+              open ? "translate-y-0" : "translate-y-4",
             )}
             style={{ transitionDelay: open ? `${NAV_LINKS.length * 60}ms` : "0ms" }}
           >

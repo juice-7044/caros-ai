@@ -72,7 +72,7 @@ function ThankYouContent() {
   }
 
   return (
-    <div className="min-h-screen bg-ink text-ink-foreground">
+    <div className="min-h-svh bg-ink text-ink-foreground">
       <main className="mx-auto flex w-full max-w-2xl flex-col px-6 py-12 sm:px-8 sm:py-16 lg:py-20">
         <header className="flex items-center justify-between">
           <a href={localeHref("/", locale)} aria-label={tr("CAROS home")} className="font-display text-xl tracking-[0.2em] text-gold">{tr("CAROS")}</a>
@@ -165,7 +165,7 @@ function ThankYouContent() {
 
 export default function ThankYouPage() {
   return (
-    <Suspense fallback={<div className="min-h-screen bg-ink" />}>
+    <Suspense fallback={<div className="min-h-svh bg-ink" />}>
       <ThankYouContent />
     </Suspense>
   )

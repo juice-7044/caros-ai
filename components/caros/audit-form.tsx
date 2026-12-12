@@ -6,12 +6,12 @@ import { localeHref } from "@/lib/spanish"
 import { useRef, useState, type FormEvent } from "react"
 import { track } from "@/lib/analytics-client"
 import Link from "next/link"
-import { ArrowRight, Check, Loader2 } from "lucide-react"
+import { ArrowRight, Check, CircleAlert, Loader2 } from "lucide-react"
 import { REVENUE_AUDIT, submitRevenueAudit } from "@/lib/revenue-audit-form"
 import { auditBookPageHref } from "@/lib/site"
 import { Sunburst } from "./sunburst"
 
-const fieldClass = "w-full rounded-lg border border-ink-border bg-ink px-4 py-3.5 text-ink-foreground outline-none transition-colors focus:border-gold"
+const fieldClass = "w-full rounded-lg border border-ink-border bg-ink px-4 py-3.5 text-ink-foreground transition-colors focus:border-gold"
 const errorMessage = "We could not send your request. Please try again. Your information is still here."
 
 export function AuditForm() {
@@ -74,7 +74,7 @@ export function AuditForm() {
         field.setCustomValidity(tr(field.validity.typeMismatch ? "Please enter a valid email address." : "Please complete this field."))
       }}
       onInput={(event) => (event.target as HTMLInputElement).setCustomValidity("")}
-      aria-busy={submitting} className="rounded-2xl border border-ink-border bg-ink/60 p-6 sm:p-8 lg:p-12">
+      aria-busy={submitting} className="rounded-2xl border border-ink-border bg-ink/60 p-4 sm:p-8 lg:p-12">
       <div className="grid gap-6 sm:grid-cols-2">
         {REVENUE_AUDIT.fields.filter(field => field.type !== "checkbox").map(field => {
           const id = `audit-${field.name}`
@@ -89,7 +89,7 @@ export function AuditForm() {
       <div className="mt-6 flex items-start gap-3">
         <input id="audit-sms_consent" name="sms_consent" type="checkbox" value={REVENUE_AUDIT.checkboxValue}
           aria-describedby={es ? "audit-sms-language" : undefined}
-          className="mt-0.5 h-5 w-5 shrink-0 cursor-pointer rounded border border-ink-border bg-ink accent-gold outline-none focus-visible:ring-2 focus-visible:ring-gold" />
+          className="mt-0.5 h-5 w-5 shrink-0 cursor-pointer rounded border border-ink-border bg-ink accent-gold focus-visible:ring-2 focus-visible:ring-gold" />
         <label lang="en" htmlFor="audit-sms_consent" className="cursor-pointer text-xs leading-relaxed text-ink-muted">{wordingBeforePrivacy}<Link href={localeHref("/privacy", locale)} className="font-medium text-gold underline underline-offset-4">Privacy Policy</Link>{" and "}<Link href={localeHref("/terms", locale)} className="font-medium text-gold underline underline-offset-4">Terms &amp; Conditions</Link>.</label>
       </div>
       {es && <p id="audit-sms-language" lang="es" className="mt-3 text-xs leading-relaxed text-ink-muted">El consentimiento para SMS se muestra en inglés con el texto aprobado.</p>}
@@ -99,7 +99,7 @@ export function AuditForm() {
       <button type="submit" disabled={submitting} className="group mt-8 inline-flex min-h-16 w-full items-center justify-center gap-2 rounded-full bg-gold px-6 py-4 text-lg font-semibold text-gold-foreground transition-all hover:bg-gold/90 disabled:cursor-not-allowed disabled:opacity-70">
         {submitting ? <><Loader2 className="h-5 w-5 animate-spin" aria-hidden="true" />{tr("Submitting...")}</> : <>{tr("Request My Revenue Audit")}<ArrowRight className="h-5 w-5 shrink-0" aria-hidden="true" /></>}
       </button>
-      {error ? <p role="alert" className="mt-4 text-center text-sm font-medium text-red-400">{tr(errorMessage)}</p> :
+      {error ? <p role="alert" className="status-alert mt-4 justify-center text-sm text-red-300"><CircleAlert className="h-4 w-4 shrink-0" aria-hidden="true" />{tr(errorMessage)}</p> :
         <p className="mt-4 text-center text-sm text-ink-muted">{tr("No cost. No obligation. Just a clear picture of where your revenue is going.")}</p>}
     </form>
   )

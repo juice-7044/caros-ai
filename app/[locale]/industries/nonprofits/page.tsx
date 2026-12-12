@@ -1,3 +1,4 @@
+import { withRequestSocialPreview } from "@/lib/social-preview"
 import { withApprovedSeo } from "@/lib/approved-seo"
 import type { Metadata } from "next"
 import { getLocale } from "next-intl/server"
@@ -25,7 +26,7 @@ import { NonprofitConsultationForm } from "@/components/caros/nonprofit-consulta
 
 const SITE_URL = "https://getcaros.com"
 
-export async function generateMetadata(): Promise<Metadata> {
+async function pageMetadata(): Promise<Metadata> {
   const locale = await getLocale()
   const industry = getLocalizedIndustry("nonprofits", locale)
   if (!industry) return {}
@@ -129,4 +130,8 @@ export default async function NonprofitsPage() {
       <CtaBand headline={industry.ctaHeadline} sub={industry.ctaSub} />
     </div>
   )
+}
+
+export async function generateMetadata(...args: Parameters<typeof pageMetadata>): Promise<Metadata> {
+  return withRequestSocialPreview(await pageMetadata(...args))
 }

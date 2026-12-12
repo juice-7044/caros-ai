@@ -5,12 +5,12 @@ import { useSpanish } from "@/lib/use-spanish"
 
 import { useState, type FormEvent } from "react"
 import { sendLead } from "@/lib/caros-leads"
-import { ArrowRight, Check } from "lucide-react"
+import { ArrowRight, Check, CircleAlert } from "lucide-react"
 import { Sunburst } from "./sunburst"
 import { cn } from "@/lib/utils"
 
 const fieldClass =
-  "h-13 w-full rounded-lg border border-ink-border bg-ink px-4 py-3.5 text-ink-foreground placeholder:text-ink-muted/60 outline-none transition-colors focus:border-gold"
+  "h-13 w-full rounded-lg border border-ink-border bg-ink px-4 py-3.5 text-ink-foreground placeholder:text-ink-muted/60 transition-colors focus:border-gold"
 
 function Label({ children, htmlFor }: { children: React.ReactNode; htmlFor: string }) {
   return (
@@ -148,7 +148,8 @@ export function NonprofitConsultationForm() {
         </div>
 
         {error ? (
-          <p role="alert" className="sm:col-span-2 rounded-lg border border-red-500/40 bg-red-500/10 px-4 py-3 text-sm text-red-300">
+          <p role="alert" className="status-alert sm:col-span-2 rounded-lg border-2 border-red-500/60 bg-red-500/10 px-4 py-3 text-sm text-red-300">
+            <CircleAlert className="h-4 w-4 shrink-0" aria-hidden="true" />
             {tr(error)}
           </p>
         ) : null}

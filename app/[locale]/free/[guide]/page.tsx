@@ -1,3 +1,4 @@
+import { withRequestSocialPreview } from "@/lib/social-preview"
 import { withApprovedSeo } from "@/lib/approved-seo"
 import type { Metadata } from "next"
 import Image from "next/image"
@@ -13,7 +14,7 @@ export function generateStaticParams() {
   return LEAD_MAGNETS.map((m) => ({ guide: m.slug }))
 }
 
-export async function generateMetadata({ params }: Params): Promise<Metadata> {
+async function pageMetadata({ params }: Params): Promise<Metadata> {
   const { guide, locale } = await params
   const m = leadMagnet(guide)
   if (!m) return {}
@@ -81,4 +82,8 @@ export default async function LeadMagnetPage({ params }: Params) {
       </section>
     </main>
   )
+}
+
+export async function generateMetadata(...args: Parameters<typeof pageMetadata>): Promise<Metadata> {
+  return withRequestSocialPreview(await pageMetadata(...args))
 }

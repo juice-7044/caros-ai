@@ -1,3 +1,4 @@
+import { withRequestSocialPreview } from "@/lib/social-preview"
 import catalog from "@/messages/full/forms-legal.es.json"
 import { getLocale } from "next-intl/server"
 import { spanishTranslator, translateSpanishData } from "@/lib/spanish"
@@ -13,7 +14,7 @@ import {
 } from "@/components/caros/legal/legal-doc"
 import { COMPANY_NAME, COMPANY_EMAIL, COMPANY_EMAIL_HREF } from "@/lib/site"
 
-export async function generateMetadata(): Promise<Metadata> {
+async function pageMetadata(): Promise<Metadata> {
   const locale = await getLocale()
   return translateSpanishData({
   title: "Terms & Conditions",
@@ -176,4 +177,8 @@ export default async function TermsPage() {
       </LegalSection>
     </LegalDoc>
   )
+}
+
+export async function generateMetadata(...args: Parameters<typeof pageMetadata>): Promise<Metadata> {
+  return withRequestSocialPreview(await pageMetadata(...args))
 }

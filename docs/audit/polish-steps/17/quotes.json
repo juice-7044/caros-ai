@@ -1,0 +1,116 @@
+[
+  {
+    "path": "/en/about",
+    "width": 320,
+    "items": [
+      {
+        "quote": "“",
+        "quoteLeft": -7.5,
+        "letterLeft": -0.5
+      }
+    ]
+  },
+  {
+    "path": "/es/about",
+    "width": 320,
+    "items": [
+      {
+        "quote": "“",
+        "quoteLeft": -7.5,
+        "letterLeft": -0.5
+      }
+    ]
+  },
+  {
+    "path": "/en",
+    "width": 320,
+    "items": []
+  },
+  {
+    "path": "/en/diagnostic",
+    "width": 320,
+    "items": [
+      {
+        "quote": "“",
+        "quoteLeft": -6.7,
+        "letterLeft": -0.4
+      }
+    ]
+  },
+  {
+    "path": "/en/about",
+    "width": 768,
+    "items": [
+      {
+        "quote": "“",
+        "quoteLeft": -7.5,
+        "letterLeft": -0.5
+      }
+    ]
+  },
+  {
+    "path": "/es/about",
+    "width": 768,
+    "items": [
+      {
+        "quote": "“",
+        "quoteLeft": -7.5,
+        "letterLeft": -0.5
+      }
+    ]
+  },
+  {
+    "path": "/en",
+    "width": 768,
+    "items": []
+  },
+  {
+    "path": "/en/diagnostic",
+    "width": 768,
+    "items": [
+      {
+        "quote": "“",
+        "quoteLeft": -6.7,
+        "letterLeft": -0.4
+      }
+    ]
+  },
+  {
+    "path": "/en/about",
+    "width": 1440,
+    "items": [
+      {
+        "quote": "“",
+        "quoteLeft": -7.5,
+        "letterLeft": -0.5
+      }
+    ]
+  },
+  {
+    "path": "/es/about",
+    "width": 1440,
+    "items": [
+      {
+        "quote": "“",
+        "quoteLeft": -7.5,
+        "letterLeft": -0.5
+      }
+    ]
+  },
+  {
+    "path": "/en",
+    "width": 1440,
+    "items": []
+  },
+  {
+    "path": "/en/diagnostic",
+    "width": 1440,
+    "items": [
+      {
+        "quote": "“",
+        "quoteLeft": -6.7,
+        "letterLeft": -0.4
+      }
+    ]
+  }
+]

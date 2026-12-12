@@ -2,7 +2,7 @@
 
 import { useRef, useState, type FormEvent } from "react"
 import { useRouter } from "next/navigation"
-import { ArrowRight, Loader2 } from "lucide-react"
+import { ArrowRight, CircleAlert, Loader2 } from "lucide-react"
 import { sendLead } from "@/lib/caros-leads"
 import { track } from "@/lib/analytics-client"
 import { LEAD_MAGNET_TRADES, type LeadMagnet } from "@/lib/lead-magnets"
@@ -11,7 +11,7 @@ import { LEAD_MAGNET_TRADES, type LeadMagnet } from "@/lib/lead-magnets"
 // browser (lib/caros-leads.ts), then opens the thank-you page with the instant download. Texts are never sent without
 // the matching box ticked; the guide and a few short follow-up emails come from CAROS, each with a stop link.
 const fieldClass =
-  "h-12 w-full rounded-lg border border-border bg-background px-4 text-foreground placeholder:text-muted-foreground/70 outline-none transition-colors focus:border-gold"
+  "h-12 w-full rounded-lg border border-border bg-background px-4 text-foreground placeholder:text-muted-foreground/70 transition-colors focus:border-gold"
 
 export const SMS_CONSENT =
   "By checking this box, I consent to receive non-marketing text messages from CAROS about my guide request and Free Business Audit scheduling. Message frequency varies, message & data rates may apply. Text HELP for assistance, reply STOP to opt out."
@@ -93,7 +93,7 @@ export function LeadMagnetForm({ magnet, locale, thanksHref }: { magnet: LeadMag
           <span>{MARKETING_CONSENT}</span>
         </label>
       </div>
-      {error && <p role="alert" className="mt-5 rounded-lg border border-destructive/40 bg-destructive/10 px-4 py-3 text-sm text-destructive">{error}</p>}
+      {error && <p role="alert" className="status-alert mt-5 rounded-lg border-2 border-destructive/60 bg-destructive/10 px-4 py-3 text-sm text-destructive"><CircleAlert className="h-4 w-4 shrink-0" aria-hidden="true" />{error}</p>}
       <button type="submit" disabled={submitting} className="mt-6 inline-flex h-12 w-full items-center justify-center gap-2 rounded-lg bg-gold font-bold text-ink transition-opacity hover:opacity-90 disabled:opacity-60">
         {submitting ? <Loader2 className="h-4 w-4 animate-spin" /> : null}
         Send me the guide

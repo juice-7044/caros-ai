@@ -1,3 +1,4 @@
+import { withRequestSocialPreview } from "@/lib/social-preview"
 import { positioningSocialMetadata } from "@/lib/positioning-metadata"
 import spanishCatalog from "@/messages/full/home-general.es.json"
 import { getLocale } from "next-intl/server"
@@ -11,7 +12,7 @@ import { Reveal } from "@/components/caros/reveal"
 import { AUDIT_URL } from "@/lib/site"
 import { LEAD_MAGNETS } from "@/lib/lead-magnets"
 
-export async function generateMetadata(): Promise<Metadata> {
+async function pageMetadata(): Promise<Metadata> {
   const locale = await getLocale()
   const metadata = translateSpanishData({
   title: "Free Resources",
@@ -66,4 +67,8 @@ export default async function ResourcesPage() {
       </section>
     </main>
   )
+}
+
+export async function generateMetadata(...args: Parameters<typeof pageMetadata>): Promise<Metadata> {
+  return withRequestSocialPreview(await pageMetadata(...args))
 }

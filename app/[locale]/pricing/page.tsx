@@ -1,3 +1,4 @@
+import { withRequestSocialPreview } from "@/lib/social-preview"
 import { withApprovedSeo } from "@/lib/approved-seo"
 import type { Metadata } from "next"
 import { spanishTranslator } from "@/lib/spanish"
@@ -9,7 +10,7 @@ import { PricingStudio } from "@/components/caros/pricing-studio"
 import { PricingTerms } from "@/components/caros/pricing-terms"
 import "./pricing-studio.css"
 
-export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
+async function pageMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params
   const tr = spanishTranslator(locale, catalog)
   const title = tr("Pricing")
@@ -28,4 +29,8 @@ export default async function PricingPage({ params }: { params: Promise<{ locale
     <PricingStudio locale={locale} />
     <section className="pricing-commercial"><div className="pricing-container"><p>{t.termsBody}</p><details id="pricing-commercial-terms"><summary>{t.terms}</summary><PricingTerms /></details></div></section>
   </div>
+}
+
+export async function generateMetadata(...args: Parameters<typeof pageMetadata>): Promise<Metadata> {
+  return withRequestSocialPreview(await pageMetadata(...args))
 }

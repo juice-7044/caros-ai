@@ -34,7 +34,7 @@ const faqs = [
 function DashboardVisual() {
   const { tr, localize } = useSpanish(catalog)
 
-  return <div className="relative overflow-hidden rounded-[2rem] border border-white/10 bg-[#101719] p-5 text-white shadow-2xl sm:p-7">
+  return <div className="relative overflow-hidden rounded-[2rem] border border-white/10 bg-[#101719] p-5 text-white shadow-2xl shadow-shadow-teal sm:p-7">
     <div className="absolute -right-20 -top-20 size-64 rounded-full bg-gold/15 blur-3xl" />
     <div className="relative flex items-center justify-between border-b border-white/10 pb-5"><div><p className="text-xs font-semibold uppercase tracking-[0.2em] text-gold">{tr("CAROS / DEALERSHIP OS")}</p><p className="mt-2 text-sm text-white/55">{tr("Revenue performance · sample data")}</p></div><span className="flex items-center gap-2 rounded-full border border-emerald-400/30 px-3 py-1.5 text-xs text-emerald-300"><span className="size-1.5 rounded-full bg-emerald-300" /> {tr("Live view")}</span></div>
     <div className="relative mt-6 grid grid-cols-2 gap-3 sm:grid-cols-4">{localize([["New leads", "248", "+18%"], ["Test drives", "64", "+12%"], ["Response time", "2m 14s", "-36%"], ["Pipeline", "$184k", "+24%"]]).map(([label, value, delta]) => <div key={label} className="rounded-2xl border border-white/10 bg-white/[0.04] p-4"><p className="text-xs text-white/50">{label}</p><p className="mt-3 text-xl font-semibold tracking-tight sm:text-2xl">{value}</p><p className="mt-1 text-xs text-gold">{delta} {tr("vs. prior period")}</p></div>)}</div>
