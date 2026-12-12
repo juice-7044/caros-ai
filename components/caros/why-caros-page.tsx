@@ -291,7 +291,7 @@ function ConnectionDiagram() {
               onMouseLeave={() => { if (!locked) { setActive(null); setCard(null) } }}
               onFocus={() => activate(i)}
               onClick={() => { if (locked && active === i) closeAll(); else { setLocked(true); activate(i) } }}
-              className="group relative flex flex-col items-center gap-1.5 outline-none"
+              className="group relative flex flex-col items-center gap-1.5"
             >
               <span
                 className="flex items-center justify-center rounded-full transition-shadow duration-300"

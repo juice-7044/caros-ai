@@ -11,6 +11,8 @@
   --action-gap-compact: .375rem;
   --action-grid-min: 14rem;
   --nav-indicator-overhang: .5rem;
+  --focus-ring-width: .1875rem;
+  --focus-ring-offset: .1875rem;
   --neutral-0: oklch(1 0 var(--neutral-hue));
   --neutral-50: oklch(.98 .004 var(--neutral-hue));
   --neutral-100: oklch(.96 .006 var(--neutral-hue));

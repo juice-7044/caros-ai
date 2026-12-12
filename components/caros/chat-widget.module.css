@@ -147,7 +147,7 @@
 .chatError .newChat { margin-top: 5px; padding-left: 0; }
 .chatComposer { display: flex; align-items: flex-end; gap: 6px; padding: 7px; border: 1px solid #c9a22755; border-radius: 12px; background: #0003; }
 .chatComposer:focus-within { border-color: var(--voice-gold); }
-.chatComposer textarea { flex: 1; width: 0; min-width: 0; min-height: 48px; max-height: 130px; margin: 0; padding: 7px; border: 0; border-radius: 6px; background: transparent; color: var(--voice-text); resize: vertical; font: inherit; font-size: 16px; line-height: 1.5; outline: none; }
+.chatComposer textarea { flex: 1; width: 0; min-width: 0; min-height: 48px; max-height: 130px; margin: 0; padding: 7px; border: 0; border-radius: 6px; background: transparent; color: var(--voice-text); resize: vertical; font: inherit; font-size: 16px; line-height: 1.5; }
 .chatComposer textarea::placeholder { color: #858477; font-size: 12px; }
 .sendMessage { display: grid; flex-shrink: 0; place-items: center; width: 42px; height: 42px; padding: 0; border: 1px solid var(--voice-gold); border-radius: 9px; background: var(--voice-gold); color: #15140c; }
 .sendMessage:disabled { opacity: .3; cursor: not-allowed; }

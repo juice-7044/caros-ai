@@ -1,0 +1,56 @@
+[
+  {
+    "path": "/en",
+    "width": 320,
+    "count": 18,
+    "bad": []
+  },
+  {
+    "path": "/en",
+    "width": 768,
+    "count": 18,
+    "bad": []
+  },
+  {
+    "path": "/en",
+    "width": 1440,
+    "count": 18,
+    "bad": []
+  },
+  {
+    "path": "/es/revenue-audit",
+    "width": 320,
+    "count": 18,
+    "bad": []
+  },
+  {
+    "path": "/es/revenue-audit",
+    "width": 768,
+    "count": 18,
+    "bad": []
+  },
+  {
+    "path": "/es/revenue-audit",
+    "width": 1440,
+    "count": 18,
+    "bad": []
+  },
+  {
+    "path": "/en/pricing",
+    "width": 320,
+    "count": 18,
+    "bad": []
+  },
+  {
+    "path": "/en/pricing",
+    "width": 768,
+    "count": 18,
+    "bad": []
+  },
+  {
+    "path": "/en/pricing",
+    "width": 1440,
+    "count": 18,
+    "bad": []
+  }
+]

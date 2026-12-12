@@ -100,7 +100,7 @@ export function ConsentBanner() {
       ref={ref} role="dialog" aria-modal="false" aria-labelledby="caros-consent-title" aria-describedby="caros-consent-body" data-caros-consent
       className="fixed inset-x-0 bottom-0 z-[9000] max-h-[60dvh] overflow-y-auto border-t border-foreground/15 bg-background p-4 shadow-[0_-8px_30px_rgba(0,0,0,0.18)] min-[720px]:inset-x-auto min-[720px]:bottom-4 min-[720px]:right-4 min-[720px]:w-[26rem] min-[720px]:max-h-[85dvh] min-[720px]:rounded-2xl min-[720px]:border"
     >
-      <h2 id="caros-consent-title" ref={headingRef} tabIndex={-1} className="text-base font-bold outline-none">{custom ? t("customTitle") : t("title")}</h2>
+      <h2 id="caros-consent-title" ref={headingRef} tabIndex={-1} className="text-base font-bold">{custom ? t("customTitle") : t("title")}</h2>
       {custom ? (
         <div className="mt-2 divide-y divide-foreground/10">
           <div className="py-3">

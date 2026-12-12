@@ -10,7 +10,7 @@ import { Sunburst } from "./sunburst"
 import { cn } from "@/lib/utils"
 
 const fieldClass =
-  "h-13 w-full rounded-lg border border-ink-border bg-ink px-4 py-3.5 text-ink-foreground placeholder:text-ink-muted/60 outline-none transition-colors focus:border-gold"
+  "h-13 w-full rounded-lg border border-ink-border bg-ink px-4 py-3.5 text-ink-foreground placeholder:text-ink-muted/60 transition-colors focus:border-gold"
 
 function Label({ children, htmlFor }: { children: React.ReactNode; htmlFor: string }) {
   return (

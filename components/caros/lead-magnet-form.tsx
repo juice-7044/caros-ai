@@ -11,7 +11,7 @@ import { LEAD_MAGNET_TRADES, type LeadMagnet } from "@/lib/lead-magnets"
 // browser (lib/caros-leads.ts), then opens the thank-you page with the instant download. Texts are never sent without
 // the matching box ticked; the guide and a few short follow-up emails come from CAROS, each with a stop link.
 const fieldClass =
-  "h-12 w-full rounded-lg border border-border bg-background px-4 text-foreground placeholder:text-muted-foreground/70 outline-none transition-colors focus:border-gold"
+  "h-12 w-full rounded-lg border border-border bg-background px-4 text-foreground placeholder:text-muted-foreground/70 transition-colors focus:border-gold"
 
 export const SMS_CONSENT =
   "By checking this box, I consent to receive non-marketing text messages from CAROS about my guide request and Free Business Audit scheduling. Message frequency varies, message & data rates may apply. Text HELP for assistance, reply STOP to opt out."

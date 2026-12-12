@@ -50,6 +50,11 @@ Base: `1c991bc` (includes the Revenue Audit booking-calendar release). Productio
 - Added regression tests rejecting hex colors in polish/pricing styles and px font sizes in the new polish layer.
 - **Not fully done:** the legacy chat widget module still has 79 component-scoped colour literals, and older pricing/body styles retain px type/spacing. Wholesale conversion would mechanically rename values without improving the system, with high regression risk in calls/chat; this needs a dedicated chat token pass.
 
+## 11 — Focus rings
+- Removed every `outline-none`/`outline:none` from CAROS and shared UI components, and replaced one navigation-menu focus suppression with a visible ring.
+- Added a tokenized `:focus-visible` ring and offset to links, buttons, form controls, summaries, ARIA controls and custom tabbable cards/items; dark sections use the champagne ring.
+- Keyboard test: 162 Tab focus stops across home, Spanish revenue audit and pricing at320/768/1440. Zero hidden or ringless focus stops.
+
 ## Limits and preserved decisions
 - Native Spanish review and untranslated Spanish guide bodies remain prior outstanding work; this polish does not change their copy meaning or release held SEO work.
 - FPS depends on the rendering device. Animation duration is not frame rate; only measured cadence can support an FPS claim.

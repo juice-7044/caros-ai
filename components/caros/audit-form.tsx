@@ -11,7 +11,7 @@ import { REVENUE_AUDIT, submitRevenueAudit } from "@/lib/revenue-audit-form"
 import { auditBookPageHref } from "@/lib/site"
 import { Sunburst } from "./sunburst"
 
-const fieldClass = "w-full rounded-lg border border-ink-border bg-ink px-4 py-3.5 text-ink-foreground outline-none transition-colors focus:border-gold"
+const fieldClass = "w-full rounded-lg border border-ink-border bg-ink px-4 py-3.5 text-ink-foreground transition-colors focus:border-gold"
 const errorMessage = "We could not send your request. Please try again. Your information is still here."
 
 export function AuditForm() {
@@ -89,7 +89,7 @@ export function AuditForm() {
       <div className="mt-6 flex items-start gap-3">
         <input id="audit-sms_consent" name="sms_consent" type="checkbox" value={REVENUE_AUDIT.checkboxValue}
           aria-describedby={es ? "audit-sms-language" : undefined}
-          className="mt-0.5 h-5 w-5 shrink-0 cursor-pointer rounded border border-ink-border bg-ink accent-gold outline-none focus-visible:ring-2 focus-visible:ring-gold" />
+          className="mt-0.5 h-5 w-5 shrink-0 cursor-pointer rounded border border-ink-border bg-ink accent-gold focus-visible:ring-2 focus-visible:ring-gold" />
         <label lang="en" htmlFor="audit-sms_consent" className="cursor-pointer text-xs leading-relaxed text-ink-muted">{wordingBeforePrivacy}<Link href={localeHref("/privacy", locale)} className="font-medium text-gold underline underline-offset-4">Privacy Policy</Link>{" and "}<Link href={localeHref("/terms", locale)} className="font-medium text-gold underline underline-offset-4">Terms &amp; Conditions</Link>.</label>
       </div>
       {es && <p id="audit-sms-language" lang="es" className="mt-3 text-xs leading-relaxed text-ink-muted">El consentimiento para SMS se muestra en inglés con el texto aprobado.</p>}

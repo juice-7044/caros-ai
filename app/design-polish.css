@@ -33,3 +33,10 @@
 html:has(header [aria-controls=caros-mobile-menu][aria-expanded=true]) [data-caros-voice-widget][data-phase=idle] { visibility:hidden; pointer-events:none; }
 /* 09: indicators overhang their labels and animate in place, not by width/left. */
 .nav-indicator { inset-inline:calc(var(--nav-indicator-overhang) * -1); }
+/* 11: one visible keyboard ring for native and custom interactive elements. */
+:where(a[href],button,input:not([type=hidden]),select,textarea,summary,[tabindex]:not([tabindex="-1"]),[role=button],[role=link],[role=menuitem],[role=tab],[role=option]):focus-visible {
+  outline:var(--focus-ring-width) solid var(--ring)!important;
+  outline-offset:var(--focus-ring-offset)!important;
+}
+.bg-ink :where(a[href],button,input,select,textarea,summary):focus-visible,
+.pricing-studio :where(a[href],button,select,summary):focus-visible { outline-color:var(--gold-champagne)!important; }
