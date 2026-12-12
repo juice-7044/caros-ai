@@ -45,6 +45,11 @@ Base: `1c991bc` (includes the Revenue Audit booking-calendar release). Productio
 - Desktop active/hover underline now extends past both label edges via a token and scales from center. It no longer animates width from the left, so the indicator does not jump sideways between items.
 - Existing industry dropdown rows already highlight the full padded row. Desktop1440 verified; mobile/tablet navigation retains its layout.
 
+## 10 — Design-system tokens
+- Converted every pricing-studio color literal to shared tokens/OKLab mixes; added champagne/deep-gold source tokens and tokenized the ring. Shared polish behavior uses tokens for action/indicator sizing.
+- Added regression tests rejecting hex colors in polish/pricing styles and px font sizes in the new polish layer.
+- **Not fully done:** the legacy chat widget module still has 79 component-scoped colour literals, and older pricing/body styles retain px type/spacing. Wholesale conversion would mechanically rename values without improving the system, with high regression risk in calls/chat; this needs a dedicated chat token pass.
+
 ## Limits and preserved decisions
 - Native Spanish review and untranslated Spanish guide bodies remain prior outstanding work; this polish does not change their copy meaning or release held SEO work.
 - FPS depends on the rendering device. Animation duration is not frame rate; only measured cadence can support an FPS claim.

@@ -17,7 +17,7 @@
 
   --border: var(--neutral-200);
   --input: var(--neutral-200);
-  --ring: #c9a227;
+  --ring: var(--gold);
 
   /* Ink = near-black dark sections */
   --ink: var(--neutral-950);
