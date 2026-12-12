@@ -1,0 +1,66 @@
+[
+  {
+    "locale": "en",
+    "width": 320,
+    "before": {
+      "inert": true,
+      "focusable": 42
+    },
+    "menuOpacity": "1",
+    "childOpacities": [
+      "1"
+    ],
+    "ctaHit": true,
+    "toggleHit": true,
+    "ctaHref": "https://demo.getcaros.com/",
+    "closed": true
+  },
+  {
+    "locale": "en",
+    "width": 768,
+    "before": {
+      "inert": true,
+      "focusable": 42
+    },
+    "menuOpacity": "1",
+    "childOpacities": [
+      "1"
+    ],
+    "ctaHit": true,
+    "toggleHit": true,
+    "ctaHref": "https://demo.getcaros.com/",
+    "closed": true
+  },
+  {
+    "locale": "es",
+    "width": 320,
+    "before": {
+      "inert": true,
+      "focusable": 42
+    },
+    "menuOpacity": "1",
+    "childOpacities": [
+      "1"
+    ],
+    "ctaHit": true,
+    "toggleHit": true,
+    "ctaHref": "https://demo.getcaros.com/",
+    "closed": true
+  },
+  {
+    "locale": "es",
+    "width": 768,
+    "before": {
+      "inert": true,
+      "focusable": 42
+    },
+    "menuOpacity": "1",
+    "childOpacities": [
+      "1"
+    ],
+    "ctaHit": true,
+    "toggleHit": true,
+    "ctaHref": "https://demo.getcaros.com/",
+    "closed": true
+  }
+]

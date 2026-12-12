@@ -27,3 +27,7 @@
 :is(code,pre,kbd,samp,.font-mono,[data-identifier],input[autocomplete=one-time-code],.pricing-stage-index,.pricing-capability-buttons button span) {
   font-family:var(--font-mono); font-variant-numeric:slashed-zero tabular-nums; font-feature-settings:"zero" 1;
 }
+/* 08: overlapping menu layers fade once at the parent, never multiply opacity. */
+#caros-mobile-menu * { transition-property:transform,color,background-color,border-color; }
+.reveal .reveal { opacity:1; transition-property:transform; }
+html:has(header [aria-controls=caros-mobile-menu][aria-expanded=true]) [data-caros-voice-widget][data-phase=idle] { visibility:hidden; pointer-events:none; }

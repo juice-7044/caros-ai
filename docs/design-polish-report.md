@@ -36,6 +36,11 @@ Base: `1c991bc` (includes the Revenue Audit booking-calendar release). Productio
 - Applied slashed-zero/tabular numerals and the loaded JetBrains Mono family to code, identifier and mono UI. Replaced the studio's unloaded Geist font variable.
 - Computed font-feature/variant evidence captured at320/768/1440. No access-code or form value changed.
 
+## 08 — Grouped fades
+- Mobile menu parent owns opacity; child items only move/change color. Nested reveals no longer multiply opacity.
+- Closed menu is inert; top navigation stays above its overlay. Idle widget launcher is temporarily hidden while the menu is open, eliminating the confirmed CTA obstruction without interrupting active calls.
+- Three-width screenshots plus explicit320/768 center-hit/open-close checks in both locales; nav destinations/copy untouched.
+
 ## Limits and preserved decisions
 - Native Spanish review and untranslated Spanish guide bodies remain prior outstanding work; this polish does not change their copy meaning or release held SEO work.
 - FPS depends on the rendering device. Animation duration is not frame rate; only measured cadence can support an FPS claim.
