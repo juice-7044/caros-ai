@@ -239,7 +239,7 @@ function ConnectionDiagram() {
       }
     `}</style>
 
-    <div className="relative mx-auto hidden h-[86vh] min-h-[680px] w-full max-w-[1200px] overflow-hidden sm:block" onClick={(e) => { if (e.target === e.currentTarget) closeAll() }}>
+    <div className="relative mx-auto hidden h-[86svh] min-h-[680px] w-full max-w-[1200px] overflow-hidden sm:block" onClick={(e) => { if (e.target === e.currentTarget) closeAll() }}>
       {/* drifting molecular dust */}
       <div className="pointer-events-none absolute inset-0" aria-hidden="true">
         {Array.from({ length: 80 }).map((_, i) => {

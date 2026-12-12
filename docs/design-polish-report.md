@@ -73,6 +73,10 @@ Base: `1c991bc` (includes the Revenue Audit booking-calendar release). Productio
   - Diagnostic high-leak result: warning icon and extra weight in addition to the existing result sentence.
 - Verified in a greyscale rendering at320/768/1440. No error was triggered by real submission.
 
+## 15 — Viewport height
+- Replaced every native viewport-height unit: route shell and thank-you page now use `min-h-svh`; Why CAROS stage uses `86svh`; shared toast and drawer limits use dynamic `dvh`. The homepage hero already used `min(100svh, 56rem)` and was kept.
+- Source search finds no `vh`, `h-screen`, `min-h-screen` or `max-h-screen` left in app/component code. Rendered at320/768/1440.
+
 ## Limits and preserved decisions
 - Native Spanish review and untranslated Spanish guide bodies remain prior outstanding work; this polish does not change their copy meaning or release held SEO work.
 - FPS depends on the rendering device. Animation duration is not frame rate; only measured cadence can support an FPS claim.
