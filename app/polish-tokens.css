@@ -1,6 +1,10 @@
 /* CAROS neutral family. Gold hue is shared; danger/success remain semantic. */
 :root {
   --neutral-hue: 85;
+  --action-font-min: .75rem;
+  --action-inline-compact: .625rem;
+  --action-gap-compact: .375rem;
+  --action-grid-min: 14rem;
   --neutral-0: oklch(1 0 var(--neutral-hue));
   --neutral-50: oklch(.98 .004 var(--neutral-hue));
   --neutral-100: oklch(.96 .006 var(--neutral-hue));

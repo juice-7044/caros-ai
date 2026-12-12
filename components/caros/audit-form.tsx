@@ -74,7 +74,7 @@ export function AuditForm() {
         field.setCustomValidity(tr(field.validity.typeMismatch ? "Please enter a valid email address." : "Please complete this field."))
       }}
       onInput={(event) => (event.target as HTMLInputElement).setCustomValidity("")}
-      aria-busy={submitting} className="rounded-2xl border border-ink-border bg-ink/60 p-6 sm:p-8 lg:p-12">
+      aria-busy={submitting} className="rounded-2xl border border-ink-border bg-ink/60 p-4 sm:p-8 lg:p-12">
       <div className="grid gap-6 sm:grid-cols-2">
         {REVENUE_AUDIT.fields.filter(field => field.type !== "checkbox").map(field => {
           const id = `audit-${field.name}`

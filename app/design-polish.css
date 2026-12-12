@@ -10,3 +10,16 @@
   *,*::before,*::after { animation:none!important; transition:none!important; scroll-behavior:auto!important; }
   .reveal { opacity:1!important; transform:none!important; }
 }
+/* 05: action labels stay on one line; long-form disclosure questions remain readable. */
+:is(a.inline-flex,.pricing-primary,.pricing-secondary,button[type=submit],button:not([aria-controls]):not(:has(p,h2,h3))) { white-space:nowrap; }
+:is(a.inline-flex,.pricing-primary,.pricing-secondary,button[type=submit]) { max-inline-size:100%; min-inline-size:0; }
+[data-caros-footer-bar]>div { flex-wrap:wrap; }
+[data-caros-footer-bar] button { flex-shrink:0; }
+@media(max-width:767px) {
+  :is(a.inline-flex,.pricing-primary,.pricing-secondary,button[type=submit]) {
+    font-size:clamp(var(--action-font-min),3.5vw,1rem)!important;
+    padding-inline:var(--action-inline-compact)!important; gap:var(--action-gap-compact)!important;
+  }
+}
+.pricing-page .pricing-capability-buttons { grid-template-columns:repeat(auto-fit,minmax(min(100%,var(--action-grid-min)),1fr)); }
+.pricing-page .pricing-capability-buttons button { min-inline-size:0; }

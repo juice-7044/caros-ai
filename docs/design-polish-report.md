@@ -23,6 +23,11 @@ Base: `1c991bc` (includes the Revenue Audit booking-calendar release). Productio
 - Kept semantic success/danger and real imagery/3D lighting distinct. Ad hoc literal extraction is handled separately in10, not a destructive recoloring of product evidence.
 -320/768/1440 homepage and pricing renders verified.
 
+## 05 — Single-line action labels
+- Added nowrap and tokenized responsive action sizing/padding; compact audit-form gutters give the existing translated submit label room. Footer controls may flow as a group rather than splitting cookie-button words. Capability grid adapts to its label width.
+-15 rendered cases across320/768/1440 (home both locales, Spanish roofing/audit, pricing) had zero action-scroll overflow. No words were shortened or rewritten.
+- Long-form disclosure/FAQ questions and reading cards are not made illegibly tiny merely because their whole reading area is clickable; this is an intentional accessibility exception to a literal every-button interpretation.
+
 ## Limits and preserved decisions
 - Native Spanish review and untranslated Spanish guide bodies remain prior outstanding work; this polish does not change their copy meaning or release held SEO work.
 - FPS depends on the rendering device. Animation duration is not frame rate; only measured cadence can support an FPS claim.
