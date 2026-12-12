@@ -1,32 +1,33 @@
 @import 'tailwindcss';
+@import './polish-tokens.css';
 @import './design-polish.css';
 
 @custom-variant dark (&:is(.dark *));
 
 :root {
   /* Base = paper (light) */
-  --background: #ffffff;
-  --foreground: #0a0a0a;
+  --background: var(--neutral-0);
+  --foreground: var(--neutral-950);
 
-  --card: #ffffff;
-  --card-foreground: #0a0a0a;
+  --card: var(--neutral-0);
+  --card-foreground: var(--neutral-950);
 
-  --muted: #f4f4f5;
-  --muted-foreground: #6b7280;
+  --muted: var(--neutral-100);
+  --muted-foreground: var(--neutral-600);
 
-  --border: #e5e7eb;
-  --input: #e5e7eb;
+  --border: var(--neutral-200);
+  --input: var(--neutral-200);
   --ring: #c9a227;
 
   /* Ink = near-black dark sections */
-  --ink: #0a0a0a;
-  --ink-foreground: #f5f5f4;
-  --ink-muted: #a1a1aa;
-  --ink-border: #26262a;
+  --ink: var(--neutral-950);
+  --ink-foreground: var(--neutral-50);
+  --ink-muted: var(--neutral-400);
+  --ink-border: var(--neutral-800);
 
   /* Gold accent */
   --gold: #c9a227;
-  --gold-foreground: #0a0a0a;
+  --gold-foreground: var(--neutral-950);
 
   /* Signals */
   --danger: #c2410c;

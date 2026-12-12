@@ -2,7 +2,8 @@
 
 **Direction:** an operator's workspace, written like an editorial. Calm, airy, precise. Gold marks the one thing to look at.
 
-## Tokens (existing; do not change)
+## Tokens (existing brand, extended by the numbered polish pass)
+Neutral surfaces derive from one gold-family hue in `app/polish-tokens.css`; gray/slate/zinc/stone aliases point to that same scale. Semantic danger/success, actual screenshots/logos and metallic 3D lighting are not indiscriminately recolored. `app/design-polish.css` holds shared behavior rules; new style values belong in these token sources rather than ad hoc component literals.
 - Light surface `--background` #fff, text/ink `--ink` #0a0a0a, dark bands `bg-ink` with `text-ink-foreground`/`text-ink-muted`, borders `ink-border`.
 - Accent `--gold` #c9a227 (`text-gold`, `bg-gold`, `text-gold-gradient` for one accent phrase per headline).
 - Type: `font-display` (Archivo 800) for headlines, `font-serif` italic (Instrument Serif) for the accent phrase, `font-mono` uppercase eyebrows, Archivo body.

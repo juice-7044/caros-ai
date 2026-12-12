@@ -18,6 +18,11 @@ Base: `1c991bc` (includes the Revenue Audit booking-calendar release). Productio
 - Added centralized timing tokens and a complete reduced-motion rule, including static reveal content. Cadence/idle-reset unit tests and320/768/1440 snapshots verify behavior.
 - **Limit:** production-build headless/software rendering was slow. The new static fallback handles it; compositor FPS on every real customer device cannot be guaranteed. Development measurements are not used as production proof.
 
+## 04 — Single-hue neutrals
+- Created one OKLCH neutral family at the gold-family hue. Core surfaces, borders, text and gray/slate/zinc/stone Tailwind aliases resolve to it; studio neutral controls use the same family.
+- Kept semantic success/danger and real imagery/3D lighting distinct. Ad hoc literal extraction is handled separately in10, not a destructive recoloring of product evidence.
+-320/768/1440 homepage and pricing renders verified.
+
 ## Limits and preserved decisions
 - Native Spanish review and untranslated Spanish guide bodies remain prior outstanding work; this polish does not change their copy meaning or release held SEO work.
 - FPS depends on the rendering device. Animation duration is not frame rate; only measured cadence can support an FPS claim.
