@@ -45,13 +45,14 @@ function metadataModule(file, locale) {
     if (filename.endsWith('/page.tsx')) {
       const ast = ts.createSourceFile(filename, source, ts.ScriptTarget.Latest, true, ts.ScriptKind.TSX)
       source = ast.statements.filter(node => ts.isImportDeclaration(node) ||
-        (ts.isFunctionDeclaration(node) && node.name?.text === 'generateMetadata') ||
+        (ts.isFunctionDeclaration(node) && ['generateMetadata', 'pageMetadata'].includes(node.name?.text)) ||
         (ts.isVariableStatement(node) && node.declarationList.declarations.some(d => ['SITE_URL', 'PAGE_PATH', 'PAGE_URL', 'PAGE_TITLE', 'PAGE_DESCRIPTION', 'englishMetadata'].includes(d.name.getText(ast)))))
         .map(node => node.getText(ast)).join('\n')
     }
     const code = ts.transpileModule(source, { compilerOptions: { module: ts.ModuleKind.CommonJS, esModuleInterop: true } }).outputText
     const module = { exports: {} }
     const localRequire = id => {
+      if (id === 'next/headers') return { headers: async () => new Headers() }
       if (id === 'next-intl/server') return { getLocale: async () => locale, getTranslations: async () => key => `Existing ${locale} ${key}` }
       if (id.startsWith('@/') || id.startsWith('.')) {
         let target = id.startsWith('@/') ? resolve(id.slice(2)) : resolve(dirname(filename), id)
@@ -60,7 +61,7 @@ function metadataModule(file, locale) {
       }
       return require(id)
     }
-    vm.runInNewContext(code, { module, exports: module.exports, require: localRequire })
+    vm.runInNewContext(code, { module, exports: module.exports, require: localRequire, URL, Headers })
     return module.exports
   }
   return load(resolve(file))

@@ -1,0 +1,16 @@
+{
+  "item": "02",
+  "widths": [
+    320,
+    768,
+    1440
+  ],
+  "paths": [
+    "/en/industries/roofing",
+    "/es/privacy",
+    "/en/free/hvac-maintenance-agreements"
+  ],
+  "cases": 9,
+  "overflow": [],
+  "note": "Rendered snapshots at each numbered step, not universal accessibility/FPS certification."
+}

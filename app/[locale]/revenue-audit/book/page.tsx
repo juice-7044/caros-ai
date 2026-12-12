@@ -1,3 +1,4 @@
+import { withRequestSocialPreview } from "@/lib/social-preview"
 import catalog from "@/messages/full/forms-legal.es.json"
 import { getLocale } from "next-intl/server"
 import { spanishTranslator, translateSpanishData } from "@/lib/spanish"
@@ -5,7 +6,7 @@ import type { Metadata } from "next"
 import { AuditBooking } from "@/components/caros/audit-booking"
 
 // A step in the Revenue Audit journey, not a page to find in search.
-export async function generateMetadata(): Promise<Metadata> {
+async function pageMetadata(): Promise<Metadata> {
   const locale = await getLocale()
   return {
     ...translateSpanishData({ title: "Book Your Revenue Audit Review" }, locale, catalog),
@@ -24,4 +25,8 @@ export default async function RevenueAuditBookPage() {
       </div>
     </section>
   )
+}
+
+export async function generateMetadata(...args: Parameters<typeof pageMetadata>): Promise<Metadata> {
+  return withRequestSocialPreview(await pageMetadata(...args))
 }

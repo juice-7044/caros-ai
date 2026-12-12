@@ -1,3 +1,4 @@
+import { withRequestSocialPreview } from "@/lib/social-preview"
 import { withApprovedSeo } from "@/lib/approved-seo"
 import { getLocale } from "next-intl/server"
 import { translateSpanishData, localeHref } from "@/lib/spanish"
@@ -10,7 +11,7 @@ const englishMetadata: Metadata = {
   description: "The connected revenue operating system behind your growth.",
 }
 
-export async function generateMetadata(_props: unknown, parent: ResolvingMetadata): Promise<Metadata> {
+async function pageMetadata(_props: unknown, parent: ResolvingMetadata): Promise<Metadata> {
   const locale = await getLocale()
   const metadata = translateSpanishData(englishMetadata, locale, catalog)
   const path = "/why-caros"
@@ -44,4 +45,8 @@ export async function generateMetadata(_props: unknown, parent: ResolvingMetadat
 
 export default function Page() {
   return <WhyCarosPage />
+}
+
+export async function generateMetadata(...args: Parameters<typeof pageMetadata>): Promise<Metadata> {
+  return withRequestSocialPreview(await pageMetadata(...args))
 }

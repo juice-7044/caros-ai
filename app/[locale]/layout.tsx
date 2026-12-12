@@ -1,3 +1,4 @@
+import { withRequestSocialPreview } from "@/lib/social-preview"
 import {NextIntlClientProvider} from "next-intl"
 import type {Metadata} from "next"
 import {positioningSocialMetadata} from "@/lib/positioning-metadata"
@@ -11,7 +12,7 @@ import {pricingReviewMode} from "@/lib/pricing-review"
 
 const RTL_LOCALES = new Set(["ar"])
 
-export async function generateMetadata(
+async function pageMetadata(
   {params}: {params: Promise<{locale: string}>},
 ): Promise<Metadata> {
   const {locale} = await params
@@ -60,4 +61,8 @@ export default async function LocaleLayout({
 
 export function generateStaticParams() {
   return routing.locales.map((locale) => ({locale}))
+}
+
+export async function generateMetadata(...args: Parameters<typeof pageMetadata>): Promise<Metadata> {
+  return withRequestSocialPreview(await pageMetadata(...args))
 }

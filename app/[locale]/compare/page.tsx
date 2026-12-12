@@ -1,3 +1,4 @@
+import { withRequestSocialPreview } from "@/lib/social-preview"
 import { withApprovedSeo } from "@/lib/approved-seo"
 import { spanishTranslator } from "@/lib/spanish"
 import { positioningSocialMetadata } from "@/lib/positioning-metadata"
@@ -13,7 +14,7 @@ import { Reveal } from "@/components/caros/reveal"
 import { ComparisonTable } from "@/components/caros/compare/comparison-table"
 import { AUDIT_URL, AUDIT_HREF } from "@/lib/site"
 
-export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
+async function pageMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params
   const tr = spanishTranslator(locale, catalog)
   const title = tr("Compare CAROS | Revenue Operating System vs. Lead & Communication Tools")
@@ -201,4 +202,8 @@ export default function ComparePage() {
       </section>
     </>
   )
+}
+
+export async function generateMetadata(...args: Parameters<typeof pageMetadata>): Promise<Metadata> {
+  return withRequestSocialPreview(await pageMetadata(...args))
 }

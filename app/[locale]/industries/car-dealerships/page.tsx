@@ -1,3 +1,4 @@
+import { withRequestSocialPreview } from "@/lib/social-preview"
 import { withApprovedSeo } from "@/lib/approved-seo"
 import { getLocale } from "next-intl/server"
 import { translateSpanishData, localeHref } from "@/lib/spanish"
@@ -14,7 +15,7 @@ const englishMetadata: Metadata = {
   openGraph: { title: "CAROS for Car Dealerships", description: "Turn more buyer interest into conversations, test drives, sales opportunities, and long-term customer relationships.", url: `${SITE_URL}/industries/car-dealerships`, type: "website" },
 }
 
-export async function generateMetadata(_props: unknown, parent: ResolvingMetadata): Promise<Metadata> {
+async function pageMetadata(_props: unknown, parent: ResolvingMetadata): Promise<Metadata> {
   const locale = await getLocale()
   const metadata = translateSpanishData(englishMetadata, locale, catalog)
   const path = "/industries/car-dealerships"
@@ -46,4 +47,8 @@ export async function generateMetadata(_props: unknown, parent: ResolvingMetadat
 
 export default function CarDealershipsPage() {
   return <DealershipPage />
+}
+
+export async function generateMetadata(...args: Parameters<typeof pageMetadata>): Promise<Metadata> {
+  return withRequestSocialPreview(await pageMetadata(...args))
 }

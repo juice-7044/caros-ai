@@ -1,3 +1,4 @@
+import { withRequestSocialPreview } from "@/lib/social-preview"
 
 import { useSpanish } from "@/lib/use-spanish"
 import catalog from "@/messages/full/product-pages.es.json"
@@ -21,7 +22,7 @@ import {
   DiagnosticFinalCta,
 } from "@/components/caros/diagnostic/sections"
 
-export async function generateMetadata(
+async function pageMetadata(
   { params }: { params: Promise<{ locale: string }> },
 ): Promise<Metadata> {
   const { locale } = await params
@@ -99,4 +100,8 @@ export default function DiagnosticPage() {
       <DiagnosticFinalCta />
     </>
   )
+}
+
+export async function generateMetadata(...args: Parameters<typeof pageMetadata>): Promise<Metadata> {
+  return withRequestSocialPreview(await pageMetadata(...args))
 }

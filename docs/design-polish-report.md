@@ -7,6 +7,12 @@ Base: `1c991bc` (includes the Revenue Audit booking-calendar release). Productio
 - Existing shared homepage containers and pricing calculator gutter resets were already present and retained. Intentional grid columns, form/card padding, protected italic-glyph margins and desktop price/art composition are not indiscriminately flattened.
 - Rendered evidence: `docs/audit/polish-steps/01/` at all three widths in both locales. File references are resolved in the final line-reference appendix.
 
+## 02 — Metadata and preview image
+- Added shared social metadata completion to all 25 localized generators; repaired missing industry images and guide social URLs without rewriting approved SEO copy.
+- Actual branded PNG is 1200×630, Twitter is summary_large_image; removed v0.app generator boilerplate.
+- Independent check: 9 rendered cases at 320/768/1440 plus 8 metadata tests passed. Full route check follows final integration.
+- **Conflict retained:** two held Spanish guides duplicate EN titles and one description; changing held copy requires a separate decision, so uniqueness is not falsely claimed site-wide.
+
 ## Limits and preserved decisions
 - Native Spanish review and untranslated Spanish guide bodies remain prior outstanding work; this polish does not change their copy meaning or release held SEO work.
 - FPS depends on the rendering device. Animation duration is not frame rate; only measured cadence can support an FPS claim.

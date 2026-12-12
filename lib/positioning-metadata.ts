@@ -15,8 +15,8 @@ export function positioningSocialMetadata(
       title: shareTitle,
       description,
       locale: locale === 'es' ? 'es_419' : 'en_US',
-      images: [{ url: '/caros-logo.png', width: 1200, height: 800, alt: locale === 'es' ? 'CAROS — Sistema operativo de captación de clientes e ingresos' : 'CAROS — Customer Acquisition & Revenue Operating System' }],
+      images: [{ url: '/caros-social-preview.png', width: 1200, height: 630, alt: locale === 'es' ? 'CAROS — Sistema operativo de captación de clientes e ingresos' : 'CAROS — Customer Acquisition & Revenue Operating System' }],
     },
-    twitter: { card: 'summary_large_image', title: shareTitle, description, images: ['/caros-logo.png'] },
+    twitter: { card: 'summary_large_image', title: shareTitle, description, images: ['/caros-social-preview.png'] },
   }
 }
