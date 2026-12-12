@@ -39,6 +39,7 @@ export function PillarsGrid({
           </h3>
           <p
             className={cn(
+              "hang-quote",
               "mt-3 font-serif text-lg italic",
               dark ? "text-ink-foreground/90" : "text-foreground/80",
             )}

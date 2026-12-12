@@ -59,3 +59,6 @@ html,body { overflow-x:clip; max-inline-size:100%; }
 .status-alert { display:flex; align-items:flex-start; gap:.5rem; font-weight:700; }
 .status-alert svg { margin-block-start:.15em; }
 /* 16: default shadows are re-based on the site neutral hue in polish-tokens.css (@theme). */
+/* 17: opening quotes hang outside the measure so the first letter aligns with the column. */
+@layer base { :where(p,li,dd,blockquote,figcaption) { hanging-punctuation:first allow-end; } }
+@supports not (hanging-punctuation:first) { .hang-quote { text-indent:var(--hang-quote-indent); } }

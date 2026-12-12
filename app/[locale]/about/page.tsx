@@ -59,7 +59,7 @@ export default function AboutPage() {
                 {t("storyTitle")}
               </h2>
               <div className="mt-6 space-y-5 text-lg leading-relaxed text-muted-foreground">
-                <p>
+                <p className="hang-quote">
                   {tr("“Where are my customers actually coming from?” Every owner we met was pouring money into marketing, answering services, and software — and none of it could tell them what was working.")}
                 </p>
                 <p>

@@ -14,6 +14,7 @@
   --focus-ring-width: .1875rem;
   --focus-ring-offset: .1875rem;
   --small-text-weight: 500;
+  --hang-quote-indent: -.42em;
   /* 16: shadows take the hue of the surface beneath, never neutral black/grey. */
   --shadow-neutral: color-mix(in oklab,var(--neutral-950) 18%,transparent);
   --shadow-gold: color-mix(in oklab,var(--gold-dark) 45%,transparent);

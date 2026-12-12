@@ -83,6 +83,11 @@ Base: `1c991bc` (includes the Revenue Audit booking-calendar release). Productio
 - Existing gold glows (pricing featured card, Why CAROS hub/popover) were already gold-tinted and were kept.
 - Audit: 15 route/width cases (home, pricing, dealerships, Spanish audit, Why CAROS at320/768/1440) — zero visible pure-black/grey shadows.
 
+## 17 — Hanging punctuation
+- Paragraph-level text now opts into native `hanging-punctuation: first allow-end` (Safari). Browsers without support get a tokenized `--hang-quote-indent: -.42em` on `.hang-quote` blocks.
+- Applied to every block that begins with an opening quote: About origin paragraph (EN/ES), homepage pillar questions, and the diagnostic “I think Google is working” finding. Legal pages’ quoted defined terms are mid-sentence and needed no change.
+- Measured in Chromium at320/768/1440: 9 quote blocks — every opening quote sits left of the column edge and the first letter aligns with the column (±1.5px).
+
 ## Limits and preserved decisions
 - Native Spanish review and untranslated Spanish guide bodies remain prior outstanding work; this polish does not change their copy meaning or release held SEO work.
 - FPS depends on the rendering device. Animation duration is not frame rate; only measured cadence can support an FPS claim.
