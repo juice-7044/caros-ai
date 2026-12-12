@@ -40,7 +40,7 @@ export function Hero() {
           <span className="font-serif font-normal italic text-gold-gradient">{h("subtitle")}</span>
         </h1>
         <p data-story="growth" className="mt-6 max-w-[34rem] text-base leading-relaxed text-muted-foreground sm:text-lg lg:max-w-[40rem] lg:text-xl">{h("growthBody")}</p>
-        <p data-story="product-value" className="mt-5 max-w-[34rem] border-l-2 border-gold pl-4 text-sm font-medium leading-relaxed text-foreground sm:text-base lg:max-w-[40rem] lg:text-lg">{h("productValue")}</p>
+        <p data-story="product-value" className="mt-5 max-w-[34rem] border-t border-gold pt-4 text-sm font-medium leading-relaxed text-foreground sm:text-base lg:max-w-[40rem] lg:text-lg">{h("productValue")}</p>
       </div>
     </section>
   )
