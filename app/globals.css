@@ -115,7 +115,7 @@
 
   /* Gold gradient text to echo the metallic logo */
   .text-gold-gradient {
-    background: linear-gradient(180deg, #e7cf7a 0%, #c9a227 55%, #a9821a 100%);
+    background: linear-gradient(180deg in oklab, var(--gold-light) 0%, color-mix(in oklab,var(--gold-light) 80%,var(--gold)) 20%,var(--gold) 55%,color-mix(in oklab,var(--gold) 80%,var(--gold-dark)) 80%,var(--gold-dark) 100%);
     -webkit-background-clip: text;
     background-clip: text;
     -webkit-text-fill-color: transparent;
@@ -182,7 +182,7 @@
   .hero-gradient {
     background:
       radial-gradient(60% 50% at 78% 30%, rgba(201, 162, 39, 0.1) 0%, rgba(201, 162, 39, 0) 60%),
-      linear-gradient(180deg, #ffffff 0%, #fafaf7 55%, #f4f4f2 100%);
+      linear-gradient(180deg in oklab, var(--neutral-0) 0%, color-mix(in oklab,var(--neutral-0) 92%,var(--neutral-100)) 20%,color-mix(in oklab,var(--neutral-0) 60%,var(--neutral-100)) 50%,color-mix(in oklab,var(--neutral-0) 15%,var(--neutral-100)) 80%,var(--neutral-100) 100%);
   }
 
   /* Rotating word char entrance */

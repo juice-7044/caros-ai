@@ -1,6 +1,8 @@
 /* CAROS neutral family. Gold hue is shared; danger/success remain semantic. */
 :root {
   --neutral-hue: 85;
+  --gold-light: #e7cf7a;
+  --gold-dark: #a9821a;
   --action-font-min: .75rem;
   --action-inline-compact: .625rem;
   --action-gap-compact: .375rem;

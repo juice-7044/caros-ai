@@ -28,6 +28,10 @@ Base: `1c991bc` (includes the Revenue Audit booking-calendar release). Productio
 -15 rendered cases across320/768/1440 (home both locales, Spanish roofing/audit, pricing) had zero action-scroll overflow. No words were shortened or rewritten.
 - Long-form disclosure/FAQ questions and reading cards are not made illegibly tiny merely because their whole reading area is clickable; this is an intentional accessibility exception to a literal every-button interpretation.
 
+## 06 — Eased gradients
+- Replaced hero surface and metallic gold fades with OKLab interpolation plus eased intermediate stops using shared tokens. Tailwind4 already interpolates its gradients in OKLab; no duplicate rewrite was needed there.
+- Preserved deliberate repeating grid/stripe textures: those are lines, not accidental hard-stop fades. Three viewport renders checked for composition/banding.
+
 ## Limits and preserved decisions
 - Native Spanish review and untranslated Spanish guide bodies remain prior outstanding work; this polish does not change their copy meaning or release held SEO work.
 - FPS depends on the rendering device. Animation duration is not frame rate; only measured cadence can support an FPS claim.
