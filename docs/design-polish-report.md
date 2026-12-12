@@ -65,6 +65,14 @@ Base: `1c991bc` (includes the Revenue Audit booking-calendar release). Productio
 - Small Tailwind and pricing-studio text now defaults to a tokenized500 weight in the base layer, so explicit semibold/bold utilities still win. Button text overcomes the preflight font reset.
 - After:0 of36 cases contain text below400 or below500 at sizes under16px. Heading/body hierarchy at16px+ is unchanged.
 
+## 14 — Urgency without colour alone
+- No commerce urgency (past due, low stock, card declined) exists on this marketing site, so no new urgency copy was invented. The actual red/danger states were made colour-independent:
+  - Revenue Audit, lead-magnet, nonprofit and affiliate form errors: alert icon, bold weight and stronger border, alongside their existing explicit words.
+  - Chat/voice errors: warning glyph, semibold text and stronger border.
+  - Law-firm leak bullets: red dots replaced by bold X icons. The unused homepage pivot component got the same treatment (not currently rendered).
+  - Diagnostic high-leak result: warning icon and extra weight in addition to the existing result sentence.
+- Verified in a greyscale rendering at320/768/1440. No error was triggered by real submission.
+
 ## Limits and preserved decisions
 - Native Spanish review and untranslated Spanish guide bodies remain prior outstanding work; this polish does not change their copy meaning or release held SEO work.
 - FPS depends on the rendering device. Animation duration is not frame rate; only measured cadence can support an FPS claim.

@@ -5,6 +5,7 @@ import { useSpanish } from "@/lib/use-spanish"
 import { localeHref } from "@/lib/spanish"
 
 import { useState } from "react"
+import { CircleAlert } from "lucide-react"
 import { sendLead } from "@/lib/caros-leads"
 import english from "@/messages/en.json"
 import { useTranslations } from "next-intl"
@@ -61,6 +62,6 @@ export function AffiliateApplicationForm() {
     <fieldset><legend className="mb-5 text-xl font-extrabold">6. {t("sections.referral")}</legend><label className="flex flex-col gap-2 text-sm font-semibold"><span>{t("form.estimate")}<span className="text-gold"> *</span></span><select required value={form.affiliate_referral_estimate} onChange={(e) => update("affiliate_referral_estimate", e.target.value)} className="min-h-12 rounded-xl border border-border bg-background px-4 font-normal"><option value="">{t("form.choose")}</option>{["1–5 referrals","5–15 referrals","15–30 referrals","30+ referrals","I'm not sure yet — I'd like to learn more first"].map((option) => <option key={option} value={option}>{tr(option)}</option>)}</select></label></fieldset>
     <fieldset><legend className="mb-5 text-xl font-extrabold">7. {t("sections.found")}</legend><div className="grid gap-5"><label className="flex flex-col gap-2 text-sm font-semibold"><span>{t("form.source")}<span className="text-gold"> *</span></span><select required value={form.affiliate_program_source} onChange={(e) => { const value = e.target.value; setForm((current) => ({ ...current, affiliate_program_source: value, affiliate_referred_by: referralSources.includes(value) ? current.affiliate_referred_by : "" })) }} className="min-h-12 rounded-xl border border-border bg-background px-4 font-normal"><option value="">{t("form.choose")}</option>{[...referralSources,"CAROS website","Social media (Instagram, LinkedIn, etc.)","Email or newsletter","Webinar or online event","In-person event or conference","Other"].map((option) => <option key={option} value={option}>{tr(option)}</option>)}</select></label>{referralRequired && input("affiliate_referred_by", t("form.referredBy"), true)}</div></fieldset>
     <label className="flex items-start gap-3 text-sm leading-6 text-muted-foreground"><input required type="checkbox" checked={form.consent} onChange={(e) => update("consent", e.target.checked)} className="mt-1 size-4 accent-gold" />{t("form.consent")}</label>
-    {status === "error" && <p role="alert" className="text-sm text-destructive">{tr(error)}</p>}<button disabled={status === "loading"} className="min-h-12 w-full rounded-full bg-primary px-6 font-bold text-primary-foreground disabled:opacity-60">{status === "loading" ? t("form.submitting") : t("form.submit")}</button>
+    {status === "error" && <p role="alert" className="status-alert text-sm text-destructive"><CircleAlert className="h-4 w-4 shrink-0" aria-hidden="true" />{tr(error)}</p>}<button disabled={status === "loading"} className="min-h-12 w-full rounded-full bg-primary px-6 font-bold text-primary-foreground disabled:opacity-60">{status === "loading" ? t("form.submitting") : t("form.submit")}</button>
   </form>
 }

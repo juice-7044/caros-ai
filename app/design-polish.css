@@ -55,3 +55,6 @@ html,body { overflow-x:clip; max-inline-size:100%; }
 }
 :where(.pricing-secondary,.pricing-eyebrow,.pricing-audience,.pricing-small,.pricing-qualifier,.pricing-terms-link,.pricing-hint,.pricing-stage-value,.pricing-stage-selector,.pricing-stage-index,.pricing-capability-buttons button,.pricing-all-capabilities,.pricing-explorer-heading>p,.pricing-motion-controls button,.pricing-commercial,.pricing-page summary,.pricing-toolbar p,.pricing-workbench-intro,.pricing-fallback p) { font-weight:var(--small-text-weight); }
 @media(max-width:767px){ :where(.pricing-intro,.pricing-capability-copy p) { font-weight:var(--small-text-weight); } }
+/* 14: alerts carry an icon, words and heavier type, so colour is never the only signal. */
+.status-alert { display:flex; align-items:flex-start; gap:.5rem; font-weight:700; }
+.status-alert svg { margin-block-start:.15em; }

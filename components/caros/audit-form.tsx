@@ -6,7 +6,7 @@ import { localeHref } from "@/lib/spanish"
 import { useRef, useState, type FormEvent } from "react"
 import { track } from "@/lib/analytics-client"
 import Link from "next/link"
-import { ArrowRight, Check, Loader2 } from "lucide-react"
+import { ArrowRight, Check, CircleAlert, Loader2 } from "lucide-react"
 import { REVENUE_AUDIT, submitRevenueAudit } from "@/lib/revenue-audit-form"
 import { auditBookPageHref } from "@/lib/site"
 import { Sunburst } from "./sunburst"
@@ -99,7 +99,7 @@ export function AuditForm() {
       <button type="submit" disabled={submitting} className="group mt-8 inline-flex min-h-16 w-full items-center justify-center gap-2 rounded-full bg-gold px-6 py-4 text-lg font-semibold text-gold-foreground transition-all hover:bg-gold/90 disabled:cursor-not-allowed disabled:opacity-70">
         {submitting ? <><Loader2 className="h-5 w-5 animate-spin" aria-hidden="true" />{tr("Submitting...")}</> : <>{tr("Request My Revenue Audit")}<ArrowRight className="h-5 w-5 shrink-0" aria-hidden="true" /></>}
       </button>
-      {error ? <p role="alert" className="mt-4 text-center text-sm font-medium text-red-400">{tr(errorMessage)}</p> :
+      {error ? <p role="alert" className="status-alert mt-4 justify-center text-sm text-red-300"><CircleAlert className="h-4 w-4 shrink-0" aria-hidden="true" />{tr(errorMessage)}</p> :
         <p className="mt-4 text-center text-sm text-ink-muted">{tr("No cost. No obligation. Just a clear picture of where your revenue is going.")}</p>}
     </form>
   )

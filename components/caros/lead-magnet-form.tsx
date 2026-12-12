@@ -2,7 +2,7 @@
 
 import { useRef, useState, type FormEvent } from "react"
 import { useRouter } from "next/navigation"
-import { ArrowRight, Loader2 } from "lucide-react"
+import { ArrowRight, CircleAlert, Loader2 } from "lucide-react"
 import { sendLead } from "@/lib/caros-leads"
 import { track } from "@/lib/analytics-client"
 import { LEAD_MAGNET_TRADES, type LeadMagnet } from "@/lib/lead-magnets"
@@ -93,7 +93,7 @@ export function LeadMagnetForm({ magnet, locale, thanksHref }: { magnet: LeadMag
           <span>{MARKETING_CONSENT}</span>
         </label>
       </div>
-      {error && <p role="alert" className="mt-5 rounded-lg border border-destructive/40 bg-destructive/10 px-4 py-3 text-sm text-destructive">{error}</p>}
+      {error && <p role="alert" className="status-alert mt-5 rounded-lg border-2 border-destructive/60 bg-destructive/10 px-4 py-3 text-sm text-destructive"><CircleAlert className="h-4 w-4 shrink-0" aria-hidden="true" />{error}</p>}
       <button type="submit" disabled={submitting} className="mt-6 inline-flex h-12 w-full items-center justify-center gap-2 rounded-lg bg-gold font-bold text-ink transition-opacity hover:opacity-90 disabled:opacity-60">
         {submitting ? <Loader2 className="h-4 w-4 animate-spin" /> : null}
         Send me the guide

@@ -1,5 +1,5 @@
 import { Link } from "@/i18n/routing"
-import { ArrowRight } from "lucide-react"
+import { ArrowRight, X } from "lucide-react"
 import { useTranslations } from "next-intl"
 import { Reveal } from "@/components/caros/reveal"
 import { DIAGNOSTIC_HREF } from "@/lib/site"
@@ -29,10 +29,8 @@ export function Pivot() {
                   const isFail = j === card.flow.length - 1
                   return (
                     <div key={j} className="flex items-center gap-3">
-                      <span
-                        className={`h-2 w-2 shrink-0 rounded-full ${isFail ? "bg-danger" : "bg-muted-foreground/40"}`}
-                      />
-                      <span className={`text-lg font-semibold ${isFail ? "text-danger" : "text-foreground/70"}`}>
+                      {isFail ? <X className="h-4 w-4 shrink-0 text-danger" strokeWidth={3} aria-hidden="true" /> : <span className="h-2 w-2 shrink-0 rounded-full bg-muted-foreground/40" aria-hidden="true" />}
+                      <span className={isFail ? "text-lg font-extrabold text-danger underline decoration-2 underline-offset-4" : "text-lg font-semibold text-foreground/70"}>
                         {step}
                       </span>
                     </div>

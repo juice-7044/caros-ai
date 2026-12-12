@@ -2,7 +2,7 @@
 import { getLocale } from "next-intl/server"
 import { spanishTranslator, translateSpanishData } from "@/lib/spanish"
 import catalog from "@/messages/full/specialist-pages.es.json"
-import { ArrowRight, Check } from "lucide-react"
+import { ArrowRight, Check, X } from "lucide-react"
 import { Reveal } from "@/components/caros/reveal"
 import { Eyebrow, AuditButton } from "@/components/caros/ui-bits"
 
@@ -98,7 +98,7 @@ export async function RevenueLeaks() {
           {localizedLeaks.map((leak, i) => (
             <Reveal key={leak} delay={i * 60}>
               <div className="flex items-start gap-4 border-b border-border/70 pb-5">
-                <span className="mt-1 h-2 w-2 shrink-0 rounded-full bg-danger/70" aria-hidden="true" />
+                <X className="mt-1.5 h-4 w-4 shrink-0 text-danger" strokeWidth={3} aria-hidden="true" />
                 <p className="text-pretty text-lg leading-relaxed text-foreground/85">{leak}</p>
               </div>
             </Reveal>
