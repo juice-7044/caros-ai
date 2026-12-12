@@ -60,6 +60,11 @@ Base: `1c991bc` (includes the Revenue Audit booking-calendar release). Productio
 - Unclipped-element audit: 33 cases (11 route/locale combinations including compare tables, legal, FAQ, forms and pricing) at320/768/1440. Zero visible content beyond either viewport edge.
 - Kept intentional negative offsets on clipped decorative layers (hero orb/grid, pricing art and protected italic glyphs) and the desktop-only industries dropdown width; the audit proves they do not escape the viewport. Removing them would change composition without fixing an overflow.
 
+## 13 — Small-text weight
+- Measured every visible text node on12 route/locale combinations at320/768/1440. Before: 642 occurrences under16px rendered at weight400; no text anywhere used weight below400.
+- Small Tailwind and pricing-studio text now defaults to a tokenized500 weight in the base layer, so explicit semibold/bold utilities still win. Button text overcomes the preflight font reset.
+- After:0 of36 cases contain text below400 or below500 at sizes under16px. Heading/body hierarchy at16px+ is unchanged.
+
 ## Limits and preserved decisions
 - Native Spanish review and untranslated Spanish guide bodies remain prior outstanding work; this polish does not change their copy meaning or release held SEO work.
 - FPS depends on the rendering device. Animation duration is not frame rate; only measured cadence can support an FPS claim.

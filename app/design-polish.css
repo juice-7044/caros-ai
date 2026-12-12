@@ -42,8 +42,16 @@ html:has(header [aria-controls=caros-mobile-menu][aria-expanded=true]) [data-car
 .pricing-studio :where(a[href],button,select,summary):focus-visible { outline-color:var(--gold-champagne)!important; }
 /* 12: clip accidental document overflow without breaking sticky UI; content wraps or scrolls locally. */
 html,body { overflow-x:clip; max-inline-size:100%; }
-body { overflow-wrap:break-word; }
-:where(main,footer) :where(p,li,dd,dt,td,th,a,h1,h2,h3,h4,label) { overflow-wrap:break-word; }
-:where(pre,code) { max-inline-size:100%; overflow-x:auto; }
-:where(main,footer) table { max-inline-size:100%; }
-:where(main,footer) :where(img,video,canvas,svg,iframe) { max-inline-size:100%; }
+/* Base-layer defaults: Tailwind utilities (break-*, font-semibold/bold) still win. */
+@layer base {
+  body { overflow-wrap:break-word; }
+  :where(main,footer) :where(p,li,dd,dt,td,th,a,h1,h2,h3,h4,label) { overflow-wrap:break-word; }
+  :where(pre,code) { max-inline-size:100%; overflow-x:auto; }
+  :where(main,footer) table { max-inline-size:100%; }
+  :where(main,footer) :where(img,video,canvas,svg,iframe) { max-inline-size:100%; }
+  /* 13: text under 16px is never regular/light. */
+  /* Class specificity beats preflight's button font reset; utilities layer still wins. */
+  :is(.text-xs,.text-sm,[class*="text-[0."],[class*="text-[9px]"],[class*="text-[10px]"],[class*="text-[11px]"],[class*="text-[12px]"],[class*="text-[13px]"],[class*="text-[14px]"],[class*="text-[15px]"]) { font-weight:var(--small-text-weight); }
+}
+:where(.pricing-secondary,.pricing-eyebrow,.pricing-audience,.pricing-small,.pricing-qualifier,.pricing-terms-link,.pricing-hint,.pricing-stage-value,.pricing-stage-selector,.pricing-stage-index,.pricing-capability-buttons button,.pricing-all-capabilities,.pricing-explorer-heading>p,.pricing-motion-controls button,.pricing-commercial,.pricing-page summary,.pricing-toolbar p,.pricing-workbench-intro,.pricing-fallback p) { font-weight:var(--small-text-weight); }
+@media(max-width:767px){ :where(.pricing-intro,.pricing-capability-copy p) { font-weight:var(--small-text-weight); } }
