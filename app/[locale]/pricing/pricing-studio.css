@@ -2,7 +2,7 @@
 .pricing-studio{background:var(--studio-ink);color:var(--studio-text);padding:110px 0 80px;position:relative;isolation:isolate}
 .pricing-container{width:min(94%,2320px);margin-inline:auto;padding-inline:clamp(10px,1.8vw,40px)}
 .pricing-heading{max-width:1500px;position:relative;z-index:1}
-.pricing-eyebrow{font-family:var(--font-geist-mono),monospace;font-size:11px;line-height:1.5;letter-spacing:.12em;text-transform:uppercase;color:var(--studio-gold);margin-bottom:18px}
+.pricing-eyebrow{font-family:var(--font-mono);font-size:11px;line-height:1.5;letter-spacing:.12em;text-transform:uppercase;color:var(--studio-gold);margin-bottom:18px}
 .pricing-heading h1{font-size:clamp(3.4rem,7.2vw,8.8rem);line-height:.94;font-weight:700;letter-spacing:-.045em;margin:0}
 .pricing-heading h1 em{font-family:var(--font-instrument-serif),Georgia,serif;font-weight:400;color:var(--studio-gold)}
 .pricing-intro{font-size:clamp(16px,1.4vw,21px);line-height:1.6;max-width:56ch;color:var(--studio-muted);margin-top:24px}

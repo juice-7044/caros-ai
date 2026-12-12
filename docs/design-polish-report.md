@@ -32,6 +32,10 @@ Base: `1c991bc` (includes the Revenue Audit booking-calendar release). Productio
 - Replaced hero surface and metallic gold fades with OKLab interpolation plus eased intermediate stops using shared tokens. Tailwind4 already interpolates its gradients in OKLab; no duplicate rewrite was needed there.
 - Preserved deliberate repeating grid/stripe textures: those are lines, not accidental hard-stop fades. Three viewport renders checked for composition/banding.
 
+## 07 — Slashed zeros
+- Applied slashed-zero/tabular numerals and the loaded JetBrains Mono family to code, identifier and mono UI. Replaced the studio's unloaded Geist font variable.
+- Computed font-feature/variant evidence captured at320/768/1440. No access-code or form value changed.
+
 ## Limits and preserved decisions
 - Native Spanish review and untranslated Spanish guide bodies remain prior outstanding work; this polish does not change their copy meaning or release held SEO work.
 - FPS depends on the rendering device. Animation duration is not frame rate; only measured cadence can support an FPS claim.
