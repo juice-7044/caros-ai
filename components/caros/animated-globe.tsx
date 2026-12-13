@@ -38,11 +38,20 @@ export function AnimatedGlobe() {
     let running = false
     let visible = true
     let frames = 0
-    const budget = createMotionBudget()
+    let budget = createMotionBudget()
+    let detail = canvas.getBoundingClientRect().width < 600 ? 0.3 : 0.22
+    let lastTime = 0
 
     const render = () => {
-      const limited = budget.sample(performance.now())
-      canvas.dataset.motionQuality = limited ? "static-low-fps" : "animated"
+      const now = performance.now()
+      if (budget.sample(now)) {
+        // A busy startup or slow device must not permanently freeze the brand orb.
+        // Reduce paint work and start a fresh sampling window instead.
+        detail = Math.min(0.36, detail + 0.04)
+        budget = createMotionBudget()
+      }
+      canvas.dataset.motionQuality = reduceMotion ? "static-reduced-motion" : "animated"
+      canvas.dataset.motionDetail = String(detail)
       const rect = canvas.getBoundingClientRect()
       ctx.clearRect(0, 0, rect.width, rect.height)
 
@@ -56,7 +65,6 @@ export function AnimatedGlobe() {
 
       const points: { x: number; y: number; z: number; char: string }[] = []
 
-      const detail = rect.width < 600 ? 0.3 : 0.22
       for (let phi = 0; phi < Math.PI * 2; phi += detail) {
         for (let theta = 0; theta < Math.PI; theta += detail) {
           const x = Math.sin(theta) * Math.cos(phi + time * 0.5)
@@ -100,16 +108,20 @@ export function AnimatedGlobe() {
       // Exposed for browser checks: proves the orb painted and, in normal motion, keeps advancing.
       canvas.dataset.frame = String((frames += 1))
 
-      if (reduceMotion || limited) {
+      if (reduceMotion) {
         running = false
         return
       }
-      time += 0.02
+      // Keep rotation speed independent of frame rate; don't jump after a pause.
+      time += lastTime ? Math.min((now - lastTime) / 1000, 0.1) * 1.2 : 0.02
+      lastTime = now
       frameRef.current = requestAnimationFrame(render)
     }
 
     const start = () => {
-      if (running || budget.limited) return
+      if (running) return
+      budget = createMotionBudget()
+      lastTime = 0
       running = true
       render()
     }
