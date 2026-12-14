@@ -26,6 +26,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/why-caros", priority: 0.8, changeFrequency: "monthly" as const },
     { path: "/compare", priority: 0.7, changeFrequency: "monthly" as const },
     { path: "/caros-vs-podium", priority: 0.7, changeFrequency: "monthly" as const },
+    { path: "/caros-vs-gohighlevel", priority: 0.7, changeFrequency: "monthly" as const },
+    { path: "/caros-vs-leadtruffle", priority: 0.7, changeFrequency: "monthly" as const },
     { path: "/faq", priority: 0.6, changeFrequency: "monthly" as const },
     { path: "/resources", priority: 0.6, changeFrequency: "monthly" as const },
     ...LEAD_MAGNETS.map((m) => ({ path: `/free/${m.slug}`, priority: 0.7, changeFrequency: "monthly" as const })),

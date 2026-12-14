@@ -39,7 +39,9 @@ export const CAPABILITY_ROWS: CapabilityRow[] = [
   },
   {
     capability: "Customer reactivation / recurring revenue outreach",
-    values: { CAROS: true, LeadTruffle: false, CHIIRP: true, Hatch: true, Podium: true, Netic: true },
+    explanation:
+      "Reaching back out to past customers and old leads with a new offer, rather than only following up leads that just arrived.",
+    values: { CAROS: true, LeadTruffle: true, CHIIRP: true, Hatch: true, Podium: true, Netic: true },
   },
   {
     capability: "Review / reputation workflow automation",
@@ -70,9 +72,9 @@ export const CAPABILITY_ROWS: CapabilityRow[] = [
     values: { CAROS: true, LeadTruffle: false, CHIIRP: false, Hatch: false, Podium: false, Netic: false },
   },
   {
-    capability: "AI + human operational model",
+    capability: "Client-branded human answering and operations",
     explanation:
-      "CAROS provides human operational and answering capability as part of the solution — not merely allowing an employee to take over an AI conversation.",
+      "CAROS provides human operational and answering capability as part of the solution — real people representing the client's business — not merely letting an employee take over an AI conversation.",
     values: { CAROS: true, LeadTruffle: false, CHIIRP: false, Hatch: false, Podium: false, Netic: false },
   },
   {

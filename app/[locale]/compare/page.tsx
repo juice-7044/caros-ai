@@ -109,12 +109,26 @@ export default function ComparePage() {
 
           <Reveal>
             <p className="mt-4 max-w-3xl text-pretty text-sm leading-relaxed text-muted-foreground">
-              {tr("Weighing CAROS against Podium specifically?")}{" "}
+              {tr("Want the long version on a single platform?")}{" "}
               <Link
                 href="/caros-vs-podium"
                 className="font-semibold text-foreground underline decoration-gold decoration-2 underline-offset-4"
               >
-                {tr("Read the full CAROS vs Podium comparison")}
+                CAROS vs Podium
+              </Link>
+              <span aria-hidden="true"> · </span>
+              <Link
+                href="/caros-vs-gohighlevel"
+                className="font-semibold text-foreground underline decoration-gold decoration-2 underline-offset-4"
+              >
+                CAROS vs GoHighLevel
+              </Link>
+              <span aria-hidden="true"> · </span>
+              <Link
+                href="/caros-vs-leadtruffle"
+                className="font-semibold text-foreground underline decoration-gold decoration-2 underline-offset-4"
+              >
+                CAROS vs LeadTruffle
               </Link>
             </p>
           </Reveal>

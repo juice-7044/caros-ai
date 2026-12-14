@@ -2,12 +2,13 @@
 
 import { useState } from "react"
 import { useSpanish } from "@/lib/use-spanish"
-import catalog from "@/messages/full/caros-vs-podium.es.json"
+import type { SpanishCatalog } from "@/lib/spanish"
 import { Plus } from "lucide-react"
 import { cn } from "@/lib/utils"
 
-// The buyer questions on the CAROS vs Podium comparison page, as an accordion that matches the site's FAQ page.
-export function FaqAccordion({ faqs }: { faqs: { q: string; a: string }[] }) {
+// The buyer questions on a comparison page, as an accordion that matches the site's FAQ page.
+// The catalogue is passed in, so each competitor page translates through its own.
+export function FaqAccordion({ faqs, catalog }: { faqs: { q: string; a: string }[]; catalog: SpanishCatalog }) {
   const { tr, localize } = useSpanish(catalog)
   const [open, setOpen] = useState<number | null>(0)
 
