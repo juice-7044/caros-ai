@@ -36,8 +36,10 @@ function Field({ label, htmlFor, children, hint }: { label: string; htmlFor: str
   )
 }
 
-export function DemoRequestForm({ locale, catalog }: { locale: string; catalog: SpanishCatalog }) {
+export function DemoRequestForm({ locale, catalog, slug }: { locale: string; catalog: SpanishCatalog; slug: string }) {
   const { tr } = useSpanish(catalog)
+  /** Which comparison page this instance sits on, e.g. "caros-vs-leadtruffle". */
+  const location = slug.replace(/-/g, "_")
   const [submitting, setSubmitting] = useState(false)
   const [redirecting, setRedirecting] = useState(false)
   const [error, setError] = useState<string | null>(null)
@@ -79,18 +81,18 @@ export function DemoRequestForm({ locale, catalog }: { locale: string; catalog: 
       return
     }
 
-    track("demo_request_submit", { location: "caros_vs_podium" })
+    track("demo_request_submit", { location })
 
     // Straight to the Discovery Call with their name and email prefilled (lib/site.ts) and the page recorded.
     const target = new URL(bookingUrlFor({ name, email }, DISCOVERY_URL))
     target.searchParams.set("utm_source", "getcaros")
     target.searchParams.set("utm_medium", "website")
-    target.searchParams.set("utm_campaign", "caros-vs-podium")
+    target.searchParams.set("utm_campaign", slug)
     const href = target.toString()
 
     setFallbackHref(href)
     setRedirecting(true)
-    track("demo_request_redirect", { location: "caros_vs_podium", destination: "discovery-call" })
+    track("demo_request_redirect", { location, destination: "discovery-call" })
     window.location.assign(href)
   }
 

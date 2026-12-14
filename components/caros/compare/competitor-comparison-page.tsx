@@ -627,7 +627,7 @@ export function CompetitorComparisonPage({
             </Reveal>
 
             <Reveal delay={80}>
-              <DemoRequestForm locale={locale} catalog={catalog} />
+              <DemoRequestForm locale={locale} catalog={catalog} slug={comparison.slug} />
             </Reveal>
           </div>
         </div>

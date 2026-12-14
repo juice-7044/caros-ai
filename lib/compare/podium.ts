@@ -321,8 +321,8 @@ export const PODIUM: CompetitorComparison = {
   ],
 
   images: {
-    commandCenter: "/caros-vs-podium/command-center.webp",
-    owner: "/caros-vs-podium/owner.webp",
-    team: "/caros-vs-podium/team.webp",
+    commandCenter: "/caros-compare/command-center.webp",
+    owner: "/caros-compare/owner.webp",
+    team: "/caros-compare/team.webp",
   },
 }
