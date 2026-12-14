@@ -16,6 +16,10 @@ export const CAROS_FORMS = {
   magnet_real_estate: "https://ask.getcaros.com/api/forms/u0FnboVUR3KYFlyDYEJuyKsbJW1XX0totnPCX53i3y4",
   // "Lead magnet: Roofing" (its guide and follow-up emails come from CAROS)
   magnet_roofing: "https://ask.getcaros.com/api/forms/g8KBDGRVQX-fc_8_y33raIu51ZKIYUsvgQ2IzQjlFKc",
+  // "getcaros.com website" (tag getcaros-website-lead): the general site form. Its own fields are
+  // name, email, phone, company, site, industry, page, message and consent, so it carries `page` and
+  // `message` rather than the note-style `details` and gets its own poster below.
+  website: "https://ask.getcaros.com/api/forms/pI3DeTRwSuaiTi1nXsjzJlIFa59zK0yfrcRwhMcx90Y",
 } as const
 export type CarosForm = keyof typeof CAROS_FORMS
 
@@ -66,6 +70,50 @@ export async function sendLead(form: CarosForm, lead: CarosLead, fetchImpl: type
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify(leadBody(lead)),
+    })
+    const data = (await res.json().catch(() => ({}))) as { ok?: boolean; problems?: unknown; reason?: unknown }
+    if (res.ok && data.ok) return { ok: true }
+    const problems = Array.isArray(data.problems) ? data.problems.filter((p): p is string => typeof p === "string") : []
+    return { ok: false, error: problems.join(" ") || (typeof data.reason === "string" && data.reason) || "Something went wrong. Please try again." }
+  } catch {
+    return { ok: false, error: "Something went wrong. Please try again." }
+  }
+}
+
+// The general website form takes its own field names (`page`, `message`) instead of the note-style `details`, so it
+// gets its own poster. CAROS reads only the fields the form itself defines and ignores anything else, and a
+// submission is never marketing consent, so no consent wording is invented here.
+export type WebsiteLead = {
+  name: string
+  email: string
+  phone?: string
+  company?: string
+  industry?: string
+  /** Short record of which page asked, e.g. "getcaros.com/en/caros-vs-podium". */
+  page?: string
+  message?: string
+  consent?: string
+}
+
+export async function sendWebsiteLead(lead: WebsiteLead, fetchImpl: typeof fetch = fetch): Promise<SendResult> {
+  const body: Record<string, string> = {}
+  const put = (key: string, value: unknown, max: number) => {
+    const text = clip(value, max)
+    if (text) body[key] = text
+  }
+  put("name", lead.name, 120)
+  put("email", lead.email, 254)
+  put("phone", lead.phone, 40)
+  put("company", lead.company, TEXT_MAX)
+  put("industry", lead.industry, TEXT_MAX)
+  put("page", lead.page, TEXT_MAX)
+  put("message", lead.message, DETAILS_MAX)
+  put("consent", lead.consent, TEXT_MAX)
+  try {
+    const res = await fetchImpl(CAROS_FORMS.website, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(body),
     })
     const data = (await res.json().catch(() => ({}))) as { ok?: boolean; problems?: unknown; reason?: unknown }
     if (res.ok && data.ok) return { ok: true }
