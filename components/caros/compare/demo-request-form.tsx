@@ -2,7 +2,7 @@
 
 import { useState, type FormEvent } from "react"
 import { useSpanish } from "@/lib/use-spanish"
-import catalog from "@/messages/full/caros-vs-podium.es.json"
+import type { SpanishCatalog } from "@/lib/spanish"
 import { sendWebsiteLead } from "@/lib/caros-leads"
 import { bookingUrlFor, DISCOVERY_URL } from "@/lib/site"
 import { track } from "@/lib/analytics-client"
@@ -36,7 +36,7 @@ function Field({ label, htmlFor, children, hint }: { label: string; htmlFor: str
   )
 }
 
-export function DemoRequestForm({ locale }: { locale: string }) {
+export function DemoRequestForm({ locale, catalog }: { locale: string; catalog: SpanishCatalog }) {
   const { tr } = useSpanish(catalog)
   const [submitting, setSubmitting] = useState(false)
   const [redirecting, setRedirecting] = useState(false)
