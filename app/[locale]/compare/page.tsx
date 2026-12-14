@@ -11,6 +11,7 @@ import { useTranslations } from "next-intl"
 import { Check, X, ArrowDown } from "lucide-react"
 import { Eyebrow, AuditButton } from "@/components/caros/ui-bits"
 import { Reveal } from "@/components/caros/reveal"
+import { Link } from "@/i18n/routing"
 import { ComparisonTable } from "@/components/caros/compare/comparison-table"
 import { AUDIT_URL, AUDIT_HREF } from "@/lib/site"
 
@@ -103,6 +104,18 @@ export default function ComparePage() {
           <Reveal>
             <p className="mt-6 max-w-3xl text-pretty text-sm leading-relaxed text-muted-foreground">
               {tr("Features and product offerings change. This comparison reflects publicly advertised core capabilities and is intended to show each platform's primary scope rather than every possible configuration, integration or add-on. Tap any capability marked with an info icon for a short explanation.")}
+            </p>
+          </Reveal>
+
+          <Reveal>
+            <p className="mt-4 max-w-3xl text-pretty text-sm leading-relaxed text-muted-foreground">
+              {tr("Weighing CAROS against Podium specifically?")}{" "}
+              <Link
+                href="/caros-vs-podium"
+                className="font-semibold text-foreground underline decoration-gold decoration-2 underline-offset-4"
+              >
+                {tr("Read the full CAROS vs Podium comparison")}
+              </Link>
             </p>
           </Reveal>
         </div>

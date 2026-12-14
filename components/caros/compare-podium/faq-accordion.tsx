@@ -2,13 +2,13 @@
 
 import { useState } from "react"
 import { useSpanish } from "@/lib/use-spanish"
-import { SPANISH } from "@/lib/caros-vs-podium"
+import catalog from "@/messages/full/caros-vs-podium.es.json"
 import { Plus } from "lucide-react"
 import { cn } from "@/lib/utils"
 
 // The buyer questions on the CAROS vs Podium comparison page, as an accordion that matches the site's FAQ page.
 export function FaqAccordion({ faqs }: { faqs: { q: string; a: string }[] }) {
-  const { tr, localize } = useSpanish(SPANISH)
+  const { tr, localize } = useSpanish(catalog)
   const [open, setOpen] = useState<number | null>(0)
 
   return (

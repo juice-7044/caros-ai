@@ -336,9 +336,3 @@ export const SECTION_LINKS: { label: string; id: string }[] = [
   { label: "FAQ", id: "faq" },
 ]
 
-// This page has no Spanish edition yet, so `tr()` returns the English source for both locales. It is deliberately NOT
-// a messages/full/*.es.json file: every shipped Spanish catalogue must be genuinely translated (tests/caros-spanish.test.mjs),
-// and an empty or English-copied one would be a lie. When the translation is written, add
-// messages/full/caros-vs-podium.es.json and point the three importers at it instead of this.
-export const SPANISH: Record<string, string> = {}
-
