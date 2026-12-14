@@ -4,6 +4,7 @@ import { spanishTranslator, localeHref } from "@/lib/spanish"
 import { positioningSocialMetadata } from "@/lib/positioning-metadata"
 
 import { useSpanish } from "@/lib/use-spanish"
+import catalog from "@/messages/full/caros-vs-podium.es.json"
 import type { Metadata } from "next"
 import Image from "next/image"
 import Link from "next/link"
@@ -32,7 +33,6 @@ import {
   SECTION_LINKS,
   SHARED_GROUND,
   SOURCE_GROUPS,
-  SPANISH,
   type SourcedLink,
 } from "@/lib/caros-vs-podium"
 
@@ -42,19 +42,14 @@ const DESCRIPTION =
 
 async function pageMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params
-  const tr = spanishTranslator(locale, SPANISH)
+  const tr = spanishTranslator(locale, catalog)
   const title = tr(TITLE)
   const description = tr(DESCRIPTION)
+  // Both editions exist, so the locale layout's own per-locale canonical plus en/es/x-default alternates are correct.
   return withApprovedSeo(`/${locale}/caros-vs-podium`, {
     title,
     description,
     ...positioningSocialMetadata(description, locale, title),
-    // English is the only edition of this comparison so far, so it is the one language version Google should keep.
-    // When the Spanish catalogue is filled in, this becomes a per-locale canonical plus an `es` alternate.
-    alternates: {
-      canonical: "/en/caros-vs-podium",
-      languages: { en: "/en/caros-vs-podium", "x-default": "/en/caros-vs-podium" },
-    },
   })
 }
 
@@ -80,7 +75,7 @@ function SourceRow({ sources, locale, tr }: { sources: SourcedLink[]; locale: st
 }
 
 export default function CarosVsPodiumPage() {
-  const { tr, localize, locale } = useSpanish(SPANISH)
+  const { tr, localize, locale } = useSpanish(catalog)
   const criteria = localize(CRITERIA)
 
   return (
