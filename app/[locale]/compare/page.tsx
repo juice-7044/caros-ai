@@ -1,3 +1,5 @@
+import { withRequestSocialPreview } from "@/lib/social-preview"
+import { withApprovedSeo } from "@/lib/approved-seo"
 import { spanishTranslator } from "@/lib/spanish"
 import { positioningSocialMetadata } from "@/lib/positioning-metadata"
 
@@ -9,15 +11,16 @@ import { useTranslations } from "next-intl"
 import { Check, X, ArrowDown } from "lucide-react"
 import { Eyebrow, AuditButton } from "@/components/caros/ui-bits"
 import { Reveal } from "@/components/caros/reveal"
+import { Link } from "@/i18n/routing"
 import { ComparisonTable } from "@/components/caros/compare/comparison-table"
 import { AUDIT_URL, AUDIT_HREF } from "@/lib/site"
 
-export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
+async function pageMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params
   const tr = spanishTranslator(locale, catalog)
   const title = tr("Compare CAROS | Revenue Operating System vs. Lead & Communication Tools")
   const description = tr("How CAROS compares to LeadTruffle, CHIIRP, Hatch, Podium and Netic. Lead response is part of CAROS — revenue operations is the bigger story. An honest look at scope, not a checkbox contest.")
-  return { title, description, ...positioningSocialMetadata(description, locale, title) }
+  return withApprovedSeo(`/${locale}/compare`, { title, description, ...positioningSocialMetadata(description, locale, title) })
 }
 
 const FLOW_STEPS = [
@@ -101,6 +104,32 @@ export default function ComparePage() {
           <Reveal>
             <p className="mt-6 max-w-3xl text-pretty text-sm leading-relaxed text-muted-foreground">
               {tr("Features and product offerings change. This comparison reflects publicly advertised core capabilities and is intended to show each platform's primary scope rather than every possible configuration, integration or add-on. Tap any capability marked with an info icon for a short explanation.")}
+            </p>
+          </Reveal>
+
+          <Reveal>
+            <p className="mt-4 max-w-3xl text-pretty text-sm leading-relaxed text-muted-foreground">
+              {tr("Want the long version on a single platform?")}{" "}
+              <Link
+                href="/caros-vs-podium"
+                className="font-semibold text-foreground underline decoration-gold decoration-2 underline-offset-4"
+              >
+                CAROS vs Podium
+              </Link>
+              <span aria-hidden="true"> · </span>
+              <Link
+                href="/caros-vs-gohighlevel"
+                className="font-semibold text-foreground underline decoration-gold decoration-2 underline-offset-4"
+              >
+                CAROS vs GoHighLevel
+              </Link>
+              <span aria-hidden="true"> · </span>
+              <Link
+                href="/caros-vs-leadtruffle"
+                className="font-semibold text-foreground underline decoration-gold decoration-2 underline-offset-4"
+              >
+                CAROS vs LeadTruffle
+              </Link>
             </p>
           </Reveal>
         </div>
@@ -200,4 +229,8 @@ export default function ComparePage() {
       </section>
     </>
   )
+}
+
+export async function generateMetadata(...args: Parameters<typeof pageMetadata>): Promise<Metadata> {
+  return withRequestSocialPreview(await pageMetadata(...args))
 }

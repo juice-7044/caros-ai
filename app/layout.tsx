@@ -5,6 +5,7 @@ import Script from "next/script"
 import { getLocale, getTranslations } from "next-intl/server"
 import { Analytics } from "@vercel/analytics/next"
 import "./globals.css"
+import { BOOKING_PREFILL_SCRUB_SCRIPT } from "@/lib/site"
 
 const archivo = Archivo({
   subsets: ["latin"],
@@ -38,7 +39,6 @@ export const metadata: Metadata = {
   },
   description: SITE_DESCRIPTION,
   applicationName: "CAROS",
-  generator: "v0.app",
   keywords: [
     "customer relationship management",
     "lead and inquiry management software",
@@ -75,9 +75,9 @@ export const metadata: Metadata = {
     locale: "en_US",
     images: [
       {
-        url: "/caros-logo.png",
+        url: "/caros-social-preview.png",
         width: 1200,
-        height: 800,
+        height: 630,
         alt: "CAROS — Customer Acquisition & Revenue Operating System",
       },
     ],
@@ -86,7 +86,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "CAROS — One Dashboard. One Unified Revenue Operating System.",
     description: SITE_DESCRIPTION,
-    images: ["/caros-logo.png"],
+    images: ["/caros-social-preview.png"],
   },
   robots: {
     index: true,
@@ -191,6 +191,8 @@ export default async function RootLayout({
       <body
         className={`${archivo.variable} ${instrumentSerif.variable} ${jetbrainsMono.variable} font-sans antialiased`}
       >
+        {/* Must stay first: takes name and email out of the booking page address before any tag reads it. */}
+        <script dangerouslySetInnerHTML={{ __html: BOOKING_PREFILL_SCRUB_SCRIPT }} />
         {/*
           Consent Mode v2: defaults are denied and must be set before GTM / gtag load. A stored choice (first-party
           cookie caros_consent, version 1) is replayed as an update immediately. The GTM <noscript> iframe and the

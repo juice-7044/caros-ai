@@ -1,3 +1,5 @@
+import { withRequestSocialPreview } from "@/lib/social-preview"
+import { withApprovedSeo } from "@/lib/approved-seo"
 
 import { useSpanish } from "@/lib/use-spanish"
 import { localeHref } from "@/lib/spanish"
@@ -13,13 +15,13 @@ import { IndustriesGrid } from "@/components/caros/industries-grid"
 import { Reveal } from "@/components/caros/reveal"
 import { CtaBand } from "@/components/caros/cta-band"
 
-export async function generateMetadata(
+async function pageMetadata(
   { params }: { params: Promise<{ locale: string }> },
 ): Promise<Metadata> {
   const { locale } = await params
   const t = await getTranslations({ locale, namespace: "pages.industries" })
   const description = t("metaDescription")
-  return { title: t("eyebrow"), description, ...positioningSocialMetadata(description, locale, `${t("eyebrow")} | CAROS`) }
+  return withApprovedSeo(`/${locale}/industries`, { title: t("eyebrow"), description, ...positioningSocialMetadata(description, locale, `${t("eyebrow")} | CAROS`) })
 }
 
 export default function IndustriesPage() {
@@ -157,4 +159,8 @@ export default function IndustriesPage() {
       <CtaBand headline={t("cta")} />
     </>
   )
+}
+
+export async function generateMetadata(...args: Parameters<typeof pageMetadata>): Promise<Metadata> {
+  return withRequestSocialPreview(await pageMetadata(...args))
 }

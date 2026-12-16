@@ -1,3 +1,5 @@
+import { withRequestSocialPreview } from "@/lib/social-preview"
+import { withApprovedSeo } from "@/lib/approved-seo"
 import { getLocale } from "next-intl/server"
 import { translateSpanishData, localeHref } from "@/lib/spanish"
 import catalog from "@/messages/full/specialist-pages.es.json"
@@ -13,7 +15,7 @@ const englishMetadata: Metadata = {
   openGraph: { title: "CAROS for Car Dealerships", description: "Turn more buyer interest into conversations, test drives, sales opportunities, and long-term customer relationships.", url: `${SITE_URL}/industries/car-dealerships`, type: "website" },
 }
 
-export async function generateMetadata(_props: unknown, parent: ResolvingMetadata): Promise<Metadata> {
+async function pageMetadata(_props: unknown, parent: ResolvingMetadata): Promise<Metadata> {
   const locale = await getLocale()
   const metadata = translateSpanishData(englishMetadata, locale, catalog)
   const path = "/industries/car-dealerships"
@@ -21,7 +23,7 @@ export async function generateMetadata(_props: unknown, parent: ResolvingMetadat
   const inherited = await parent
   const title = String(metadata.title)
   const description = metadata.description ?? undefined
-  return {
+  return withApprovedSeo(`/${locale}/industries/car-dealerships`, {
     ...metadata,
     alternates: { ...metadata.alternates, canonical, languages: { en: `https://getcaros.com/en${path}`, es: `https://getcaros.com/es${path}`, "x-default": `https://getcaros.com/en${path}` } },
     openGraph: {
@@ -39,10 +41,14 @@ export async function generateMetadata(_props: unknown, parent: ResolvingMetadat
       description: metadata.twitter?.description ?? description,
       images: inherited.twitter?.images ?? inherited.openGraph?.images,
     },
-  }
+  })
 }
 
 
 export default function CarDealershipsPage() {
   return <DealershipPage />
+}
+
+export async function generateMetadata(...args: Parameters<typeof pageMetadata>): Promise<Metadata> {
+  return withRequestSocialPreview(await pageMetadata(...args))
 }

@@ -1,3 +1,5 @@
+import { withRequestSocialPreview } from "@/lib/social-preview"
+import { withApprovedSeo } from "@/lib/approved-seo"
 import { positioningSocialMetadata } from "@/lib/positioning-metadata"
 import spanishCatalog from "@/messages/full/home-general.es.json"
 import { useSpanish } from "@/lib/use-spanish"
@@ -10,14 +12,14 @@ import { PageHero, Eyebrow } from "@/components/caros/ui-bits"
 import { Reveal } from "@/components/caros/reveal"
 import { CtaBand } from "@/components/caros/cta-band"
 
-export async function generateMetadata(): Promise<Metadata> {
+async function pageMetadata(): Promise<Metadata> {
   const locale = await getLocale()
   const metadata = translateSpanishData({
   title: "About",
   description:
     "CAROS was built to give local business owners the revenue clarity big companies take for granted — sophisticated technology with an extremely simple experience.",
 }, locale, spanishCatalog)
-  return { ...metadata, ...positioningSocialMetadata(metadata.description, locale, metadata.title) }
+  return withApprovedSeo(`/${locale}/about`, { ...metadata, ...positioningSocialMetadata(metadata.description, locale, metadata.title) })
 }
 
 const beliefs = [
@@ -57,7 +59,7 @@ export default function AboutPage() {
                 {t("storyTitle")}
               </h2>
               <div className="mt-6 space-y-5 text-lg leading-relaxed text-muted-foreground">
-                <p>
+                <p className="hang-quote">
                   {tr("“Where are my customers actually coming from?” Every owner we met was pouring money into marketing, answering services, and software — and none of it could tell them what was working.")}
                 </p>
                 <p>
@@ -102,4 +104,8 @@ export default function AboutPage() {
       <CtaBand />
     </>
   )
+}
+
+export async function generateMetadata(...args: Parameters<typeof pageMetadata>): Promise<Metadata> {
+  return withRequestSocialPreview(await pageMetadata(...args))
 }

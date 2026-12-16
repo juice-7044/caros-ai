@@ -1,3 +1,5 @@
+import { withRequestSocialPreview } from "@/lib/social-preview"
+import { withApprovedSeo } from "@/lib/approved-seo"
 import type { Metadata } from "next"
 import { notFound } from "next/navigation"
 import { INDUSTRY_SLUGS } from "@/lib/industries"
@@ -23,7 +25,7 @@ export function generateStaticParams() {
   return INDUSTRY_SLUGS.map((trade) => ({ trade }))
 }
 
-export async function generateMetadata({
+async function pageMetadata({
   params,
 }: {
   params: Promise<{ trade: string; locale: string }>
@@ -33,7 +35,7 @@ export async function generateMetadata({
   if (!industry) return {}
   const path = `/${locale}/industries/${industry.slug}`
   const url = `${SITE_URL}${path}`
-  return {
+  return withApprovedSeo(path, {
     title: industry.metaTitle,
     description: industry.metaDescription,
     keywords: industry.keywords,
@@ -49,7 +51,7 @@ export async function generateMetadata({
       title: industry.metaTitle,
       description: industry.metaDescription,
     },
-  }
+  })
 }
 
 export default async function IndustryPage({ params }: { params: Promise<{ trade: string; locale: string }> }) {
@@ -112,4 +114,8 @@ export default async function IndustryPage({ params }: { params: Promise<{ trade
       <CtaBand headline={industry.ctaHeadline} sub={industry.ctaSub} />
     </div>
   )
+}
+
+export async function generateMetadata(...args: Parameters<typeof pageMetadata>): Promise<Metadata> {
+  return withRequestSocialPreview(await pageMetadata(...args))
 }

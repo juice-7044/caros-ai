@@ -1,0 +1,3786 @@
+[
+  {
+    "path": "/en",
+    "width": 320,
+    "status": 200,
+    "title": "CAROS — One Dashboard. One Unified Revenue Operating System.",
+    "viewport": 320,
+    "overflow": false,
+    "headings": [
+      {
+        "text": "Your Business Is Growing. Your Operations Should Grow With It.",
+        "box": {
+          "x": 20,
+          "y": 252.796875,
+          "w": 280,
+          "h": 230
+        }
+      },
+      {
+        "text": "So, what would it cost you to hire five more employees? What about ten?",
+        "box": {
+          "x": 20,
+          "y": 1179.5,
+          "w": 280,
+          "h": 82.5
+        }
+      },
+      {
+        "text": "Here’s the work behind that number.",
+        "box": {
+          "x": 20,
+          "y": 1817.34375,
+          "w": 280,
+          "h": 50.375
+        }
+      },
+      {
+        "text": "What if you could scale the work without scaling your headcount at the same rate?",
+        "box": {
+          "x": 20,
+          "y": 3117.21875,
+          "w": 280,
+          "h": 100.75
+        }
+      },
+      {
+        "text": "What about all the different software systems your business relies on?",
+        "box": {
+          "x": 20,
+          "y": 4218.875,
+          "w": 280,
+          "h": 105.5625
+        }
+      },
+      {
+        "text": "What is your software stack costing you in subscriptions and time?",
+        "box": {
+          "x": 20,
+          "y": 7083.1875,
+          "w": 280,
+          "h": 160
+        }
+      },
+      {
+        "text": "One dashboard. One unified system. Your entire revenue operation.",
+        "box": {
+          "x": 20,
+          "y": 8822.9375,
+          "w": 280,
+          "h": 160
+        }
+      },
+      {
+        "text": "Every problem, paired with what CAROS does about it.",
+        "box": {
+          "x": 20,
+          "y": 10903.6875,
+          "w": 280,
+          "h": 128
+        }
+      },
+      {
+        "text": "Everything is connected. Because your business should be.",
+        "box": {
+          "x": 20,
+          "y": 12477.1875,
+          "w": 280,
+          "h": 160
+        }
+      },
+      {
+        "text": "Experience CAROS, don't just read about it.",
+        "box": {
+          "x": 20,
+          "y": 14163.6875,
+          "w": 280,
+          "h": 96
+        }
+      },
+      {
+        "text": "Built around the relationships that drive growth.",
+        "box": {
+          "x": 20,
+          "y": 15437.6875,
+          "w": 280,
+          "h": 141.0625
+        }
+      },
+      {
+        "text": "Find the revenue hiding in your follow-up.",
+        "box": {
+          "x": 20,
+          "y": 16220.25,
+          "w": 280,
+          "h": 96
+        }
+      },
+      {
+        "text": "One dashboard. One unified system. Everything that drives revenue.",
+        "box": {
+          "x": 20,
+          "y": 16875.6875,
+          "w": 280,
+          "h": 266
+        }
+      }
+    ],
+    "hero": [
+      {
+        "kind": "headline",
+        "box": {
+          "x": 20,
+          "y": 252.796875,
+          "w": 280,
+          "h": 230
+        }
+      },
+      {
+        "kind": "growth",
+        "box": {
+          "x": 20,
+          "y": 506.796875,
+          "w": 280,
+          "h": 130
+        }
+      },
+      {
+        "kind": "product-value",
+        "box": {
+          "x": 20,
+          "y": 656.796875,
+          "w": 280,
+          "h": 108
+        }
+      }
+    ],
+    "actions": [
+      {
+        "text": "",
+        "box": {
+          "x": 25,
+          "y": 17,
+          "w": 72,
+          "h": 48
+        },
+        "font": "16px",
+        "whiteSpace": "normal",
+        "outline": "rgb(10, 10, 10) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "",
+        "box": {
+          "x": 255,
+          "y": 21,
+          "w": 40,
+          "h": 40
+        },
+        "font": "16px",
+        "whiteSpace": "normal",
+        "outline": "rgb(10, 10, 10) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "5 employees",
+        "box": {
+          "x": 41,
+          "y": 1457,
+          "w": 122.3125,
+          "h": 44
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(10, 10, 10) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "10 employees",
+        "box": {
+          "x": 41,
+          "y": 1509,
+          "w": 129.984375,
+          "h": 44
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(10, 10, 10) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "See CAROS in Action",
+        "box": {
+          "x": 20,
+          "y": 3624.21875,
+          "w": 245.125,
+          "h": 56
+        },
+        "font": "16px",
+        "whiteSpace": "normal",
+        "outline": "rgb(10, 10, 10) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Explore What CAROS Can Do",
+        "box": {
+          "x": 20,
+          "y": 3692.21875,
+          "w": 280,
+          "h": 56
+        },
+        "font": "16px",
+        "whiteSpace": "normal",
+        "outline": "rgb(10, 10, 10) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "",
+        "box": {
+          "x": 91.921875,
+          "y": 3778.875,
+          "w": 32,
+          "h": 32
+        },
+        "font": "16px",
+        "whiteSpace": "normal",
+        "outline": "rgb(10, 10, 10) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "",
+        "box": {
+          "x": 84.46875,
+          "y": 3827.65625,
+          "w": 32,
+          "h": 32
+        },
+        "font": "16px",
+        "whiteSpace": "normal",
+        "outline": "rgb(10, 10, 10) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "",
+        "box": {
+          "x": 177.375,
+          "y": 3824.078125,
+          "w": 32,
+          "h": 32
+        },
+        "font": "16px",
+        "whiteSpace": "normal",
+        "outline": "rgb(10, 10, 10) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "",
+        "box": {
+          "x": 56.640625,
+          "y": 3854.171875,
+          "w": 32,
+          "h": 32
+        },
+        "font": "16px",
+        "whiteSpace": "normal",
+        "outline": "rgb(10, 10, 10) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "",
+        "box": {
+          "x": 181.4375,
+          "y": 3854.171875,
+          "w": 32,
+          "h": 32
+        },
+        "font": "16px",
+        "whiteSpace": "normal",
+        "outline": "rgb(10, 10, 10) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "",
+        "box": {
+          "x": 223.578125,
+          "y": 3877.53125,
+          "w": 32,
+          "h": 32
+        },
+        "font": "16px",
+        "whiteSpace": "normal",
+        "outline": "rgb(10, 10, 10) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "See What You Can Consolidate With CAROS",
+        "box": {
+          "x": 20,
+          "y": 6835.1875,
+          "w": 280,
+          "h": 56
+        },
+        "font": "16px",
+        "whiteSpace": "normal",
+        "outline": "rgb(10, 10, 10) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Explore Your CAROS Opportunity",
+        "box": {
+          "x": 45,
+          "y": 8544.4375,
+          "w": 230,
+          "h": 48
+        },
+        "font": "16px",
+        "whiteSpace": "normal",
+        "outline": "rgb(10, 10, 10) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "See CAROS in Action",
+        "box": {
+          "x": 53,
+          "y": 14559.1875,
+          "w": 214,
+          "h": 48
+        },
+        "font": "16px",
+        "whiteSpace": "normal",
+        "outline": "rgb(10, 10, 10) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Browse industries",
+        "box": {
+          "x": 53,
+          "y": 15139.1875,
+          "w": 152.78125,
+          "h": 24
+        },
+        "font": "16px",
+        "whiteSpace": "normal",
+        "outline": "rgb(201, 162, 39) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Book a Business Review",
+        "box": {
+          "x": 20,
+          "y": 16534.25,
+          "w": 251.96875,
+          "h": 48
+        },
+        "font": "16px",
+        "whiteSpace": "normal",
+        "outline": "rgb(10, 10, 10) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "More free calculators",
+        "box": {
+          "x": 20,
+          "y": 16598.25,
+          "w": 178.3125,
+          "h": 24
+        },
+        "font": "16px",
+        "whiteSpace": "normal",
+        "outline": "rgb(201, 162, 39) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "See CAROS in Action",
+        "box": {
+          "x": 20,
+          "y": 17261.6875,
+          "w": 280,
+          "h": 64
+        },
+        "font": "18px",
+        "whiteSpace": "normal",
+        "outline": "rgb(10, 10, 10) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "",
+        "box": {
+          "x": 24,
+          "y": 17818.1875,
+          "w": 84,
+          "h": 56
+        },
+        "font": "16px",
+        "whiteSpace": "normal",
+        "outline": "rgb(10, 10, 10) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Free Business Audit",
+        "box": {
+          "x": 24,
+          "y": 17982.6875,
+          "w": 171.25,
+          "h": 44
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(201, 162, 39) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "What's Included",
+        "box": {
+          "x": 24,
+          "y": 18219.6875,
+          "w": 115.046875,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Pricing",
+        "box": {
+          "x": 24,
+          "y": 18255.6875,
+          "w": 59.1875,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Industries",
+        "box": {
+          "x": 24,
+          "y": 18291.6875,
+          "w": 77.328125,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "How It Works",
+        "box": {
+          "x": 24,
+          "y": 18327.6875,
+          "w": 97.046875,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Compare",
+        "box": {
+          "x": 24,
+          "y": 18363.6875,
+          "w": 73.9375,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "About",
+        "box": {
+          "x": 24,
+          "y": 18473.6875,
+          "w": 53.5,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "FAQ",
+        "box": {
+          "x": 24,
+          "y": 18509.6875,
+          "w": 44.203125,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Affiliates",
+        "box": {
+          "x": 24,
+          "y": 18545.6875,
+          "w": 69.15625,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Careers",
+        "box": {
+          "x": 24,
+          "y": 18581.6875,
+          "w": 65.453125,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Privacy",
+        "box": {
+          "x": 24,
+          "y": 18617.6875,
+          "w": 61.984375,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Terms",
+        "box": {
+          "x": 24,
+          "y": 18653.6875,
+          "w": 54.84375,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Free Resources",
+        "box": {
+          "x": 24,
+          "y": 18763.6875,
+          "w": 114.609375,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Free Business Insights",
+        "box": {
+          "x": 24,
+          "y": 18799.6875,
+          "w": 156.90625,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Marketing ROI",
+        "box": {
+          "x": 24,
+          "y": 18835.6875,
+          "w": 105.203125,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Free Business Audit",
+        "box": {
+          "x": 24,
+          "y": 18871.6875,
+          "w": 140.625,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Revenue Leakage Calculator",
+        "box": {
+          "x": 24,
+          "y": 18907.6875,
+          "w": 194.0625,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Workflow Cost Tool",
+        "box": {
+          "x": 24,
+          "y": 18943.6875,
+          "w": 135.015625,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Revenue Readiness Assessment",
+        "box": {
+          "x": 24,
+          "y": 18979.6875,
+          "w": 221.390625,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Cookie settings",
+        "box": {
+          "x": 239.390625,
+          "y": 19099.6875,
+          "w": 56.609375,
+          "h": 32
+        },
+        "font": "12px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Talk to usVoice or text. Your choice.Talk to us",
+        "box": {
+          "x": 234,
+          "y": 906,
+          "w": 70,
+          "h": 70
+        },
+        "font": "16px",
+        "whiteSpace": "normal",
+        "outline": "rgb(245, 240, 229) none 0px",
+        "overflow": false
+      }
+    ],
+    "meta": {
+      "viewport": "width=device-width, initial-scale=1",
+      "next-size-adjust": "",
+      "description": "CAROS is the unified Revenue Operating System for relationship-driven businesses and organizations: one dashboard for everything that drives revenue.",
+      "application-name": "CAROS",
+      "author": "CAROS",
+      "keywords": "customer relationship management,lead and inquiry management software,customer acquisition operating system,revenue operations for businesses and organizations,missed call text back,human answering and inquiry follow-up,marketing ROI attribution,lead source attribution,professional services operations,nonprofit relationship management,audience and community engagement,booked revenue tracking,relationship-driven business growth,workflow automation",
+      "creator": "CAROS",
+      "publisher": "CAROS",
+      "robots": "index, follow",
+      "googlebot": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1",
+      "category": "business software",
+      "google-site-verification": "WnrwYXGpNMHxkukHn7M7HmszR0rQmpBr25XJfOATsAc",
+      "trustpilot-one-time-domain-verification-id": "1a3e91f3-74db-43bf-b5f9-af754fc60527",
+      "og:title": "CAROS — One Dashboard. One Unified Revenue Operating System.",
+      "og:description": "CAROS is the unified Revenue Operating System for relationship-driven businesses and organizations: one dashboard for everything that drives revenue.",
+      "og:url": "https://getcaros.com/en",
+      "og:site_name": "CAROS",
+      "og:locale": "en_US",
+      "og:image": "https://getcaros.com/caros-social-preview.png",
+      "og:image:width": "1200",
+      "og:image:height": "630",
+      "og:image:alt": "CAROS — One Dashboard. One Unified System. Everything That Drives Revenue.",
+      "og:type": "website",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "CAROS — One Dashboard. One Unified Revenue Operating System.",
+      "twitter:description": "CAROS is the unified Revenue Operating System for relationship-driven businesses and organizations: one dashboard for everything that drives revenue.",
+      "twitter:image": "https://getcaros.com/caros-social-preview.png"
+    }
+  },
+  {
+    "path": "/en/pricing",
+    "width": 320,
+    "status": 200,
+    "title": "CAROS Pricing: Plans from $997 a Month | CAROS",
+    "viewport": 320,
+    "overflow": false,
+    "headings": [
+      {
+        "text": "Everything comestogether.",
+        "box": {
+          "x": 19.59375,
+          "y": 142.5,
+          "w": 280.796875,
+          "h": 146.625
+        }
+      },
+      {
+        "text": "Explore what works together",
+        "box": {
+          "x": 19.59375,
+          "y": 1489.4375,
+          "w": 280.796875,
+          "h": 60.46875
+        }
+      },
+      {
+        "text": "Understand the cost of complexity",
+        "box": {
+          "x": 19.59375,
+          "y": 2447.328125,
+          "w": 280.796875,
+          "h": 60.46875
+        }
+      }
+    ],
+    "hero": [],
+    "actions": [
+      {
+        "text": "",
+        "box": {
+          "x": 25,
+          "y": 17,
+          "w": 72,
+          "h": 48
+        },
+        "font": "16px",
+        "whiteSpace": "normal",
+        "outline": "rgb(22, 23, 19) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "",
+        "box": {
+          "x": 255,
+          "y": 21,
+          "w": 40,
+          "h": 40
+        },
+        "font": "16px",
+        "whiteSpace": "normal",
+        "outline": "rgb(10, 10, 10) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "See CAROS in Action ↗",
+        "box": {
+          "x": 19.59375,
+          "y": 719.46875,
+          "w": 280.796875,
+          "h": 44
+        },
+        "font": "12px",
+        "whiteSpace": "normal",
+        "outline": "rgb(23, 21, 15) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Enable 3D experience",
+        "box": {
+          "x": 19.59375,
+          "y": 1216.96875,
+          "w": 143.078125,
+          "h": 44
+        },
+        "font": "12px",
+        "whiteSpace": "normal",
+        "outline": "rgb(183, 180, 172) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "01Everything together",
+        "box": {
+          "x": 19.59375,
+          "y": 1664.078125,
+          "w": 106.03125,
+          "h": 91.59375
+        },
+        "font": "12px",
+        "whiteSpace": "normal",
+        "outline": "rgb(223, 197, 139) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "02Marketing & social",
+        "box": {
+          "x": 125.625,
+          "y": 1664.078125,
+          "w": 87.53125,
+          "h": 91.59375
+        },
+        "font": "12px",
+        "whiteSpace": "normal",
+        "outline": "rgb(183, 180, 172) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "03Sales & pipeline",
+        "box": {
+          "x": 213.15625,
+          "y": 1664.078125,
+          "w": 87.234375,
+          "h": 91.59375
+        },
+        "font": "12px",
+        "whiteSpace": "normal",
+        "outline": "rgb(183, 180, 172) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "04Communication",
+        "box": {
+          "x": 19.59375,
+          "y": 1755.671875,
+          "w": 106.03125,
+          "h": 85
+        },
+        "font": "12px",
+        "whiteSpace": "normal",
+        "outline": "rgb(183, 180, 172) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "05Reactivation",
+        "box": {
+          "x": 125.625,
+          "y": 1755.671875,
+          "w": 87.53125,
+          "h": 85
+        },
+        "font": "12px",
+        "whiteSpace": "normal",
+        "outline": "rgb(183, 180, 172) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "06Automation",
+        "box": {
+          "x": 213.15625,
+          "y": 1755.671875,
+          "w": 87.234375,
+          "h": 85
+        },
+        "font": "12px",
+        "whiteSpace": "normal",
+        "outline": "rgb(183, 180, 172) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "07Customer service",
+        "box": {
+          "x": 19.59375,
+          "y": 1840.671875,
+          "w": 106.03125,
+          "h": 91.59375
+        },
+        "font": "12px",
+        "whiteSpace": "normal",
+        "outline": "rgb(183, 180, 172) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "08Reputation",
+        "box": {
+          "x": 125.625,
+          "y": 1840.671875,
+          "w": 87.53125,
+          "h": 91.59375
+        },
+        "font": "12px",
+        "whiteSpace": "normal",
+        "outline": "rgb(183, 180, 172) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "09Community",
+        "box": {
+          "x": 213.15625,
+          "y": 1840.671875,
+          "w": 87.234375,
+          "h": 91.59375
+        },
+        "font": "12px",
+        "whiteSpace": "normal",
+        "outline": "rgb(183, 180, 172) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "",
+        "box": {
+          "x": 24,
+          "y": 3254.546875,
+          "w": 84,
+          "h": 56
+        },
+        "font": "16px",
+        "whiteSpace": "normal",
+        "outline": "rgb(10, 10, 10) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Free Business Audit",
+        "box": {
+          "x": 24,
+          "y": 3419.046875,
+          "w": 171.25,
+          "h": 44
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(201, 162, 39) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "What's Included",
+        "box": {
+          "x": 24,
+          "y": 3656.046875,
+          "w": 115.046875,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Pricing",
+        "box": {
+          "x": 24,
+          "y": 3692.046875,
+          "w": 59.1875,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Industries",
+        "box": {
+          "x": 24,
+          "y": 3728.046875,
+          "w": 77.328125,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "How It Works",
+        "box": {
+          "x": 24,
+          "y": 3764.046875,
+          "w": 97.046875,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Compare",
+        "box": {
+          "x": 24,
+          "y": 3800.046875,
+          "w": 73.9375,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "About",
+        "box": {
+          "x": 24,
+          "y": 3910.046875,
+          "w": 53.5,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "FAQ",
+        "box": {
+          "x": 24,
+          "y": 3946.046875,
+          "w": 44.203125,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Affiliates",
+        "box": {
+          "x": 24,
+          "y": 3982.046875,
+          "w": 69.15625,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Careers",
+        "box": {
+          "x": 24,
+          "y": 4018.046875,
+          "w": 65.453125,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Privacy",
+        "box": {
+          "x": 24,
+          "y": 4054.046875,
+          "w": 61.984375,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Terms",
+        "box": {
+          "x": 24,
+          "y": 4090.046875,
+          "w": 54.84375,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Free Resources",
+        "box": {
+          "x": 24,
+          "y": 4200.046875,
+          "w": 114.609375,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Free Business Insights",
+        "box": {
+          "x": 24,
+          "y": 4236.046875,
+          "w": 156.90625,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Marketing ROI",
+        "box": {
+          "x": 24,
+          "y": 4272.046875,
+          "w": 105.203125,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Free Business Audit",
+        "box": {
+          "x": 24,
+          "y": 4308.046875,
+          "w": 140.625,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Revenue Leakage Calculator",
+        "box": {
+          "x": 24,
+          "y": 4344.046875,
+          "w": 194.0625,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Workflow Cost Tool",
+        "box": {
+          "x": 24,
+          "y": 4380.046875,
+          "w": 135.015625,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Revenue Readiness Assessment",
+        "box": {
+          "x": 24,
+          "y": 4416.046875,
+          "w": 221.390625,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Cookie settings",
+        "box": {
+          "x": 239.390625,
+          "y": 4536.046875,
+          "w": 56.609375,
+          "h": 32
+        },
+        "font": "12px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Talk to usVoice or text. Your choice.Talk to us",
+        "box": {
+          "x": 234,
+          "y": 906,
+          "w": 70,
+          "h": 70
+        },
+        "font": "16px",
+        "whiteSpace": "normal",
+        "outline": "rgb(245, 240, 229) none 0px",
+        "overflow": false
+      }
+    ],
+    "meta": {
+      "viewport": "width=device-width, initial-scale=1",
+      "next-size-adjust": "",
+      "description": "CAROS Core is $997 a month plus a $2,500 one time implementation. See Medical and Finance configurations and what every plan includes.",
+      "application-name": "CAROS",
+      "author": "CAROS",
+      "keywords": "customer relationship management,lead and inquiry management software,customer acquisition operating system,revenue operations for businesses and organizations,missed call text back,human answering and inquiry follow-up,marketing ROI attribution,lead source attribution,professional services operations,nonprofit relationship management,audience and community engagement,booked revenue tracking,relationship-driven business growth,workflow automation",
+      "creator": "CAROS",
+      "publisher": "CAROS",
+      "robots": "index, follow",
+      "googlebot": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1",
+      "category": "business software",
+      "google-site-verification": "WnrwYXGpNMHxkukHn7M7HmszR0rQmpBr25XJfOATsAc",
+      "trustpilot-one-time-domain-verification-id": "1a3e91f3-74db-43bf-b5f9-af754fc60527",
+      "og:title": "CAROS Pricing: Plans from $997 a Month | CAROS",
+      "og:description": "CAROS Core is $997 a month plus a $2,500 one time implementation. See Medical and Finance configurations and what every plan includes.",
+      "og:url": "https://getcaros.com/en/pricing",
+      "og:site_name": "CAROS",
+      "og:locale": "en_US",
+      "og:image": "https://getcaros.com/caros-social-preview.png",
+      "og:image:width": "1200",
+      "og:image:height": "630",
+      "og:image:alt": "CAROS — One Dashboard. One Unified System. Everything That Drives Revenue.",
+      "og:type": "website",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "CAROS Pricing: Plans from $997 a Month | CAROS",
+      "twitter:description": "CAROS Core is $997 a month plus a $2,500 one time implementation. See Medical and Finance configurations and what every plan includes.",
+      "twitter:image": "https://getcaros.com/caros-social-preview.png"
+    }
+  },
+  {
+    "path": "/en",
+    "width": 768,
+    "status": 200,
+    "title": "CAROS — One Dashboard. One Unified Revenue Operating System.",
+    "viewport": 768,
+    "overflow": false,
+    "headings": [
+      {
+        "text": "Your Business Is Growing. Your Operations Should Grow With It.",
+        "box": {
+          "x": 20,
+          "y": 264.71875,
+          "w": 622,
+          "h": 254.3125
+        }
+      },
+      {
+        "text": "So, what would it cost you to hire five more employees? What about ten?",
+        "box": {
+          "x": 20,
+          "y": 1078,
+          "w": 728,
+          "h": 66
+        }
+      },
+      {
+        "text": "Here’s the work behind that number.",
+        "box": {
+          "x": 20,
+          "y": 1420,
+          "w": 728,
+          "h": 25.1875
+        }
+      },
+      {
+        "text": "What if you could scale the work without scaling your headcount at the same rate?",
+        "box": {
+          "x": 20,
+          "y": 2207.4375,
+          "w": 329.984375,
+          "h": 75.5625
+        }
+      },
+      {
+        "text": "What about all the different software systems your business relies on?",
+        "box": {
+          "x": 20,
+          "y": 3278.796875,
+          "w": 728,
+          "h": 52.78125
+        }
+      },
+      {
+        "text": "What is your software stack costing you in subscriptions and time?",
+        "box": {
+          "x": 20,
+          "y": 4828.828125,
+          "w": 728,
+          "h": 67.59375
+        }
+      },
+      {
+        "text": "One dashboard. One unified system. Your entire revenue operation.",
+        "box": {
+          "x": 20,
+          "y": 6006.21875,
+          "w": 728,
+          "h": 67.59375
+        }
+      },
+      {
+        "text": "Every problem, paired with what CAROS does about it.",
+        "box": {
+          "x": 20,
+          "y": 7052.0625,
+          "w": 728,
+          "h": 67.59375
+        }
+      },
+      {
+        "text": "Everything is connected. Because your business should be.",
+        "box": {
+          "x": 20,
+          "y": 7905.15625,
+          "w": 728,
+          "h": 67.59375
+        }
+      },
+      {
+        "text": "Experience CAROS, don't just read about it.",
+        "box": {
+          "x": 20,
+          "y": 8880.75,
+          "w": 728,
+          "h": 33.796875
+        }
+      },
+      {
+        "text": "Built around the relationships that drive growth.",
+        "box": {
+          "x": 20,
+          "y": 9825.296875,
+          "w": 728,
+          "h": 75.25
+        }
+      },
+      {
+        "text": "Find the revenue hiding in your follow-up.",
+        "box": {
+          "x": 20,
+          "y": 10446.046875,
+          "w": 728,
+          "h": 33.796875
+        }
+      },
+      {
+        "text": "One dashboard. One unified system. Everything that drives revenue.",
+        "box": {
+          "x": 20,
+          "y": 10951.28125,
+          "w": 728,
+          "h": 131.296875
+        }
+      }
+    ],
+    "hero": [
+      {
+        "kind": "headline",
+        "box": {
+          "x": 20,
+          "y": 264.71875,
+          "w": 622,
+          "h": 254.3125
+        }
+      },
+      {
+        "kind": "growth",
+        "box": {
+          "x": 20,
+          "y": 543.03125,
+          "w": 544,
+          "h": 87.75
+        }
+      },
+      {
+        "kind": "product-value",
+        "box": {
+          "x": 20,
+          "y": 650.78125,
+          "w": 544,
+          "h": 95
+        }
+      }
+    ],
+    "actions": [
+      {
+        "text": "",
+        "box": {
+          "x": 25,
+          "y": 17,
+          "w": 72,
+          "h": 48
+        },
+        "font": "16px",
+        "whiteSpace": "normal",
+        "outline": "rgb(10, 10, 10) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "",
+        "box": {
+          "x": 703,
+          "y": 21,
+          "w": 40,
+          "h": 40
+        },
+        "font": "16px",
+        "whiteSpace": "normal",
+        "outline": "rgb(10, 10, 10) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "5 employees",
+        "box": {
+          "x": 41,
+          "y": 1323,
+          "w": 122.3125,
+          "h": 44
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(10, 10, 10) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "10 employees",
+        "box": {
+          "x": 171.3125,
+          "y": 1323,
+          "w": 129.984375,
+          "h": 44
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(10, 10, 10) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "See CAROS in Action",
+        "box": {
+          "x": 20,
+          "y": 2544.5,
+          "w": 245.125,
+          "h": 56
+        },
+        "font": "16px",
+        "whiteSpace": "nowrap",
+        "outline": "rgb(10, 10, 10) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Explore What CAROS Can Do",
+        "box": {
+          "x": 20,
+          "y": 2612.5,
+          "w": 304.828125,
+          "h": 56
+        },
+        "font": "16px",
+        "whiteSpace": "nowrap",
+        "outline": "rgb(10, 10, 10) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "",
+        "box": {
+          "x": 232.015625,
+          "y": 2708.265625,
+          "w": 32,
+          "h": 32
+        },
+        "font": "16px",
+        "whiteSpace": "normal",
+        "outline": "rgb(10, 10, 10) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "",
+        "box": {
+          "x": 212.5625,
+          "y": 2835.65625,
+          "w": 32,
+          "h": 32
+        },
+        "font": "16px",
+        "whiteSpace": "normal",
+        "outline": "rgb(10, 10, 10) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "",
+        "box": {
+          "x": 455.1875,
+          "y": 2826.3125,
+          "w": 32,
+          "h": 32
+        },
+        "font": "16px",
+        "whiteSpace": "normal",
+        "outline": "rgb(10, 10, 10) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "",
+        "box": {
+          "x": 139.890625,
+          "y": 2904.9375,
+          "w": 32,
+          "h": 32
+        },
+        "font": "16px",
+        "whiteSpace": "normal",
+        "outline": "rgb(10, 10, 10) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "",
+        "box": {
+          "x": 465.78125,
+          "y": 2904.9375,
+          "w": 32,
+          "h": 32
+        },
+        "font": "16px",
+        "whiteSpace": "normal",
+        "outline": "rgb(10, 10, 10) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "",
+        "box": {
+          "x": 575.84375,
+          "y": 2965.921875,
+          "w": 32,
+          "h": 32
+        },
+        "font": "16px",
+        "whiteSpace": "normal",
+        "outline": "rgb(10, 10, 10) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "See What You Can Consolidate With CAROS",
+        "box": {
+          "x": 20,
+          "y": 4591.328125,
+          "w": 411.6875,
+          "h": 56
+        },
+        "font": "16px",
+        "whiteSpace": "normal",
+        "outline": "rgb(10, 10, 10) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Explore Your CAROS Opportunity",
+        "box": {
+          "x": 45,
+          "y": 5727.71875,
+          "w": 317.0625,
+          "h": 48
+        },
+        "font": "16px",
+        "whiteSpace": "normal",
+        "outline": "rgb(10, 10, 10) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "See CAROS in Action",
+        "box": {
+          "x": 53,
+          "y": 9160.796875,
+          "w": 229.125,
+          "h": 48
+        },
+        "font": "16px",
+        "whiteSpace": "normal",
+        "outline": "rgb(10, 10, 10) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Browse industries",
+        "box": {
+          "x": 53,
+          "y": 9526.796875,
+          "w": 152.78125,
+          "h": 24
+        },
+        "font": "16px",
+        "whiteSpace": "normal",
+        "outline": "rgb(201, 162, 39) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Book a Business Review",
+        "box": {
+          "x": 20,
+          "y": 10649.84375,
+          "w": 251.96875,
+          "h": 48
+        },
+        "font": "16px",
+        "whiteSpace": "normal",
+        "outline": "rgb(10, 10, 10) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "More free calculators",
+        "box": {
+          "x": 303.96875,
+          "y": 10661.84375,
+          "w": 178.3125,
+          "h": 24
+        },
+        "font": "16px",
+        "whiteSpace": "normal",
+        "outline": "rgb(201, 162, 39) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "See CAROS in Action",
+        "box": {
+          "x": 243.609375,
+          "y": 11174.578125,
+          "w": 280.765625,
+          "h": 64
+        },
+        "font": "18px",
+        "whiteSpace": "normal",
+        "outline": "rgb(10, 10, 10) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "",
+        "box": {
+          "x": 24,
+          "y": 11683.578125,
+          "w": 84,
+          "h": 56
+        },
+        "font": "16px",
+        "whiteSpace": "normal",
+        "outline": "rgb(10, 10, 10) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Free Business Audit",
+        "box": {
+          "x": 24,
+          "y": 11848.078125,
+          "w": 171.25,
+          "h": 44
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(201, 162, 39) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "What's Included",
+        "box": {
+          "x": 24,
+          "y": 12065.078125,
+          "w": 115.046875,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Pricing",
+        "box": {
+          "x": 24,
+          "y": 12101.078125,
+          "w": 59.1875,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Industries",
+        "box": {
+          "x": 24,
+          "y": 12137.078125,
+          "w": 77.328125,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "How It Works",
+        "box": {
+          "x": 24,
+          "y": 12173.078125,
+          "w": 97.046875,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Compare",
+        "box": {
+          "x": 24,
+          "y": 12209.078125,
+          "w": 73.9375,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "About",
+        "box": {
+          "x": 24,
+          "y": 12319.078125,
+          "w": 53.5,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "FAQ",
+        "box": {
+          "x": 24,
+          "y": 12355.078125,
+          "w": 44.203125,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Affiliates",
+        "box": {
+          "x": 24,
+          "y": 12391.078125,
+          "w": 69.15625,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Careers",
+        "box": {
+          "x": 24,
+          "y": 12427.078125,
+          "w": 65.453125,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Privacy",
+        "box": {
+          "x": 24,
+          "y": 12463.078125,
+          "w": 61.984375,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Terms",
+        "box": {
+          "x": 24,
+          "y": 12499.078125,
+          "w": 54.84375,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Free Resources",
+        "box": {
+          "x": 24,
+          "y": 12609.078125,
+          "w": 114.609375,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Free Business Insights",
+        "box": {
+          "x": 24,
+          "y": 12645.078125,
+          "w": 156.90625,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Marketing ROI",
+        "box": {
+          "x": 24,
+          "y": 12681.078125,
+          "w": 105.203125,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Free Business Audit",
+        "box": {
+          "x": 24,
+          "y": 12717.078125,
+          "w": 140.625,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Revenue Leakage Calculator",
+        "box": {
+          "x": 24,
+          "y": 12753.078125,
+          "w": 194.0625,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Workflow Cost Tool",
+        "box": {
+          "x": 24,
+          "y": 12789.078125,
+          "w": 135.015625,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Revenue Readiness Assessment",
+        "box": {
+          "x": 24,
+          "y": 12825.078125,
+          "w": 221.390625,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Cookie settings",
+        "box": {
+          "x": 212.953125,
+          "y": 12945.078125,
+          "w": 45.046875,
+          "h": 32
+        },
+        "font": "12px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Talk to usVoice or text. Your choice.Talk to us",
+        "box": {
+          "x": 668,
+          "y": 900,
+          "w": 76,
+          "h": 76
+        },
+        "font": "16px",
+        "whiteSpace": "normal",
+        "outline": "rgb(245, 240, 229) none 0px",
+        "overflow": false
+      }
+    ],
+    "meta": {
+      "viewport": "width=device-width, initial-scale=1",
+      "next-size-adjust": "",
+      "description": "CAROS is the unified Revenue Operating System for relationship-driven businesses and organizations: one dashboard for everything that drives revenue.",
+      "application-name": "CAROS",
+      "author": "CAROS",
+      "keywords": "customer relationship management,lead and inquiry management software,customer acquisition operating system,revenue operations for businesses and organizations,missed call text back,human answering and inquiry follow-up,marketing ROI attribution,lead source attribution,professional services operations,nonprofit relationship management,audience and community engagement,booked revenue tracking,relationship-driven business growth,workflow automation",
+      "creator": "CAROS",
+      "publisher": "CAROS",
+      "robots": "index, follow",
+      "googlebot": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1",
+      "category": "business software",
+      "google-site-verification": "WnrwYXGpNMHxkukHn7M7HmszR0rQmpBr25XJfOATsAc",
+      "trustpilot-one-time-domain-verification-id": "1a3e91f3-74db-43bf-b5f9-af754fc60527",
+      "og:title": "CAROS — One Dashboard. One Unified Revenue Operating System.",
+      "og:description": "CAROS is the unified Revenue Operating System for relationship-driven businesses and organizations: one dashboard for everything that drives revenue.",
+      "og:url": "https://getcaros.com/en",
+      "og:site_name": "CAROS",
+      "og:locale": "en_US",
+      "og:image": "https://getcaros.com/caros-social-preview.png",
+      "og:image:width": "1200",
+      "og:image:height": "630",
+      "og:image:alt": "CAROS — One Dashboard. One Unified System. Everything That Drives Revenue.",
+      "og:type": "website",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "CAROS — One Dashboard. One Unified Revenue Operating System.",
+      "twitter:description": "CAROS is the unified Revenue Operating System for relationship-driven businesses and organizations: one dashboard for everything that drives revenue.",
+      "twitter:image": "https://getcaros.com/caros-social-preview.png"
+    }
+  },
+  {
+    "path": "/en/pricing",
+    "width": 768,
+    "status": 200,
+    "title": "CAROS Pricing: Plans from $997 a Month | CAROS",
+    "viewport": 768,
+    "overflow": false,
+    "headings": [
+      {
+        "text": "Everything comestogether.",
+        "box": {
+          "x": 36.859375,
+          "y": 144.5,
+          "w": 694.28125,
+          "h": 103.9375
+        }
+      },
+      {
+        "text": "Explore what works together",
+        "box": {
+          "x": 36.859375,
+          "y": 1072.890625,
+          "w": 332.140625,
+          "h": 60.46875
+        }
+      },
+      {
+        "text": "Understand the cost of complexity",
+        "box": {
+          "x": 36.859375,
+          "y": 1871.640625,
+          "w": 694.28125,
+          "h": 30.234375
+        }
+      }
+    ],
+    "hero": [],
+    "actions": [
+      {
+        "text": "",
+        "box": {
+          "x": 25,
+          "y": 17,
+          "w": 72,
+          "h": 48
+        },
+        "font": "16px",
+        "whiteSpace": "normal",
+        "outline": "rgb(22, 23, 19) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "",
+        "box": {
+          "x": 703,
+          "y": 21,
+          "w": 40,
+          "h": 40
+        },
+        "font": "16px",
+        "whiteSpace": "normal",
+        "outline": "rgb(10, 10, 10) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "See CAROS in Action ↗",
+        "box": {
+          "x": 341.140625,
+          "y": 750.859375,
+          "w": 390,
+          "h": 48
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(23, 21, 15) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Book a Business Review ↗",
+        "box": {
+          "x": 341.140625,
+          "y": 808.859375,
+          "w": 390,
+          "h": 48
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(245, 240, 230) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Enable 3D experience",
+        "box": {
+          "x": 36.859375,
+          "y": 771.421875,
+          "w": 143.078125,
+          "h": 44
+        },
+        "font": "12px",
+        "whiteSpace": "normal",
+        "outline": "rgb(183, 180, 172) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "01Everything together",
+        "box": {
+          "x": 36.859375,
+          "y": 1164.359375,
+          "w": 231.421875,
+          "h": 85
+        },
+        "font": "13px",
+        "whiteSpace": "normal",
+        "outline": "rgb(223, 197, 139) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "02Marketing & social",
+        "box": {
+          "x": 268.28125,
+          "y": 1164.359375,
+          "w": 231.421875,
+          "h": 85
+        },
+        "font": "13px",
+        "whiteSpace": "normal",
+        "outline": "rgb(183, 180, 172) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "03Sales & pipeline",
+        "box": {
+          "x": 499.703125,
+          "y": 1164.359375,
+          "w": 231.421875,
+          "h": 85
+        },
+        "font": "13px",
+        "whiteSpace": "normal",
+        "outline": "rgb(183, 180, 172) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "04Communication",
+        "box": {
+          "x": 36.859375,
+          "y": 1249.359375,
+          "w": 231.421875,
+          "h": 85
+        },
+        "font": "13px",
+        "whiteSpace": "normal",
+        "outline": "rgb(183, 180, 172) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "05Reactivation",
+        "box": {
+          "x": 268.28125,
+          "y": 1249.359375,
+          "w": 231.421875,
+          "h": 85
+        },
+        "font": "13px",
+        "whiteSpace": "normal",
+        "outline": "rgb(183, 180, 172) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "06Automation",
+        "box": {
+          "x": 499.703125,
+          "y": 1249.359375,
+          "w": 231.421875,
+          "h": 85
+        },
+        "font": "13px",
+        "whiteSpace": "normal",
+        "outline": "rgb(183, 180, 172) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "07Customer service",
+        "box": {
+          "x": 36.859375,
+          "y": 1334.359375,
+          "w": 231.421875,
+          "h": 85
+        },
+        "font": "13px",
+        "whiteSpace": "normal",
+        "outline": "rgb(183, 180, 172) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "08Reputation",
+        "box": {
+          "x": 268.28125,
+          "y": 1334.359375,
+          "w": 231.421875,
+          "h": 85
+        },
+        "font": "13px",
+        "whiteSpace": "normal",
+        "outline": "rgb(183, 180, 172) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "09Community",
+        "box": {
+          "x": 499.703125,
+          "y": 1334.359375,
+          "w": 231.421875,
+          "h": 85
+        },
+        "font": "13px",
+        "whiteSpace": "normal",
+        "outline": "rgb(183, 180, 172) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "",
+        "box": {
+          "x": 24,
+          "y": 2558.25,
+          "w": 84,
+          "h": 56
+        },
+        "font": "16px",
+        "whiteSpace": "normal",
+        "outline": "rgb(10, 10, 10) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Free Business Audit",
+        "box": {
+          "x": 24,
+          "y": 2722.75,
+          "w": 171.25,
+          "h": 44
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(201, 162, 39) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "What's Included",
+        "box": {
+          "x": 24,
+          "y": 2939.75,
+          "w": 115.046875,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Pricing",
+        "box": {
+          "x": 24,
+          "y": 2975.75,
+          "w": 59.1875,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Industries",
+        "box": {
+          "x": 24,
+          "y": 3011.75,
+          "w": 77.328125,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "How It Works",
+        "box": {
+          "x": 24,
+          "y": 3047.75,
+          "w": 97.046875,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Compare",
+        "box": {
+          "x": 24,
+          "y": 3083.75,
+          "w": 73.9375,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "About",
+        "box": {
+          "x": 24,
+          "y": 3193.75,
+          "w": 53.5,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "FAQ",
+        "box": {
+          "x": 24,
+          "y": 3229.75,
+          "w": 44.203125,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Affiliates",
+        "box": {
+          "x": 24,
+          "y": 3265.75,
+          "w": 69.15625,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Careers",
+        "box": {
+          "x": 24,
+          "y": 3301.75,
+          "w": 65.453125,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Privacy",
+        "box": {
+          "x": 24,
+          "y": 3337.75,
+          "w": 61.984375,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Terms",
+        "box": {
+          "x": 24,
+          "y": 3373.75,
+          "w": 54.84375,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Free Resources",
+        "box": {
+          "x": 24,
+          "y": 3483.75,
+          "w": 114.609375,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Free Business Insights",
+        "box": {
+          "x": 24,
+          "y": 3519.75,
+          "w": 156.90625,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Marketing ROI",
+        "box": {
+          "x": 24,
+          "y": 3555.75,
+          "w": 105.203125,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Free Business Audit",
+        "box": {
+          "x": 24,
+          "y": 3591.75,
+          "w": 140.625,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Revenue Leakage Calculator",
+        "box": {
+          "x": 24,
+          "y": 3627.75,
+          "w": 194.0625,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Workflow Cost Tool",
+        "box": {
+          "x": 24,
+          "y": 3663.75,
+          "w": 135.015625,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Revenue Readiness Assessment",
+        "box": {
+          "x": 24,
+          "y": 3699.75,
+          "w": 221.390625,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Cookie settings",
+        "box": {
+          "x": 212.953125,
+          "y": 3819.75,
+          "w": 45.046875,
+          "h": 32
+        },
+        "font": "12px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Talk to usVoice or text. Your choice.Talk to us",
+        "box": {
+          "x": 668,
+          "y": 900,
+          "w": 76,
+          "h": 76
+        },
+        "font": "16px",
+        "whiteSpace": "normal",
+        "outline": "rgb(245, 240, 229) none 0px",
+        "overflow": false
+      }
+    ],
+    "meta": {
+      "viewport": "width=device-width, initial-scale=1",
+      "next-size-adjust": "",
+      "description": "CAROS Core is $997 a month plus a $2,500 one time implementation. See Medical and Finance configurations and what every plan includes.",
+      "application-name": "CAROS",
+      "author": "CAROS",
+      "keywords": "customer relationship management,lead and inquiry management software,customer acquisition operating system,revenue operations for businesses and organizations,missed call text back,human answering and inquiry follow-up,marketing ROI attribution,lead source attribution,professional services operations,nonprofit relationship management,audience and community engagement,booked revenue tracking,relationship-driven business growth,workflow automation",
+      "creator": "CAROS",
+      "publisher": "CAROS",
+      "robots": "index, follow",
+      "googlebot": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1",
+      "category": "business software",
+      "google-site-verification": "WnrwYXGpNMHxkukHn7M7HmszR0rQmpBr25XJfOATsAc",
+      "trustpilot-one-time-domain-verification-id": "1a3e91f3-74db-43bf-b5f9-af754fc60527",
+      "og:title": "CAROS Pricing: Plans from $997 a Month | CAROS",
+      "og:description": "CAROS Core is $997 a month plus a $2,500 one time implementation. See Medical and Finance configurations and what every plan includes.",
+      "og:url": "https://getcaros.com/en/pricing",
+      "og:site_name": "CAROS",
+      "og:locale": "en_US",
+      "og:image": "https://getcaros.com/caros-social-preview.png",
+      "og:image:width": "1200",
+      "og:image:height": "630",
+      "og:image:alt": "CAROS — One Dashboard. One Unified System. Everything That Drives Revenue.",
+      "og:type": "website",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "CAROS Pricing: Plans from $997 a Month | CAROS",
+      "twitter:description": "CAROS Core is $997 a month plus a $2,500 one time implementation. See Medical and Finance configurations and what every plan includes.",
+      "twitter:image": "https://getcaros.com/caros-social-preview.png"
+    }
+  },
+  {
+    "path": "/en",
+    "width": 1440,
+    "status": 200,
+    "title": "CAROS — One Dashboard. One Unified Revenue Operating System.",
+    "viewport": 1440,
+    "overflow": false,
+    "headings": [
+      {
+        "text": "Your Business Is Growing. Your Operations Should Grow With It.",
+        "box": {
+          "x": 77.75,
+          "y": 231.15625,
+          "w": 796.375,
+          "h": 331.1875
+        }
+      },
+      {
+        "text": "So, what would it cost you to hire five more employees? What about ten?",
+        "box": {
+          "x": 77.75,
+          "y": 1094,
+          "w": 511.875,
+          "h": 114.046875
+        }
+      },
+      {
+        "text": "Here’s the work behind that number.",
+        "box": {
+          "x": 77.75,
+          "y": 1438.8125,
+          "w": 1284.5,
+          "h": 37.796875
+        }
+      },
+      {
+        "text": "What if you could scale the work without scaling your headcount at the same rate?",
+        "box": {
+          "x": 77.75,
+          "y": 1983.359375,
+          "w": 539.984375,
+          "h": 181.4375
+        }
+      },
+      {
+        "text": "What about all the different software systems your business relies on?",
+        "box": {
+          "x": 77.75,
+          "y": 3208.21875,
+          "w": 768,
+          "h": 79.1875
+        }
+      },
+      {
+        "text": "What is your software stack costing you in subscriptions and time?",
+        "box": {
+          "x": 77.75,
+          "y": 4473.40625,
+          "w": 768,
+          "h": 168
+        }
+      },
+      {
+        "text": "One dashboard. One unified system. Your entire revenue operation.",
+        "box": {
+          "x": 77.75,
+          "y": 5509.203125,
+          "w": 768,
+          "h": 168
+        }
+      },
+      {
+        "text": "Every problem, paired with what CAROS does about it.",
+        "box": {
+          "x": 77.75,
+          "y": 6437.703125,
+          "w": 768,
+          "h": 112
+        }
+      },
+      {
+        "text": "Everything is connected. Because your business should be.",
+        "box": {
+          "x": 77.75,
+          "y": 7279.203125,
+          "w": 768,
+          "h": 168
+        }
+      },
+      {
+        "text": "Experience CAROS, don't just read about it.",
+        "box": {
+          "x": 77.75,
+          "y": 8079.203125,
+          "w": 768,
+          "h": 112
+        }
+      },
+      {
+        "text": "Built around the relationships that drive growth.",
+        "box": {
+          "x": 77.75,
+          "y": 8919.953125,
+          "w": 768,
+          "h": 188.15625
+        }
+      },
+      {
+        "text": "Find the revenue hiding in your follow-up.",
+        "box": {
+          "x": 77.75,
+          "y": 9733.609375,
+          "w": 768,
+          "h": 112
+        }
+      },
+      {
+        "text": "One dashboard. One unified system. Everything that drives revenue.",
+        "box": {
+          "x": 77.75,
+          "y": 10397.046875,
+          "w": 1284.5,
+          "h": 136.78125
+        }
+      }
+    ],
+    "hero": [
+      {
+        "kind": "headline",
+        "box": {
+          "x": 77.75,
+          "y": 231.15625,
+          "w": 796.375,
+          "h": 331.1875
+        }
+      },
+      {
+        "kind": "growth",
+        "box": {
+          "x": 77.75,
+          "y": 586.34375,
+          "w": 640,
+          "h": 97.5
+        }
+      },
+      {
+        "kind": "product-value",
+        "box": {
+          "x": 77.75,
+          "y": 703.84375,
+          "w": 640,
+          "h": 75.5
+        }
+      }
+    ],
+    "actions": [
+      {
+        "text": "",
+        "box": {
+          "x": 76.203125,
+          "y": 17,
+          "w": 72,
+          "h": 48
+        },
+        "font": "16px",
+        "whiteSpace": "normal",
+        "outline": "rgb(10, 10, 10) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "EN",
+        "box": {
+          "x": 1205.859375,
+          "y": 23,
+          "w": 61.453125,
+          "h": 36
+        },
+        "font": "12px",
+        "whiteSpace": "normal",
+        "outline": "rgb(10, 10, 10) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Demo",
+        "box": {
+          "x": 1283.3125,
+          "y": 19,
+          "w": 80.484375,
+          "h": 44
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(201, 162, 39) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "5 employees",
+        "box": {
+          "x": 674.625,
+          "y": 1307.40625,
+          "w": 122.3125,
+          "h": 44
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(10, 10, 10) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "10 employees",
+        "box": {
+          "x": 804.9375,
+          "y": 1307.40625,
+          "w": 129.984375,
+          "h": 44
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(10, 10, 10) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "See CAROS in Action",
+        "box": {
+          "x": 768,
+          "y": 2175.359375,
+          "w": 245.125,
+          "h": 56
+        },
+        "font": "16px",
+        "whiteSpace": "nowrap",
+        "outline": "rgb(10, 10, 10) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Explore What CAROS Can Do",
+        "box": {
+          "x": 768,
+          "y": 2243.359375,
+          "w": 304.828125,
+          "h": 56
+        },
+        "font": "16px",
+        "whiteSpace": "nowrap",
+        "outline": "rgb(10, 10, 10) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "",
+        "box": {
+          "x": 463.78125,
+          "y": 2366.453125,
+          "w": 32,
+          "h": 32
+        },
+        "font": "16px",
+        "whiteSpace": "normal",
+        "outline": "rgb(10, 10, 10) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "",
+        "box": {
+          "x": 429.40625,
+          "y": 2591.5,
+          "w": 32,
+          "h": 32
+        },
+        "font": "16px",
+        "whiteSpace": "normal",
+        "outline": "rgb(10, 10, 10) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "",
+        "box": {
+          "x": 858.015625,
+          "y": 2575,
+          "w": 32,
+          "h": 32
+        },
+        "font": "16px",
+        "whiteSpace": "normal",
+        "outline": "rgb(10, 10, 10) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "",
+        "box": {
+          "x": 301.03125,
+          "y": 2713.890625,
+          "w": 32,
+          "h": 32
+        },
+        "font": "16px",
+        "whiteSpace": "normal",
+        "outline": "rgb(10, 10, 10) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "",
+        "box": {
+          "x": 876.75,
+          "y": 2713.890625,
+          "w": 32,
+          "h": 32
+        },
+        "font": "16px",
+        "whiteSpace": "normal",
+        "outline": "rgb(10, 10, 10) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "",
+        "box": {
+          "x": 1071.171875,
+          "y": 2821.625,
+          "w": 32,
+          "h": 32
+        },
+        "font": "16px",
+        "whiteSpace": "normal",
+        "outline": "rgb(10, 10, 10) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "See What You Can Consolidate With CAROS",
+        "box": {
+          "x": 77.75,
+          "y": 4179.90625,
+          "w": 411.6875,
+          "h": 56
+        },
+        "font": "16px",
+        "whiteSpace": "normal",
+        "outline": "rgb(10, 10, 10) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Explore Your CAROS Opportunity",
+        "box": {
+          "x": 736,
+          "y": 5150.703125,
+          "w": 317.0625,
+          "h": 48
+        },
+        "font": "16px",
+        "whiteSpace": "normal",
+        "outline": "rgb(10, 10, 10) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "See CAROS in Action",
+        "box": {
+          "x": 110.75,
+          "y": 8437.453125,
+          "w": 229.125,
+          "h": 48
+        },
+        "font": "16px",
+        "whiteSpace": "normal",
+        "outline": "rgb(10, 10, 10) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Browse industries",
+        "box": {
+          "x": 765,
+          "y": 8541.453125,
+          "w": 152.78125,
+          "h": 24
+        },
+        "font": "16px",
+        "whiteSpace": "normal",
+        "outline": "rgb(201, 162, 39) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Book a Business Review",
+        "box": {
+          "x": 77.75,
+          "y": 10015.609375,
+          "w": 251.96875,
+          "h": 48
+        },
+        "font": "16px",
+        "whiteSpace": "normal",
+        "outline": "rgb(10, 10, 10) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "More free calculators",
+        "box": {
+          "x": 361.71875,
+          "y": 10027.609375,
+          "w": 178.3125,
+          "h": 24
+        },
+        "font": "16px",
+        "whiteSpace": "normal",
+        "outline": "rgb(201, 162, 39) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "See CAROS in Action",
+        "box": {
+          "x": 579.609375,
+          "y": 10625.828125,
+          "w": 280.765625,
+          "h": 64
+        },
+        "font": "18px",
+        "whiteSpace": "normal",
+        "outline": "rgb(10, 10, 10) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "",
+        "box": {
+          "x": 68,
+          "y": 11182.828125,
+          "w": 84,
+          "h": 56
+        },
+        "font": "16px",
+        "whiteSpace": "normal",
+        "outline": "rgb(10, 10, 10) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Free Business Audit",
+        "box": {
+          "x": 68,
+          "y": 11347.328125,
+          "w": 171.25,
+          "h": 44
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(201, 162, 39) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "What's Included",
+        "box": {
+          "x": 485.078125,
+          "y": 11223.828125,
+          "w": 115.046875,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Pricing",
+        "box": {
+          "x": 485.078125,
+          "y": 11259.828125,
+          "w": 59.1875,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Industries",
+        "box": {
+          "x": 485.078125,
+          "y": 11295.828125,
+          "w": 77.328125,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "How It Works",
+        "box": {
+          "x": 485.078125,
+          "y": 11331.828125,
+          "w": 97.046875,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Compare",
+        "box": {
+          "x": 485.078125,
+          "y": 11367.828125,
+          "w": 73.9375,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "About",
+        "box": {
+          "x": 796.71875,
+          "y": 11223.828125,
+          "w": 53.5,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "FAQ",
+        "box": {
+          "x": 796.71875,
+          "y": 11259.828125,
+          "w": 44.203125,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Affiliates",
+        "box": {
+          "x": 796.71875,
+          "y": 11295.828125,
+          "w": 69.15625,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Careers",
+        "box": {
+          "x": 796.71875,
+          "y": 11331.828125,
+          "w": 65.453125,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Privacy",
+        "box": {
+          "x": 796.71875,
+          "y": 11367.828125,
+          "w": 61.984375,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Terms",
+        "box": {
+          "x": 796.71875,
+          "y": 11403.828125,
+          "w": 54.84375,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Free Resources",
+        "box": {
+          "x": 1108.359375,
+          "y": 11223.828125,
+          "w": 114.609375,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Free Business Insights",
+        "box": {
+          "x": 1108.359375,
+          "y": 11259.828125,
+          "w": 156.90625,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Marketing ROI",
+        "box": {
+          "x": 1108.359375,
+          "y": 11295.828125,
+          "w": 105.203125,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Free Business Audit",
+        "box": {
+          "x": 1108.359375,
+          "y": 11331.828125,
+          "w": 140.625,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Revenue Leakage Calculator",
+        "box": {
+          "x": 1108.359375,
+          "y": 11367.828125,
+          "w": 194.0625,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Workflow Cost Tool",
+        "box": {
+          "x": 1108.359375,
+          "y": 11403.828125,
+          "w": 135.015625,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Revenue Readiness Assessment",
+        "box": {
+          "x": 1108.359375,
+          "y": 11439.828125,
+          "w": 221.390625,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Cookie settings",
+        "box": {
+          "x": 342.453125,
+          "y": 11582.328125,
+          "w": 82.4375,
+          "h": 16
+        },
+        "font": "12px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Talk to usVoice or text. Your choice.Talk to us",
+        "box": {
+          "x": 1340,
+          "y": 900,
+          "w": 76,
+          "h": 76
+        },
+        "font": "16px",
+        "whiteSpace": "normal",
+        "outline": "rgb(245, 240, 229) none 0px",
+        "overflow": false
+      }
+    ],
+    "meta": {
+      "viewport": "width=device-width, initial-scale=1",
+      "next-size-adjust": "",
+      "description": "CAROS is the unified Revenue Operating System for relationship-driven businesses and organizations: one dashboard for everything that drives revenue.",
+      "application-name": "CAROS",
+      "author": "CAROS",
+      "keywords": "customer relationship management,lead and inquiry management software,customer acquisition operating system,revenue operations for businesses and organizations,missed call text back,human answering and inquiry follow-up,marketing ROI attribution,lead source attribution,professional services operations,nonprofit relationship management,audience and community engagement,booked revenue tracking,relationship-driven business growth,workflow automation",
+      "creator": "CAROS",
+      "publisher": "CAROS",
+      "robots": "index, follow",
+      "googlebot": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1",
+      "category": "business software",
+      "google-site-verification": "WnrwYXGpNMHxkukHn7M7HmszR0rQmpBr25XJfOATsAc",
+      "trustpilot-one-time-domain-verification-id": "1a3e91f3-74db-43bf-b5f9-af754fc60527",
+      "og:title": "CAROS — One Dashboard. One Unified Revenue Operating System.",
+      "og:description": "CAROS is the unified Revenue Operating System for relationship-driven businesses and organizations: one dashboard for everything that drives revenue.",
+      "og:url": "https://getcaros.com/en",
+      "og:site_name": "CAROS",
+      "og:locale": "en_US",
+      "og:image": "https://getcaros.com/caros-social-preview.png",
+      "og:image:width": "1200",
+      "og:image:height": "630",
+      "og:image:alt": "CAROS — One Dashboard. One Unified System. Everything That Drives Revenue.",
+      "og:type": "website",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "CAROS — One Dashboard. One Unified Revenue Operating System.",
+      "twitter:description": "CAROS is the unified Revenue Operating System for relationship-driven businesses and organizations: one dashboard for everything that drives revenue.",
+      "twitter:image": "https://getcaros.com/caros-social-preview.png"
+    }
+  },
+  {
+    "path": "/en/pricing",
+    "width": 1440,
+    "status": 200,
+    "title": "CAROS Pricing: Plans from $997 a Month | CAROS",
+    "viewport": 1440,
+    "overflow": false,
+    "headings": [
+      {
+        "text": "Everything comestogether.",
+        "box": {
+          "x": 69.109375,
+          "y": 144.5,
+          "w": 851.78125,
+          "h": 195.90625
+        }
+      },
+      {
+        "text": "Explore what works together",
+        "box": {
+          "x": 69.109375,
+          "y": 1363.578125,
+          "w": 635.890625,
+          "h": 49.75
+        }
+      },
+      {
+        "text": "Understand the cost of complexity",
+        "box": {
+          "x": 69.109375,
+          "y": 1996.609375,
+          "w": 1301.78125,
+          "h": 49.75
+        }
+      }
+    ],
+    "hero": [],
+    "actions": [
+      {
+        "text": "",
+        "box": {
+          "x": 76.203125,
+          "y": 17,
+          "w": 72,
+          "h": 48
+        },
+        "font": "16px",
+        "whiteSpace": "normal",
+        "outline": "rgb(22, 23, 19) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "EN",
+        "box": {
+          "x": 1205.859375,
+          "y": 23,
+          "w": 61.453125,
+          "h": 36
+        },
+        "font": "12px",
+        "whiteSpace": "normal",
+        "outline": "rgb(10, 10, 10) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Demo",
+        "box": {
+          "x": 1283.3125,
+          "y": 19,
+          "w": 80.484375,
+          "h": 44
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(201, 162, 39) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "See CAROS in Action ↗",
+        "box": {
+          "x": 980.890625,
+          "y": 650.421875,
+          "w": 390,
+          "h": 48
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(23, 21, 15) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Book a Business Review ↗",
+        "box": {
+          "x": 980.890625,
+          "y": 708.421875,
+          "w": 390,
+          "h": 48
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(245, 240, 230) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Enable 3D experience",
+        "box": {
+          "x": 69.109375,
+          "y": 1106.296875,
+          "w": 143.078125,
+          "h": 44
+        },
+        "font": "12px",
+        "whiteSpace": "normal",
+        "outline": "rgb(183, 180, 172) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "01Everything together",
+        "box": {
+          "x": 69.109375,
+          "y": 1444.328125,
+          "w": 144.640625,
+          "h": 100
+        },
+        "font": "13px",
+        "whiteSpace": "normal",
+        "outline": "rgb(223, 197, 139) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "02Marketing & social",
+        "box": {
+          "x": 213.75,
+          "y": 1444.328125,
+          "w": 144.640625,
+          "h": 100
+        },
+        "font": "13px",
+        "whiteSpace": "normal",
+        "outline": "rgb(183, 180, 172) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "03Sales & pipeline",
+        "box": {
+          "x": 358.390625,
+          "y": 1444.328125,
+          "w": 144.640625,
+          "h": 100
+        },
+        "font": "13px",
+        "whiteSpace": "normal",
+        "outline": "rgb(183, 180, 172) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "04Communication",
+        "box": {
+          "x": 503.03125,
+          "y": 1444.328125,
+          "w": 144.640625,
+          "h": 100
+        },
+        "font": "13px",
+        "whiteSpace": "normal",
+        "outline": "rgb(183, 180, 172) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "05Reactivation",
+        "box": {
+          "x": 647.671875,
+          "y": 1444.328125,
+          "w": 144.640625,
+          "h": 100
+        },
+        "font": "13px",
+        "whiteSpace": "normal",
+        "outline": "rgb(183, 180, 172) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "06Automation",
+        "box": {
+          "x": 792.3125,
+          "y": 1444.328125,
+          "w": 144.640625,
+          "h": 100
+        },
+        "font": "13px",
+        "whiteSpace": "normal",
+        "outline": "rgb(183, 180, 172) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "07Customer service",
+        "box": {
+          "x": 936.953125,
+          "y": 1444.328125,
+          "w": 144.640625,
+          "h": 100
+        },
+        "font": "13px",
+        "whiteSpace": "normal",
+        "outline": "rgb(183, 180, 172) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "08Reputation",
+        "box": {
+          "x": 1081.59375,
+          "y": 1444.328125,
+          "w": 144.640625,
+          "h": 100
+        },
+        "font": "13px",
+        "whiteSpace": "normal",
+        "outline": "rgb(183, 180, 172) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "09Community",
+        "box": {
+          "x": 1226.234375,
+          "y": 1444.328125,
+          "w": 144.65625,
+          "h": 100
+        },
+        "font": "13px",
+        "whiteSpace": "normal",
+        "outline": "rgb(183, 180, 172) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "",
+        "box": {
+          "x": 68,
+          "y": 2702.734375,
+          "w": 84,
+          "h": 56
+        },
+        "font": "16px",
+        "whiteSpace": "normal",
+        "outline": "rgb(10, 10, 10) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Free Business Audit",
+        "box": {
+          "x": 68,
+          "y": 2867.234375,
+          "w": 171.25,
+          "h": 44
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(201, 162, 39) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "What's Included",
+        "box": {
+          "x": 485.078125,
+          "y": 2743.734375,
+          "w": 115.046875,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Pricing",
+        "box": {
+          "x": 485.078125,
+          "y": 2779.734375,
+          "w": 59.1875,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Industries",
+        "box": {
+          "x": 485.078125,
+          "y": 2815.734375,
+          "w": 77.328125,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "How It Works",
+        "box": {
+          "x": 485.078125,
+          "y": 2851.734375,
+          "w": 97.046875,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Compare",
+        "box": {
+          "x": 485.078125,
+          "y": 2887.734375,
+          "w": 73.9375,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "About",
+        "box": {
+          "x": 796.71875,
+          "y": 2743.734375,
+          "w": 53.5,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "FAQ",
+        "box": {
+          "x": 796.71875,
+          "y": 2779.734375,
+          "w": 44.203125,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Affiliates",
+        "box": {
+          "x": 796.71875,
+          "y": 2815.734375,
+          "w": 69.15625,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Careers",
+        "box": {
+          "x": 796.71875,
+          "y": 2851.734375,
+          "w": 65.453125,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Privacy",
+        "box": {
+          "x": 796.71875,
+          "y": 2887.734375,
+          "w": 61.984375,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Terms",
+        "box": {
+          "x": 796.71875,
+          "y": 2923.734375,
+          "w": 54.84375,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Free Resources",
+        "box": {
+          "x": 1108.359375,
+          "y": 2743.734375,
+          "w": 114.609375,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Free Business Insights",
+        "box": {
+          "x": 1108.359375,
+          "y": 2779.734375,
+          "w": 156.90625,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Marketing ROI",
+        "box": {
+          "x": 1108.359375,
+          "y": 2815.734375,
+          "w": 105.203125,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Free Business Audit",
+        "box": {
+          "x": 1108.359375,
+          "y": 2851.734375,
+          "w": 140.625,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Revenue Leakage Calculator",
+        "box": {
+          "x": 1108.359375,
+          "y": 2887.734375,
+          "w": 194.0625,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Workflow Cost Tool",
+        "box": {
+          "x": 1108.359375,
+          "y": 2923.734375,
+          "w": 135.015625,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Revenue Readiness Assessment",
+        "box": {
+          "x": 1108.359375,
+          "y": 2959.734375,
+          "w": 221.390625,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Cookie settings",
+        "box": {
+          "x": 342.453125,
+          "y": 3102.234375,
+          "w": 82.4375,
+          "h": 16
+        },
+        "font": "12px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Talk to usVoice or text. Your choice.Talk to us",
+        "box": {
+          "x": 1340,
+          "y": 900,
+          "w": 76,
+          "h": 76
+        },
+        "font": "16px",
+        "whiteSpace": "normal",
+        "outline": "rgb(245, 240, 229) none 0px",
+        "overflow": false
+      }
+    ],
+    "meta": {
+      "viewport": "width=device-width, initial-scale=1",
+      "next-size-adjust": "",
+      "description": "CAROS Core is $997 a month plus a $2,500 one time implementation. See Medical and Finance configurations and what every plan includes.",
+      "application-name": "CAROS",
+      "author": "CAROS",
+      "keywords": "customer relationship management,lead and inquiry management software,customer acquisition operating system,revenue operations for businesses and organizations,missed call text back,human answering and inquiry follow-up,marketing ROI attribution,lead source attribution,professional services operations,nonprofit relationship management,audience and community engagement,booked revenue tracking,relationship-driven business growth,workflow automation",
+      "creator": "CAROS",
+      "publisher": "CAROS",
+      "robots": "index, follow",
+      "googlebot": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1",
+      "category": "business software",
+      "google-site-verification": "WnrwYXGpNMHxkukHn7M7HmszR0rQmpBr25XJfOATsAc",
+      "trustpilot-one-time-domain-verification-id": "1a3e91f3-74db-43bf-b5f9-af754fc60527",
+      "og:title": "CAROS Pricing: Plans from $997 a Month | CAROS",
+      "og:description": "CAROS Core is $997 a month plus a $2,500 one time implementation. See Medical and Finance configurations and what every plan includes.",
+      "og:url": "https://getcaros.com/en/pricing",
+      "og:site_name": "CAROS",
+      "og:locale": "en_US",
+      "og:image": "https://getcaros.com/caros-social-preview.png",
+      "og:image:width": "1200",
+      "og:image:height": "630",
+      "og:image:alt": "CAROS — One Dashboard. One Unified System. Everything That Drives Revenue.",
+      "og:type": "website",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "CAROS Pricing: Plans from $997 a Month | CAROS",
+      "twitter:description": "CAROS Core is $997 a month plus a $2,500 one time implementation. See Medical and Finance configurations and what every plan includes.",
+      "twitter:image": "https://getcaros.com/caros-social-preview.png"
+    }
+  }
+]

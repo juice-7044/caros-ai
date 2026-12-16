@@ -1,4 +1,5 @@
 "use client"
+import { createMotionBudget } from "@/lib/motion-budget"
 
 import { useSpanish } from "@/lib/use-spanish"
 import catalog from "@/messages/full/specialist-pages.es.json"
@@ -180,7 +181,9 @@ function ConnectionDiagram() {
   useEffect(() => {
     if (!entered || reduced) return
     let raf = 0, last = performance.now(), wavePhase = 0, nodePhase = 0
+    const budget = createMotionBudget()
     const frame = (now: number) => {
+      if (budget.sample(now)) return
       const dt = Math.min((now - last) / 1000, 0.05); last = now
       const boost = now < boostUntil.current ? 1.6 : 1
       wavePhase += dt * 0.07 * boost
@@ -236,7 +239,7 @@ function ConnectionDiagram() {
       }
     `}</style>
 
-    <div className="relative mx-auto hidden h-[86vh] min-h-[680px] w-full max-w-[1200px] overflow-hidden sm:block" onClick={(e) => { if (e.target === e.currentTarget) closeAll() }}>
+    <div className="relative mx-auto hidden h-[86svh] min-h-[680px] w-full max-w-[1200px] overflow-hidden sm:block" onClick={(e) => { if (e.target === e.currentTarget) closeAll() }}>
       {/* drifting molecular dust */}
       <div className="pointer-events-none absolute inset-0" aria-hidden="true">
         {Array.from({ length: 80 }).map((_, i) => {
@@ -288,7 +291,7 @@ function ConnectionDiagram() {
               onMouseLeave={() => { if (!locked) { setActive(null); setCard(null) } }}
               onFocus={() => activate(i)}
               onClick={() => { if (locked && active === i) closeAll(); else { setLocked(true); activate(i) } }}
-              className="group relative flex flex-col items-center gap-1.5 outline-none"
+              className="group relative flex flex-col items-center gap-1.5"
             >
               <span
                 className="flex items-center justify-center rounded-full transition-shadow duration-300"

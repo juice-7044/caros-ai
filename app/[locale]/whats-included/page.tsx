@@ -1,3 +1,5 @@
+import { withRequestSocialPreview } from "@/lib/social-preview"
+import { withApprovedSeo } from "@/lib/approved-seo"
 import { positioningSocialMetadata } from "@/lib/positioning-metadata"
 import spanishCatalog from "@/messages/full/home-general.es.json"
 import { useSpanish } from "@/lib/use-spanish"
@@ -9,14 +11,14 @@ import { PillarsGrid } from "@/components/caros/pillars-grid"
 import { Reveal } from "@/components/caros/reveal"
 import { CtaBand } from "@/components/caros/cta-band"
 
-export async function generateMetadata(): Promise<Metadata> {
+async function pageMetadata(): Promise<Metadata> {
   const locale = await getLocale()
   const metadata = translateSpanishData({
   title: "What's Included",
   description:
     "Everything inside CAROS: lead capture, CRM, human answering, follow-up automation, reviews and referrals, attribution, and business intelligence — one connected system.",
 }, locale, spanishCatalog)
-  return { ...metadata, ...positioningSocialMetadata(metadata.description, locale, metadata.title) }
+  return withApprovedSeo(`/${locale}/whats-included`, { ...metadata, ...positioningSocialMetadata(metadata.description, locale, metadata.title) })
 }
 
 const replaces = [
@@ -88,4 +90,8 @@ export default function WhatsIncludedPage() {
       <CtaBand headline={tr("See exactly what your CAROS would include.")} />
     </>
   )
+}
+
+export async function generateMetadata(...args: Parameters<typeof pageMetadata>): Promise<Metadata> {
+  return withRequestSocialPreview(await pageMetadata(...args))
 }

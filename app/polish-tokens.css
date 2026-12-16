@@ -1,0 +1,50 @@
+/* CAROS neutral family. Gold hue is shared; danger/success remain semantic. */
+:root {
+  --neutral-hue: 85;
+  --gold-light: #e7cf7a;
+  --gold-dark: #a9821a;
+  --gold-champagne: #dfc58b;
+  --gold-champagne-light: #eedbb4;
+  --gold-deep: #78602c;
+  --action-font-min: .75rem;
+  --action-inline-compact: .625rem;
+  --action-gap-compact: .375rem;
+  --action-grid-min: 14rem;
+  --nav-indicator-overhang: .5rem;
+  --focus-ring-width: .1875rem;
+  --focus-ring-offset: .1875rem;
+  --small-text-weight: 500;
+  --hang-quote-indent: -.42em;
+  /* 16: shadows take the hue of the surface beneath, never neutral black/grey. */
+  --shadow-neutral: color-mix(in oklab,var(--neutral-950) 18%,transparent);
+  --shadow-gold: color-mix(in oklab,var(--gold-dark) 45%,transparent);
+  --shadow-teal: color-mix(in oklab,oklch(.22 .02 215) 70%,transparent);
+  --neutral-0: oklch(1 0 var(--neutral-hue));
+  --neutral-50: oklch(.98 .004 var(--neutral-hue));
+  --neutral-100: oklch(.96 .006 var(--neutral-hue));
+  --neutral-200: oklch(.9 .008 var(--neutral-hue));
+  --neutral-300: oklch(.81 .01 var(--neutral-hue));
+  --neutral-400: oklch(.7 .012 var(--neutral-hue));
+  --neutral-500: oklch(.59 .012 var(--neutral-hue));
+  --neutral-600: oklch(.5 .012 var(--neutral-hue));
+  --neutral-700: oklch(.4 .01 var(--neutral-hue));
+  --neutral-800: oklch(.28 .008 var(--neutral-hue));
+  --neutral-900: oklch(.21 .006 var(--neutral-hue));
+  --neutral-950: oklch(.145 .004 var(--neutral-hue));
+}
+@theme inline {
+  --color-shadow-neutral:var(--shadow-neutral); --color-shadow-gold:var(--shadow-gold); --color-shadow-teal:var(--shadow-teal);
+  /* Tailwind's default shadow scale, same geometry/alpha, re-hued from black to the CAROS neutral. */
+  --shadow-2xs: 0 1px oklch(.145 .004 85 / .05);
+  --shadow-xs: 0 1px 2px 0 oklch(.145 .004 85 / .05);
+  --shadow-sm: 0 1px 3px 0 oklch(.145 .004 85 / .1), 0 1px 2px -1px oklch(.145 .004 85 / .1);
+  --shadow-md: 0 4px 6px -1px oklch(.145 .004 85 / .1), 0 2px 4px -2px oklch(.145 .004 85 / .1);
+  --shadow-lg: 0 10px 15px -3px oklch(.145 .004 85 / .1), 0 4px 6px -4px oklch(.145 .004 85 / .1);
+  --shadow-xl: 0 20px 25px -5px oklch(.145 .004 85 / .1), 0 8px 10px -6px oklch(.145 .004 85 / .1);
+  --shadow-2xl: 0 25px 50px -12px oklch(.145 .004 85 / .25);
+  --color-gray-50:var(--neutral-50); --color-gray-100:var(--neutral-100); --color-gray-200:var(--neutral-200); --color-gray-300:var(--neutral-300); --color-gray-400:var(--neutral-400); --color-gray-500:var(--neutral-500); --color-gray-600:var(--neutral-600); --color-gray-700:var(--neutral-700); --color-gray-800:var(--neutral-800); --color-gray-900:var(--neutral-900); --color-gray-950:var(--neutral-950);
+  --color-slate-50:var(--neutral-50); --color-slate-100:var(--neutral-100); --color-slate-200:var(--neutral-200); --color-slate-300:var(--neutral-300); --color-slate-400:var(--neutral-400); --color-slate-500:var(--neutral-500); --color-slate-600:var(--neutral-600); --color-slate-700:var(--neutral-700); --color-slate-800:var(--neutral-800); --color-slate-900:var(--neutral-900); --color-slate-950:var(--neutral-950);
+  --color-zinc-50:var(--neutral-50); --color-zinc-100:var(--neutral-100); --color-zinc-200:var(--neutral-200); --color-zinc-300:var(--neutral-300); --color-zinc-400:var(--neutral-400); --color-zinc-500:var(--neutral-500); --color-zinc-600:var(--neutral-600); --color-zinc-700:var(--neutral-700); --color-zinc-800:var(--neutral-800); --color-zinc-900:var(--neutral-900); --color-zinc-950:var(--neutral-950);
+  --color-neutral-50:var(--neutral-50); --color-neutral-100:var(--neutral-100); --color-neutral-200:var(--neutral-200); --color-neutral-300:var(--neutral-300); --color-neutral-400:var(--neutral-400); --color-neutral-500:var(--neutral-500); --color-neutral-600:var(--neutral-600); --color-neutral-700:var(--neutral-700); --color-neutral-800:var(--neutral-800); --color-neutral-900:var(--neutral-900); --color-neutral-950:var(--neutral-950);
+  --color-stone-50:var(--neutral-50); --color-stone-100:var(--neutral-100); --color-stone-200:var(--neutral-200); --color-stone-300:var(--neutral-300); --color-stone-400:var(--neutral-400); --color-stone-500:var(--neutral-500); --color-stone-600:var(--neutral-600); --color-stone-700:var(--neutral-700); --color-stone-800:var(--neutral-800); --color-stone-900:var(--neutral-900); --color-stone-950:var(--neutral-950);
+}

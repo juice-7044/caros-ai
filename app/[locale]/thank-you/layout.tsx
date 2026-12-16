@@ -1,9 +1,10 @@
+import { withRequestSocialPreview } from "@/lib/social-preview"
 import catalog from "@/messages/full/forms-legal.es.json"
 import { getLocale } from "next-intl/server"
 import { translateSpanishData } from "@/lib/spanish"
 import type { Metadata } from "next"
 
-export async function generateMetadata(): Promise<Metadata> {
+async function pageMetadata(): Promise<Metadata> {
   const locale = await getLocale()
   return translateSpanishData({
   title: "You're In — Your CAROS Revenue System Starts Here",
@@ -22,4 +23,8 @@ export default async function ThankYouLayout({
       {children}
     </>
   )
+}
+
+export async function generateMetadata(...args: Parameters<typeof pageMetadata>): Promise<Metadata> {
+  return withRequestSocialPreview(await pageMetadata(...args))
 }

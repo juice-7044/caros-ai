@@ -1,0 +1,18 @@
+{
+  "item": "05",
+  "widths": [
+    320,
+    768,
+    1440
+  ],
+  "paths": [
+    "/en",
+    "/es",
+    "/es/industries/roofing",
+    "/es/revenue-audit",
+    "/en/pricing"
+  ],
+  "cases": 15,
+  "overflow": [],
+  "note": "Rendered snapshots at each numbered step, not universal accessibility/FPS certification."
+}

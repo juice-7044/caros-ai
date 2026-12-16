@@ -10,6 +10,7 @@ import { Roi } from "@/components/caros/home/roi"
 import { HomeAnalytics } from "@/components/caros/home/home-analytics"
 import { CtaBand } from "@/components/caros/cta-band"
 import { TrustpilotWidgetLoader } from "@/components/TrustpilotWidgetLoader"
+import { Industries } from "@/components/caros/home/industries"
 import { DEMO_URL } from "@/lib/home-nav"
 
 export default async function HomePage({ params }: { params: Promise<{ locale: string }> }) {
@@ -26,12 +27,15 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
       <DisconnectedCost />
       {/* 4 Tech stack cost calculator */}
       <StackCalculator />
+      {/* 5 Nine capabilities (#unified-capabilities) */}
+      <UnifiedSystem />
       {/* 5 Challenge / capability pairs */}
       <ChallengePairs />
       {/* 6 Connected customer lifecycle */}
       <LifecycleFlow />
       {/* 7 Product experience */}
       <ProductExperience />
+      <Industries />
       {/* 8 Revenue opportunity calculator + audit */}
       <Roi />
       {/* 9 Final CTA */}
@@ -40,7 +44,7 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
         <p className="mt-3 max-w-xl text-xs leading-relaxed text-ink-muted">{t("privacy")}</p>
       </CtaBand>
       <section className="border-t border-border/60 bg-background px-6 py-10 sm:px-8">
-        <div className="mx-auto max-w-6xl">
+        <div className="home-container">
           {/* TrustBox widget - Review Collector */}
           <TrustpilotWidgetLoader />
           {/* End TrustBox widget */}

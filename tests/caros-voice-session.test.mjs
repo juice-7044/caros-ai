@@ -15,7 +15,7 @@ test('does not auto-start; explicit start uses the exact public agent/version wi
   assert.equal(h.controller.getSnapshot().phase, 'idle')
   await h.controller.start()
   assert.equal(h.options().agent_id, 'agent_b1913c7cc373ca7b77384368dc')
-  assert.equal(h.options().agent_version, 9)
+  assert.equal(h.options().agent_version, 14)
   assert.equal(h.options().transcript, false)
   assert.equal(h.options().audio.emitRawAudioSamples, true)
   assert.equal(CAROS_VOICE_CONFIG.publicKey, 'public_key_39a99c32f015ae9b68999')

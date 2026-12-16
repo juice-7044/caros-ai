@@ -30,6 +30,9 @@ const columns = [
       { key: "industries", href: "/industries" },
       { key: "howItWorks", href: "/how-it-works" },
       { key: "compare", href: "/compare" },
+      { key: "comparePodium", href: "/caros-vs-podium" },
+      { key: "compareGoHighLevel", href: "/caros-vs-gohighlevel" },
+      { key: "compareLeadTruffle", href: "/caros-vs-leadtruffle" },
     ],
   },
   {

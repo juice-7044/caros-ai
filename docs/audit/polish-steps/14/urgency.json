@@ -1,0 +1,41 @@
+[
+  {
+    "width": 320,
+    "auditError": {
+      "text": "We could not send your request. Please try again. Your information is still here.",
+      "icon": true,
+      "weight": "700"
+    },
+    "leakMarker": {
+      "icon": "svg",
+      "stroke": "3",
+      "text": "Prospective clients call and never reach a person."
+    }
+  },
+  {
+    "width": 768,
+    "auditError": {
+      "text": "We could not send your request. Please try again. Your information is still here.",
+      "icon": true,
+      "weight": "700"
+    },
+    "leakMarker": {
+      "icon": "svg",
+      "stroke": "3",
+      "text": "Prospective clients call and never reach a person."
+    }
+  },
+  {
+    "width": 1440,
+    "auditError": {
+      "text": "We could not send your request. Please try again. Your information is still here.",
+      "icon": true,
+      "weight": "700"
+    },
+    "leakMarker": {
+      "icon": "svg",
+      "stroke": "3",
+      "text": "Prospective clients call and never reach a person."
+    }
+  }
+]

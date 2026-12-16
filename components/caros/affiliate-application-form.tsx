@@ -5,6 +5,8 @@ import { useSpanish } from "@/lib/use-spanish"
 import { localeHref } from "@/lib/spanish"
 
 import { useState } from "react"
+import { CircleAlert } from "lucide-react"
+import { sendLead } from "@/lib/caros-leads"
 import english from "@/messages/en.json"
 import { useTranslations } from "next-intl"
 
@@ -24,16 +26,32 @@ export function AffiliateApplicationForm() {
   async function submit(event: React.FormEvent<HTMLFormElement>) {
     event.preventDefault(); setError(""); setStatus("loading")
     try {
-      const response = await fetch("/api/affiliate-application", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(form) })
-      const data = await response.json().catch(() => ({}))
-      if (!response.ok) { setError(es ? t("form.error") : data.error || t("form.error")); setStatus("error"); return }
+      const sent = await sendLead("affiliate", {
+        name: `${form.first_name} ${form.last_name}`.trim(),
+        email: form.email,
+        phone: form.phone,
+        company: form.company_name,
+        site: form.website_or_linkedin_url,
+        consent: form.consent ? `Agreed to be contacted about the CAROS affiliate program (${new Date().toISOString()})` : "",
+        details: {
+          "How they will promote CAROS": form.affiliate_promo_method,
+          "Audience": form.affiliate_audience_description,
+          "Familiarity with CAROS": form.affiliate_caros_familiarity,
+          "Why they want to join": form.affiliate_motivation,
+          "Referrals per month (estimate)": form.affiliate_referral_estimate,
+          "How they found the program": form.affiliate_program_source,
+          "Referred by": form.affiliate_referred_by,
+          Language: locale,
+        },
+      })
+      if (!sent.ok) { setError(es ? t("form.error") : sent.error || t("form.error")); setStatus("error"); return }
       setStatus("success")
     } catch {
       setError(t("form.error")); setStatus("error")
     }
   }
-  const input = (key: keyof typeof initial, label: string, required = false, type = "text") => <label className="flex flex-col gap-2 text-sm font-semibold"><span>{label}{required && <span className="text-gold"> *</span>}</span><input required={required} type={type} value={String(form[key])} onChange={(e) => update(key, e.target.value)} className="min-h-12 rounded-xl border border-border bg-background px-4 font-normal outline-none focus:border-gold" /></label>
-  const area = (key: "affiliate_audience_description" | "affiliate_motivation", label: string, max: number, placeholder: string) => <label className="flex flex-col gap-2 text-sm font-semibold md:col-span-2"><span>{label}<span className="text-gold"> *</span></span><textarea required maxLength={max} value={form[key]} onChange={(e) => update(key, e.target.value)} placeholder={placeholder} className="min-h-32 resize-y rounded-xl border border-border bg-background p-4 font-normal outline-none placeholder:text-muted-foreground focus:border-gold" /><span className="text-right text-xs font-normal text-muted-foreground">{form[key].length}/{max}</span></label>
+  const input = (key: keyof typeof initial, label: string, required = false, type = "text") => <label className="flex flex-col gap-2 text-sm font-semibold"><span>{label}{required && <span className="text-gold"> *</span>}</span><input required={required} type={type} value={String(form[key])} onChange={(e) => update(key, e.target.value)} className="min-h-12 rounded-xl border border-border bg-background px-4 font-normal focus:border-gold" /></label>
+  const area = (key: "affiliate_audience_description" | "affiliate_motivation", label: string, max: number, placeholder: string) => <label className="flex flex-col gap-2 text-sm font-semibold md:col-span-2"><span>{label}<span className="text-gold"> *</span></span><textarea required maxLength={max} value={form[key]} onChange={(e) => update(key, e.target.value)} placeholder={placeholder} className="min-h-32 resize-y rounded-xl border border-border bg-background p-4 font-normal placeholder:text-muted-foreground focus:border-gold" /><span className="text-right text-xs font-normal text-muted-foreground">{form[key].length}/{max}</span></label>
   if (status === "success") return <section className="rounded-2xl border border-gold/40 bg-card p-8 shadow-sm"><h2 className="text-3xl font-extrabold">{t("success.title")}</h2><p className="mt-4 leading-7 text-muted-foreground">{t("success.body")}</p><p className="mt-4 leading-7 text-muted-foreground">{t("success.second")}</p><a href={localeHref("/", locale)} className="mt-8 inline-flex min-h-12 items-center justify-center rounded-full bg-primary px-6 font-bold text-primary-foreground">{t("success.button")}</a></section>
   return <form onInvalid={(event) => { if (!es) return; const field = event.target as HTMLInputElement; field.setCustomValidity(tr(field.validity.typeMismatch ? (field.type === "email" ? "Please enter a valid email address." : "Please enter a valid URL.") : field.type === "checkbox" ? "Please check this box to continue." : field.tagName === "SELECT" ? "Please select an option." : "Please complete this field.")) }} onInput={(event) => (event.target as HTMLInputElement).setCustomValidity("")} onSubmit={submit} className="flex flex-col gap-8 rounded-2xl border border-border bg-card p-6 shadow-sm lg:p-8">
     <fieldset><legend className="mb-5 text-xl font-extrabold">1. {t("sections.contact")}</legend><div className="grid gap-5 md:grid-cols-2">{input("first_name", t("form.firstName"), true)}{input("last_name", t("form.lastName"), true)}{input("email", t("form.email"), true, "email")}{input("phone", t("form.phone"), true, "tel")}</div></fieldset>
@@ -44,6 +62,6 @@ export function AffiliateApplicationForm() {
     <fieldset><legend className="mb-5 text-xl font-extrabold">6. {t("sections.referral")}</legend><label className="flex flex-col gap-2 text-sm font-semibold"><span>{t("form.estimate")}<span className="text-gold"> *</span></span><select required value={form.affiliate_referral_estimate} onChange={(e) => update("affiliate_referral_estimate", e.target.value)} className="min-h-12 rounded-xl border border-border bg-background px-4 font-normal"><option value="">{t("form.choose")}</option>{["1–5 referrals","5–15 referrals","15–30 referrals","30+ referrals","I'm not sure yet — I'd like to learn more first"].map((option) => <option key={option} value={option}>{tr(option)}</option>)}</select></label></fieldset>
     <fieldset><legend className="mb-5 text-xl font-extrabold">7. {t("sections.found")}</legend><div className="grid gap-5"><label className="flex flex-col gap-2 text-sm font-semibold"><span>{t("form.source")}<span className="text-gold"> *</span></span><select required value={form.affiliate_program_source} onChange={(e) => { const value = e.target.value; setForm((current) => ({ ...current, affiliate_program_source: value, affiliate_referred_by: referralSources.includes(value) ? current.affiliate_referred_by : "" })) }} className="min-h-12 rounded-xl border border-border bg-background px-4 font-normal"><option value="">{t("form.choose")}</option>{[...referralSources,"CAROS website","Social media (Instagram, LinkedIn, etc.)","Email or newsletter","Webinar or online event","In-person event or conference","Other"].map((option) => <option key={option} value={option}>{tr(option)}</option>)}</select></label>{referralRequired && input("affiliate_referred_by", t("form.referredBy"), true)}</div></fieldset>
     <label className="flex items-start gap-3 text-sm leading-6 text-muted-foreground"><input required type="checkbox" checked={form.consent} onChange={(e) => update("consent", e.target.checked)} className="mt-1 size-4 accent-gold" />{t("form.consent")}</label>
-    {status === "error" && <p role="alert" className="text-sm text-destructive">{tr(error)}</p>}<button disabled={status === "loading"} className="min-h-12 w-full rounded-full bg-primary px-6 font-bold text-primary-foreground disabled:opacity-60">{status === "loading" ? t("form.submitting") : t("form.submit")}</button>
+    {status === "error" && <p role="alert" className="status-alert text-sm text-destructive"><CircleAlert className="h-4 w-4 shrink-0" aria-hidden="true" />{tr(error)}</p>}<button disabled={status === "loading"} className="min-h-12 w-full rounded-full bg-primary px-6 font-bold text-primary-foreground disabled:opacity-60">{status === "loading" ? t("form.submitting") : t("form.submit")}</button>
   </form>
 }

@@ -40,7 +40,7 @@ export function NumberField({
           value={value}
           onChange={(e) => onChange(e.target.value)}
           aria-describedby={hint ? `${id}-hint` : undefined}
-          className={`h-12 w-full bg-transparent text-lg font-semibold outline-none [appearance:textfield] [&::-webkit-inner-spin-button]:appearance-none [&::-webkit-outer-spin-button]:appearance-none ${dark ? "text-ink-foreground" : "text-foreground"}`}
+          className={`h-12 w-full bg-transparent text-lg font-semibold [appearance:textfield] [&::-webkit-inner-spin-button]:appearance-none [&::-webkit-outer-spin-button]:appearance-none ${dark ? "text-ink-foreground" : "text-foreground"}`}
         />
         {suffix ? <span className={dark ? "ml-1 text-ink-muted" : "ml-1 text-muted-foreground"}>{suffix}</span> : null}
       </div>

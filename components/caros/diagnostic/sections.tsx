@@ -88,7 +88,7 @@ export function RealityCheck() {
               className="grid grid-cols-1 gap-2 border-b border-border px-6 py-6 last:border-b-0 sm:grid-cols-[1fr_2fr] sm:items-center sm:gap-8 sm:px-8"
             >
               <span className="text-lg font-bold tracking-tight text-foreground">{row.audit}</span>
-              <span className="text-pretty leading-relaxed text-muted-foreground">{row.find}</span>
+              <span className={`text-pretty leading-relaxed text-muted-foreground ${/^[“«"]/.test(row.find) ? "hang-quote block" : ""}`}>{row.find}</span>
             </div>
           ))}
         </Reveal>

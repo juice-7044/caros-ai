@@ -1,0 +1,3962 @@
+[
+  {
+    "path": "/en/industries/roofing",
+    "width": 320,
+    "status": 200,
+    "title": "Roofing CRM for Storm Calls and Estimate Follow Up | CAROS",
+    "viewport": 320,
+    "overflow": false,
+    "headings": [
+      {
+        "text": "You don't need more storm leads. You need to stop losing them.",
+        "box": {
+          "x": 24,
+          "y": 1365.625,
+          "w": 272,
+          "h": 206.953125
+        }
+      },
+      {
+        "text": "Capture every lead, and turn it into a booked job.",
+        "box": {
+          "x": 24,
+          "y": 5920.328125,
+          "w": 272,
+          "h": 165.5625
+        }
+      },
+      {
+        "text": "The revenue after the storm is yours to keep.",
+        "box": {
+          "x": 24,
+          "y": 8750.640625,
+          "w": 272,
+          "h": 124.171875
+        }
+      },
+      {
+        "text": "Know exactly where your revenue comes from.",
+        "box": {
+          "x": 24,
+          "y": 10371.3125,
+          "w": 272,
+          "h": 165.5625
+        }
+      },
+      {
+        "text": "Technology that keeps your crews on the roof.",
+        "box": {
+          "x": 24,
+          "y": 12719.21875,
+          "w": 272,
+          "h": 165.5625
+        }
+      },
+      {
+        "text": "Everything working together, built around your business.",
+        "box": {
+          "x": 24,
+          "y": 14365.53125,
+          "w": 272,
+          "h": 206.953125
+        }
+      },
+      {
+        "text": "Roofing questions, answered plainly.",
+        "box": {
+          "x": 24,
+          "y": 17920.9375,
+          "w": 272,
+          "h": 165.5625
+        }
+      }
+    ],
+    "hero": [],
+    "actions": [
+      {
+        "text": "",
+        "box": {
+          "x": 25,
+          "y": 17,
+          "w": 72,
+          "h": 48
+        },
+        "font": "16px",
+        "whiteSpace": "normal",
+        "outline": "rgb(10, 10, 10) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "",
+        "box": {
+          "x": 255,
+          "y": 21,
+          "w": 40,
+          "h": 40
+        },
+        "font": "16px",
+        "whiteSpace": "normal",
+        "outline": "rgb(10, 10, 10) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "",
+        "box": {
+          "x": 24,
+          "y": 19759.9375,
+          "w": 84,
+          "h": 56
+        },
+        "font": "16px",
+        "whiteSpace": "normal",
+        "outline": "rgb(10, 10, 10) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Free Business Audit",
+        "box": {
+          "x": 24,
+          "y": 19924.4375,
+          "w": 171.25,
+          "h": 44
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(201, 162, 39) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "What's Included",
+        "box": {
+          "x": 24,
+          "y": 20161.4375,
+          "w": 115.046875,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Pricing",
+        "box": {
+          "x": 24,
+          "y": 20197.4375,
+          "w": 59.1875,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Industries",
+        "box": {
+          "x": 24,
+          "y": 20233.4375,
+          "w": 77.328125,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "How It Works",
+        "box": {
+          "x": 24,
+          "y": 20269.4375,
+          "w": 97.046875,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Compare",
+        "box": {
+          "x": 24,
+          "y": 20305.4375,
+          "w": 73.9375,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "About",
+        "box": {
+          "x": 24,
+          "y": 20415.4375,
+          "w": 53.5,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "FAQ",
+        "box": {
+          "x": 24,
+          "y": 20451.4375,
+          "w": 44.203125,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Affiliates",
+        "box": {
+          "x": 24,
+          "y": 20487.4375,
+          "w": 69.15625,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Careers",
+        "box": {
+          "x": 24,
+          "y": 20523.4375,
+          "w": 65.453125,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Privacy",
+        "box": {
+          "x": 24,
+          "y": 20559.4375,
+          "w": 61.984375,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Terms",
+        "box": {
+          "x": 24,
+          "y": 20595.4375,
+          "w": 54.84375,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Free Resources",
+        "box": {
+          "x": 24,
+          "y": 20705.4375,
+          "w": 114.609375,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Free Business Insights",
+        "box": {
+          "x": 24,
+          "y": 20741.4375,
+          "w": 156.90625,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Marketing ROI",
+        "box": {
+          "x": 24,
+          "y": 20777.4375,
+          "w": 105.203125,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Free Business Audit",
+        "box": {
+          "x": 24,
+          "y": 20813.4375,
+          "w": 140.625,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Revenue Leakage Calculator",
+        "box": {
+          "x": 24,
+          "y": 20849.4375,
+          "w": 194.0625,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Workflow Cost Tool",
+        "box": {
+          "x": 24,
+          "y": 20885.4375,
+          "w": 135.015625,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Revenue Readiness Assessment",
+        "box": {
+          "x": 24,
+          "y": 20921.4375,
+          "w": 221.390625,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Cookie settings",
+        "box": {
+          "x": 239.390625,
+          "y": 21041.4375,
+          "w": 56.609375,
+          "h": 32
+        },
+        "font": "12px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Talk to usVoice or text. Your choice.Talk to us",
+        "box": {
+          "x": 234,
+          "y": 906,
+          "w": 70,
+          "h": 70
+        },
+        "font": "16px",
+        "whiteSpace": "normal",
+        "outline": "rgb(245, 240, 229) none 0px",
+        "overflow": false
+      }
+    ],
+    "meta": {
+      "viewport": "width=device-width, initial-scale=1",
+      "next-size-adjust": "",
+      "description": "Answer every storm call, book more inspections and follow up on every estimate. See which lead sources produce signed roofing jobs.",
+      "application-name": "CAROS",
+      "author": "CAROS",
+      "keywords": "roofing lead management,roofing estimate follow up,storm response roofing software,roofing crm,roofing contractor marketing,insurance claim roofing leads,roofing appointment booking,roofing missed call text back,roofing sales pipeline,roofing marketing roi",
+      "creator": "CAROS",
+      "publisher": "CAROS",
+      "robots": "index, follow",
+      "googlebot": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1",
+      "category": "business software",
+      "google-site-verification": "WnrwYXGpNMHxkukHn7M7HmszR0rQmpBr25XJfOATsAc",
+      "trustpilot-one-time-domain-verification-id": "1a3e91f3-74db-43bf-b5f9-af754fc60527",
+      "og:title": "Roofing CRM for Storm Calls and Estimate Follow Up | CAROS",
+      "og:description": "Answer every storm call, book more inspections and follow up on every estimate. See which lead sources produce signed roofing jobs.",
+      "og:url": "https://getcaros.com/en/industries/roofing",
+      "og:site_name": "CAROS",
+      "og:locale": "en_US",
+      "og:image": "https://getcaros.com/caros-social-preview.png",
+      "og:image:width": "1200",
+      "og:image:height": "630",
+      "og:image:alt": "CAROS — One Dashboard. One Unified System. Everything That Drives Revenue.",
+      "og:type": "website",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Roofing CRM for Storm Calls and Estimate Follow Up | CAROS",
+      "twitter:description": "Answer every storm call, book more inspections and follow up on every estimate. See which lead sources produce signed roofing jobs.",
+      "twitter:image": "https://getcaros.com/caros-social-preview.png"
+    }
+  },
+  {
+    "path": "/es/privacy",
+    "width": 320,
+    "status": 200,
+    "title": "Política de privacidad | CAROS",
+    "viewport": 320,
+    "overflow": false,
+    "headings": [
+      {
+        "text": "Política de privacidad.",
+        "box": {
+          "x": 24,
+          "y": 209.5,
+          "w": 272,
+          "h": 101.1875
+        }
+      },
+      {
+        "text": "01Introducción",
+        "box": {
+          "x": 24,
+          "y": 910.1875,
+          "w": 272,
+          "h": 30
+        }
+      },
+      {
+        "text": "02Información que recopilamos sobre ti",
+        "box": {
+          "x": 24,
+          "y": 1920.1875,
+          "w": 272,
+          "h": 60
+        }
+      },
+      {
+        "text": "03Cómo usamos tu información",
+        "box": {
+          "x": 24,
+          "y": 4132.1875,
+          "w": 272,
+          "h": 60
+        }
+      },
+      {
+        "text": "04Divulgación de tu información",
+        "box": {
+          "x": 24,
+          "y": 5224.1875,
+          "w": 272,
+          "h": 60
+        }
+      },
+      {
+        "text": "05Tratamiento y seguridad de los datos",
+        "box": {
+          "x": 24,
+          "y": 6574.1875,
+          "w": 272,
+          "h": 90
+        }
+      },
+      {
+        "text": "06Conservación de datos",
+        "box": {
+          "x": 24,
+          "y": 9562.1875,
+          "w": 272,
+          "h": 60
+        }
+      },
+      {
+        "text": "07Tus derechos y opciones",
+        "box": {
+          "x": 24,
+          "y": 10182.1875,
+          "w": 272,
+          "h": 60
+        }
+      },
+      {
+        "text": "08Servicios e integraciones de terceros",
+        "box": {
+          "x": 24,
+          "y": 11778.1875,
+          "w": 272,
+          "h": 90
+        }
+      },
+      {
+        "text": "09Cookies y tecnologías de seguimiento",
+        "box": {
+          "x": 24,
+          "y": 12636.1875,
+          "w": 272,
+          "h": 90
+        }
+      },
+      {
+        "text": "10Privacidad de los menores",
+        "box": {
+          "x": 24,
+          "y": 14434.1875,
+          "w": 272,
+          "h": 60
+        }
+      },
+      {
+        "text": "11Cambios a nuestra Política de privacidad",
+        "box": {
+          "x": 24,
+          "y": 14804.1875,
+          "w": 272,
+          "h": 90
+        }
+      },
+      {
+        "text": "12Información de contacto",
+        "box": {
+          "x": 24,
+          "y": 15230.1875,
+          "w": 272,
+          "h": 60
+        }
+      }
+    ],
+    "hero": [],
+    "actions": [
+      {
+        "text": "",
+        "box": {
+          "x": 25,
+          "y": 17,
+          "w": 72,
+          "h": 48
+        },
+        "font": "16px",
+        "whiteSpace": "normal",
+        "outline": "rgb(10, 10, 10) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "",
+        "box": {
+          "x": 255,
+          "y": 21,
+          "w": 40,
+          "h": 40
+        },
+        "font": "16px",
+        "whiteSpace": "normal",
+        "outline": "rgb(10, 10, 10) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "",
+        "box": {
+          "x": 24,
+          "y": 15871.1875,
+          "w": 84,
+          "h": 56
+        },
+        "font": "16px",
+        "whiteSpace": "normal",
+        "outline": "rgb(10, 10, 10) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Auditoría empresarial gratuita",
+        "box": {
+          "x": 24,
+          "y": 16035.6875,
+          "w": 232.015625,
+          "h": 44
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(201, 162, 39) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Qué incluye",
+        "box": {
+          "x": 24,
+          "y": 16272.6875,
+          "w": 89.484375,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Precios",
+        "box": {
+          "x": 24,
+          "y": 16308.6875,
+          "w": 63.015625,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Industrias",
+        "box": {
+          "x": 24,
+          "y": 16344.6875,
+          "w": 77.296875,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Cómo funciona",
+        "box": {
+          "x": 24,
+          "y": 16380.6875,
+          "w": 110.6875,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Comparar",
+        "box": {
+          "x": 24,
+          "y": 16416.6875,
+          "w": 78.546875,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Acerca de",
+        "box": {
+          "x": 24,
+          "y": 16526.6875,
+          "w": 78.390625,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Preguntas frecuentes",
+        "box": {
+          "x": 24,
+          "y": 16562.6875,
+          "w": 148.609375,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Afiliados",
+        "box": {
+          "x": 24,
+          "y": 16598.6875,
+          "w": 69.609375,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Carreras",
+        "box": {
+          "x": 24,
+          "y": 16634.6875,
+          "w": 69.90625,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Privacidad",
+        "box": {
+          "x": 24,
+          "y": 16670.6875,
+          "w": 81.5625,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Términos",
+        "box": {
+          "x": 24,
+          "y": 16706.6875,
+          "w": 73.859375,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Recursos Gratuitos",
+        "box": {
+          "x": 24,
+          "y": 16816.6875,
+          "w": 136.390625,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Información empresarial gratuita",
+        "box": {
+          "x": 24,
+          "y": 16852.6875,
+          "w": 215.90625,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "ROI de marketing",
+        "box": {
+          "x": 24,
+          "y": 16888.6875,
+          "w": 123.90625,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Auditoría empresarial gratuita",
+        "box": {
+          "x": 24,
+          "y": 16924.6875,
+          "w": 197.875,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Calculadora de fugas de ingresos",
+        "box": {
+          "x": 24,
+          "y": 16960.6875,
+          "w": 221.421875,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Herramienta de costos de flujo de trabajo",
+        "box": {
+          "x": 24,
+          "y": 16996.6875,
+          "w": 268.265625,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Evaluación de preparación de ingresos",
+        "box": {
+          "x": 24,
+          "y": 17032.6875,
+          "w": 255.15625,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Configuración de cookies",
+        "box": {
+          "x": 221.265625,
+          "y": 17158.6875,
+          "w": 74.734375,
+          "h": 32
+        },
+        "font": "12px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Habla con nosotrosPor voz o por chat. Tú eliges.Habla con nosotros",
+        "box": {
+          "x": 234,
+          "y": 906,
+          "w": 70,
+          "h": 70
+        },
+        "font": "16px",
+        "whiteSpace": "normal",
+        "outline": "rgb(245, 240, 229) none 0px",
+        "overflow": false
+      }
+    ],
+    "meta": {
+      "viewport": "width=device-width, initial-scale=1",
+      "next-size-adjust": "",
+      "description": "Cómo CAROS recopila, usa, conserva, protege y divulga información de visitantes y clientes de nuestro sitio web y nuestros servicios.",
+      "application-name": "CAROS",
+      "author": "CAROS",
+      "keywords": "gestión de relaciones,operaciones de ingresos,captación de clientes,seguimiento de consultas,automatización de procesos,atribución de marketing,gestión de organizaciones,inteligencia de ingresos",
+      "creator": "CAROS",
+      "publisher": "CAROS",
+      "robots": "index, follow",
+      "googlebot": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1",
+      "category": "business software",
+      "google-site-verification": "WnrwYXGpNMHxkukHn7M7HmszR0rQmpBr25XJfOATsAc",
+      "trustpilot-one-time-domain-verification-id": "1a3e91f3-74db-43bf-b5f9-af754fc60527",
+      "og:title": "Política de privacidad",
+      "og:description": "Cómo CAROS recopila, usa, conserva, protege y divulga información de visitantes y clientes de nuestro sitio web y nuestros servicios.",
+      "og:url": "https://getcaros.com/es/privacy",
+      "og:site_name": "CAROS",
+      "og:locale": "es_419",
+      "og:image": "https://getcaros.com/caros-social-preview.png",
+      "og:image:width": "1200",
+      "og:image:height": "630",
+      "og:image:alt": "CAROS — One Dashboard. One Unified System. Everything That Drives Revenue.",
+      "og:type": "website",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Política de privacidad",
+      "twitter:description": "Cómo CAROS recopila, usa, conserva, protege y divulga información de visitantes y clientes de nuestro sitio web y nuestros servicios.",
+      "twitter:image": "https://getcaros.com/caros-social-preview.png"
+    }
+  },
+  {
+    "path": "/en/free/hvac-maintenance-agreements",
+    "width": 320,
+    "status": 200,
+    "title": "Maintenance Agreement Machine (free HVAC guide) | CAROS",
+    "viewport": 320,
+    "overflow": false,
+    "headings": [
+      {
+        "text": "The agreement sold. Who's asking for the renewal?",
+        "box": {
+          "x": 24,
+          "y": 116,
+          "w": 272,
+          "h": 151.1875
+        }
+      },
+      {
+        "text": "Get the free Maintenance Agreement Machine",
+        "box": {
+          "x": 49,
+          "y": 690.4375,
+          "w": 222,
+          "h": 56
+        }
+      },
+      {
+        "text": "A process your team can run on the busiest day.",
+        "box": {
+          "x": 24,
+          "y": 2276.53125,
+          "w": 272,
+          "h": 108
+        }
+      },
+      {
+        "text": "Revenue first. Start with your own numbers.",
+        "box": {
+          "x": 24,
+          "y": 3705.03125,
+          "w": 272,
+          "h": 108
+        }
+      }
+    ],
+    "hero": [],
+    "actions": [
+      {
+        "text": "",
+        "box": {
+          "x": 25,
+          "y": 17,
+          "w": 72,
+          "h": 48
+        },
+        "font": "16px",
+        "whiteSpace": "normal",
+        "outline": "rgb(10, 10, 10) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "",
+        "box": {
+          "x": 255,
+          "y": 21,
+          "w": 40,
+          "h": 40
+        },
+        "font": "16px",
+        "whiteSpace": "normal",
+        "outline": "rgb(10, 10, 10) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Send me the guide",
+        "box": {
+          "x": 49,
+          "y": 1573.9375,
+          "w": 222,
+          "h": 48
+        },
+        "font": "16px",
+        "whiteSpace": "normal",
+        "outline": "rgb(10, 10, 10) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Send me the guide",
+        "box": {
+          "x": 58.140625,
+          "y": 3929.03125,
+          "w": 203.703125,
+          "h": 48
+        },
+        "font": "16px",
+        "whiteSpace": "normal",
+        "outline": "rgb(10, 10, 10) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "",
+        "box": {
+          "x": 24,
+          "y": 4122.03125,
+          "w": 84,
+          "h": 56
+        },
+        "font": "16px",
+        "whiteSpace": "normal",
+        "outline": "rgb(10, 10, 10) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Free Business Audit",
+        "box": {
+          "x": 24,
+          "y": 4286.53125,
+          "w": 171.25,
+          "h": 44
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(201, 162, 39) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "What's Included",
+        "box": {
+          "x": 24,
+          "y": 4523.53125,
+          "w": 115.046875,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Pricing",
+        "box": {
+          "x": 24,
+          "y": 4559.53125,
+          "w": 59.1875,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Industries",
+        "box": {
+          "x": 24,
+          "y": 4595.53125,
+          "w": 77.328125,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "How It Works",
+        "box": {
+          "x": 24,
+          "y": 4631.53125,
+          "w": 97.046875,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Compare",
+        "box": {
+          "x": 24,
+          "y": 4667.53125,
+          "w": 73.9375,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "About",
+        "box": {
+          "x": 24,
+          "y": 4777.53125,
+          "w": 53.5,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "FAQ",
+        "box": {
+          "x": 24,
+          "y": 4813.53125,
+          "w": 44.203125,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Affiliates",
+        "box": {
+          "x": 24,
+          "y": 4849.53125,
+          "w": 69.15625,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Careers",
+        "box": {
+          "x": 24,
+          "y": 4885.53125,
+          "w": 65.453125,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Privacy",
+        "box": {
+          "x": 24,
+          "y": 4921.53125,
+          "w": 61.984375,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Terms",
+        "box": {
+          "x": 24,
+          "y": 4957.53125,
+          "w": 54.84375,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Free Resources",
+        "box": {
+          "x": 24,
+          "y": 5067.53125,
+          "w": 114.609375,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Free Business Insights",
+        "box": {
+          "x": 24,
+          "y": 5103.53125,
+          "w": 156.90625,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Marketing ROI",
+        "box": {
+          "x": 24,
+          "y": 5139.53125,
+          "w": 105.203125,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Free Business Audit",
+        "box": {
+          "x": 24,
+          "y": 5175.53125,
+          "w": 140.625,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Revenue Leakage Calculator",
+        "box": {
+          "x": 24,
+          "y": 5211.53125,
+          "w": 194.0625,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Workflow Cost Tool",
+        "box": {
+          "x": 24,
+          "y": 5247.53125,
+          "w": 135.015625,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Revenue Readiness Assessment",
+        "box": {
+          "x": 24,
+          "y": 5283.53125,
+          "w": 221.390625,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Cookie settings",
+        "box": {
+          "x": 239.390625,
+          "y": 5403.53125,
+          "w": 56.609375,
+          "h": 32
+        },
+        "font": "12px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Talk to usVoice or text. Your choice.Talk to us",
+        "box": {
+          "x": 234,
+          "y": 906,
+          "w": 70,
+          "h": 70
+        },
+        "font": "16px",
+        "whiteSpace": "normal",
+        "outline": "rgb(245, 240, 229) none 0px",
+        "overflow": false
+      }
+    ],
+    "meta": {
+      "viewport": "width=device-width, initial-scale=1",
+      "next-size-adjust": "",
+      "description": "The Maintenance Agreement Machine helps HVAC owners find upcoming renewals, explain the value, and record an outcome for every eligible agreement.",
+      "application-name": "CAROS",
+      "author": "CAROS",
+      "keywords": "customer relationship management,lead and inquiry management software,customer acquisition operating system,revenue operations for businesses and organizations,missed call text back,human answering and inquiry follow-up,marketing ROI attribution,lead source attribution,professional services operations,nonprofit relationship management,audience and community engagement,booked revenue tracking,relationship-driven business growth,workflow automation",
+      "creator": "CAROS",
+      "publisher": "CAROS",
+      "robots": "index, follow",
+      "googlebot": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1",
+      "category": "business software",
+      "google-site-verification": "WnrwYXGpNMHxkukHn7M7HmszR0rQmpBr25XJfOATsAc",
+      "trustpilot-one-time-domain-verification-id": "1a3e91f3-74db-43bf-b5f9-af754fc60527",
+      "og:title": "Maintenance Agreement Machine",
+      "og:description": "The Maintenance Agreement Machine helps HVAC owners find upcoming renewals, explain the value, and record an outcome for every eligible agreement.",
+      "og:url": "https://getcaros.com/en/free/hvac-maintenance-agreements",
+      "og:site_name": "CAROS",
+      "og:locale": "en_US",
+      "og:image": "https://getcaros.com/caros-social-preview.png",
+      "og:image:width": "1200",
+      "og:image:height": "630",
+      "og:image:alt": "CAROS — One Dashboard. One Unified System. Everything That Drives Revenue.",
+      "og:type": "website",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Maintenance Agreement Machine",
+      "twitter:description": "The Maintenance Agreement Machine helps HVAC owners find upcoming renewals, explain the value, and record an outcome for every eligible agreement.",
+      "twitter:image": "https://getcaros.com/caros-social-preview.png"
+    }
+  },
+  {
+    "path": "/en/industries/roofing",
+    "width": 768,
+    "status": 200,
+    "title": "Roofing CRM for Storm Calls and Estimate Follow Up | CAROS",
+    "viewport": 768,
+    "overflow": false,
+    "headings": [
+      {
+        "text": "When the storm hits, the revenue goes to whoever answers first.",
+        "box": {
+          "x": 24,
+          "y": 174.63735961914062,
+          "w": 720,
+          "h": 207
+        }
+      },
+      {
+        "text": "You don't need more storm leads. You need to stop losing them.",
+        "box": {
+          "x": 24,
+          "y": 983,
+          "w": 720,
+          "h": 82.78125
+        }
+      },
+      {
+        "text": "Capture every lead, and turn it into a booked job.",
+        "box": {
+          "x": 24,
+          "y": 3806.03125,
+          "w": 720,
+          "h": 82.78125
+        }
+      },
+      {
+        "text": "The revenue after the storm is yours to keep.",
+        "box": {
+          "x": 24,
+          "y": 5222.0625,
+          "w": 720,
+          "h": 41.390625
+        }
+      },
+      {
+        "text": "Know exactly where your revenue comes from.",
+        "box": {
+          "x": 24,
+          "y": 6099.453125,
+          "w": 720,
+          "h": 82.78125
+        }
+      },
+      {
+        "text": "Technology that keeps your crews on the roof.",
+        "box": {
+          "x": 24,
+          "y": 7495.578125,
+          "w": 720,
+          "h": 82.78125
+        }
+      },
+      {
+        "text": "Everything working together, built around your business.",
+        "box": {
+          "x": 24,
+          "y": 8513.109375,
+          "w": 720,
+          "h": 82.78125
+        }
+      },
+      {
+        "text": "Roofing questions, answered plainly.",
+        "box": {
+          "x": 24,
+          "y": 10451.484375,
+          "w": 720,
+          "h": 41.390625
+        }
+      }
+    ],
+    "hero": [],
+    "actions": [
+      {
+        "text": "",
+        "box": {
+          "x": 25,
+          "y": 17,
+          "w": 72,
+          "h": 48
+        },
+        "font": "16px",
+        "whiteSpace": "normal",
+        "outline": "rgb(10, 10, 10) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "",
+        "box": {
+          "x": 703,
+          "y": 21,
+          "w": 40,
+          "h": 40
+        },
+        "font": "16px",
+        "whiteSpace": "normal",
+        "outline": "rgb(10, 10, 10) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "",
+        "box": {
+          "x": 24,
+          "y": 11765.84375,
+          "w": 84,
+          "h": 56
+        },
+        "font": "16px",
+        "whiteSpace": "normal",
+        "outline": "rgb(10, 10, 10) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Free Business Audit",
+        "box": {
+          "x": 24,
+          "y": 11930.34375,
+          "w": 171.25,
+          "h": 44
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(201, 162, 39) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "What's Included",
+        "box": {
+          "x": 24,
+          "y": 12147.34375,
+          "w": 115.046875,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Pricing",
+        "box": {
+          "x": 24,
+          "y": 12183.34375,
+          "w": 59.1875,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Industries",
+        "box": {
+          "x": 24,
+          "y": 12219.34375,
+          "w": 77.328125,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "How It Works",
+        "box": {
+          "x": 24,
+          "y": 12255.34375,
+          "w": 97.046875,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Compare",
+        "box": {
+          "x": 24,
+          "y": 12291.34375,
+          "w": 73.9375,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "About",
+        "box": {
+          "x": 24,
+          "y": 12401.34375,
+          "w": 53.5,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "FAQ",
+        "box": {
+          "x": 24,
+          "y": 12437.34375,
+          "w": 44.203125,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Affiliates",
+        "box": {
+          "x": 24,
+          "y": 12473.34375,
+          "w": 69.15625,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Careers",
+        "box": {
+          "x": 24,
+          "y": 12509.34375,
+          "w": 65.453125,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Privacy",
+        "box": {
+          "x": 24,
+          "y": 12545.34375,
+          "w": 61.984375,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Terms",
+        "box": {
+          "x": 24,
+          "y": 12581.34375,
+          "w": 54.84375,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Free Resources",
+        "box": {
+          "x": 24,
+          "y": 12691.34375,
+          "w": 114.609375,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Free Business Insights",
+        "box": {
+          "x": 24,
+          "y": 12727.34375,
+          "w": 156.90625,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Marketing ROI",
+        "box": {
+          "x": 24,
+          "y": 12763.34375,
+          "w": 105.203125,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Free Business Audit",
+        "box": {
+          "x": 24,
+          "y": 12799.34375,
+          "w": 140.625,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Revenue Leakage Calculator",
+        "box": {
+          "x": 24,
+          "y": 12835.34375,
+          "w": 194.0625,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Workflow Cost Tool",
+        "box": {
+          "x": 24,
+          "y": 12871.34375,
+          "w": 135.015625,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Revenue Readiness Assessment",
+        "box": {
+          "x": 24,
+          "y": 12907.34375,
+          "w": 221.390625,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Cookie settings",
+        "box": {
+          "x": 212.953125,
+          "y": 13027.34375,
+          "w": 45.046875,
+          "h": 32
+        },
+        "font": "12px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Talk to usVoice or text. Your choice.Talk to us",
+        "box": {
+          "x": 668,
+          "y": 900,
+          "w": 76,
+          "h": 76
+        },
+        "font": "16px",
+        "whiteSpace": "normal",
+        "outline": "rgb(245, 240, 229) none 0px",
+        "overflow": false
+      }
+    ],
+    "meta": {
+      "viewport": "width=device-width, initial-scale=1",
+      "next-size-adjust": "",
+      "description": "Answer every storm call, book more inspections and follow up on every estimate. See which lead sources produce signed roofing jobs.",
+      "application-name": "CAROS",
+      "author": "CAROS",
+      "keywords": "roofing lead management,roofing estimate follow up,storm response roofing software,roofing crm,roofing contractor marketing,insurance claim roofing leads,roofing appointment booking,roofing missed call text back,roofing sales pipeline,roofing marketing roi",
+      "creator": "CAROS",
+      "publisher": "CAROS",
+      "robots": "index, follow",
+      "googlebot": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1",
+      "category": "business software",
+      "google-site-verification": "WnrwYXGpNMHxkukHn7M7HmszR0rQmpBr25XJfOATsAc",
+      "trustpilot-one-time-domain-verification-id": "1a3e91f3-74db-43bf-b5f9-af754fc60527",
+      "og:title": "Roofing CRM for Storm Calls and Estimate Follow Up | CAROS",
+      "og:description": "Answer every storm call, book more inspections and follow up on every estimate. See which lead sources produce signed roofing jobs.",
+      "og:url": "https://getcaros.com/en/industries/roofing",
+      "og:site_name": "CAROS",
+      "og:locale": "en_US",
+      "og:image": "https://getcaros.com/caros-social-preview.png",
+      "og:image:width": "1200",
+      "og:image:height": "630",
+      "og:image:alt": "CAROS — One Dashboard. One Unified System. Everything That Drives Revenue.",
+      "og:type": "website",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Roofing CRM for Storm Calls and Estimate Follow Up | CAROS",
+      "twitter:description": "Answer every storm call, book more inspections and follow up on every estimate. See which lead sources produce signed roofing jobs.",
+      "twitter:image": "https://getcaros.com/caros-social-preview.png"
+    }
+  },
+  {
+    "path": "/es/privacy",
+    "width": 768,
+    "status": 200,
+    "title": "Política de privacidad | CAROS",
+    "viewport": 768,
+    "overflow": false,
+    "headings": [
+      {
+        "text": "Política de privacidad.",
+        "box": {
+          "x": 24,
+          "y": 209.5,
+          "w": 720,
+          "h": 52.984375
+        }
+      },
+      {
+        "text": "01Introducción",
+        "box": {
+          "x": 24,
+          "y": 696.484375,
+          "w": 720,
+          "h": 30
+        }
+      },
+      {
+        "text": "02Información que recopilamos sobre ti",
+        "box": {
+          "x": 24,
+          "y": 1238.484375,
+          "w": 720,
+          "h": 30
+        }
+      },
+      {
+        "text": "03Cómo usamos tu información",
+        "box": {
+          "x": 24,
+          "y": 2320.484375,
+          "w": 720,
+          "h": 30
+        }
+      },
+      {
+        "text": "04Divulgación de tu información",
+        "box": {
+          "x": 24,
+          "y": 2862.484375,
+          "w": 720,
+          "h": 30
+        }
+      },
+      {
+        "text": "05Tratamiento y seguridad de los datos",
+        "box": {
+          "x": 24,
+          "y": 3584.484375,
+          "w": 720,
+          "h": 30
+        }
+      },
+      {
+        "text": "06Conservación de datos",
+        "box": {
+          "x": 24,
+          "y": 5022.484375,
+          "w": 720,
+          "h": 30
+        }
+      },
+      {
+        "text": "07Tus derechos y opciones",
+        "box": {
+          "x": 24,
+          "y": 5326.484375,
+          "w": 720,
+          "h": 30
+        }
+      },
+      {
+        "text": "08Servicios e integraciones de terceros",
+        "box": {
+          "x": 24,
+          "y": 6194.484375,
+          "w": 720,
+          "h": 30
+        }
+      },
+      {
+        "text": "09Cookies y tecnologías de seguimiento",
+        "box": {
+          "x": 24,
+          "y": 6692.484375,
+          "w": 720,
+          "h": 30
+        }
+      },
+      {
+        "text": "10Privacidad de los menores",
+        "box": {
+          "x": 24,
+          "y": 7610.484375,
+          "w": 720,
+          "h": 30
+        }
+      },
+      {
+        "text": "11Cambios a nuestra Política de privacidad",
+        "box": {
+          "x": 24,
+          "y": 7820.484375,
+          "w": 720,
+          "h": 30
+        }
+      },
+      {
+        "text": "12Información de contacto",
+        "box": {
+          "x": 24,
+          "y": 8030.484375,
+          "w": 720,
+          "h": 30
+        }
+      }
+    ],
+    "hero": [],
+    "actions": [
+      {
+        "text": "",
+        "box": {
+          "x": 25,
+          "y": 17,
+          "w": 72,
+          "h": 48
+        },
+        "font": "16px",
+        "whiteSpace": "normal",
+        "outline": "rgb(10, 10, 10) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "",
+        "box": {
+          "x": 703,
+          "y": 21,
+          "w": 40,
+          "h": 40
+        },
+        "font": "16px",
+        "whiteSpace": "normal",
+        "outline": "rgb(10, 10, 10) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "",
+        "box": {
+          "x": 24,
+          "y": 8487.484375,
+          "w": 84,
+          "h": 56
+        },
+        "font": "16px",
+        "whiteSpace": "normal",
+        "outline": "rgb(10, 10, 10) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Auditoría empresarial gratuita",
+        "box": {
+          "x": 24,
+          "y": 8651.984375,
+          "w": 232.015625,
+          "h": 44
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(201, 162, 39) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Qué incluye",
+        "box": {
+          "x": 24,
+          "y": 8868.984375,
+          "w": 89.484375,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Precios",
+        "box": {
+          "x": 24,
+          "y": 8904.984375,
+          "w": 63.015625,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Industrias",
+        "box": {
+          "x": 24,
+          "y": 8940.984375,
+          "w": 77.296875,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Cómo funciona",
+        "box": {
+          "x": 24,
+          "y": 8976.984375,
+          "w": 110.6875,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Comparar",
+        "box": {
+          "x": 24,
+          "y": 9012.984375,
+          "w": 78.546875,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Acerca de",
+        "box": {
+          "x": 24,
+          "y": 9122.984375,
+          "w": 78.390625,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Preguntas frecuentes",
+        "box": {
+          "x": 24,
+          "y": 9158.984375,
+          "w": 148.609375,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Afiliados",
+        "box": {
+          "x": 24,
+          "y": 9194.984375,
+          "w": 69.609375,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Carreras",
+        "box": {
+          "x": 24,
+          "y": 9230.984375,
+          "w": 69.90625,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Privacidad",
+        "box": {
+          "x": 24,
+          "y": 9266.984375,
+          "w": 81.5625,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Términos",
+        "box": {
+          "x": 24,
+          "y": 9302.984375,
+          "w": 73.859375,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Recursos Gratuitos",
+        "box": {
+          "x": 24,
+          "y": 9412.984375,
+          "w": 136.390625,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Información empresarial gratuita",
+        "box": {
+          "x": 24,
+          "y": 9448.984375,
+          "w": 215.90625,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "ROI de marketing",
+        "box": {
+          "x": 24,
+          "y": 9484.984375,
+          "w": 123.90625,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Auditoría empresarial gratuita",
+        "box": {
+          "x": 24,
+          "y": 9520.984375,
+          "w": 197.875,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Calculadora de fugas de ingresos",
+        "box": {
+          "x": 24,
+          "y": 9556.984375,
+          "w": 221.421875,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Herramienta de costos de flujo de trabajo",
+        "box": {
+          "x": 24,
+          "y": 9592.984375,
+          "w": 268.265625,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Evaluación de preparación de ingresos",
+        "box": {
+          "x": 24,
+          "y": 9628.984375,
+          "w": 255.15625,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Configuración de cookies",
+        "box": {
+          "x": 183.265625,
+          "y": 9770.984375,
+          "w": 74.734375,
+          "h": 32
+        },
+        "font": "12px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Habla con nosotrosPor voz o por chat. Tú eliges.Habla con nosotros",
+        "box": {
+          "x": 668,
+          "y": 900,
+          "w": 76,
+          "h": 76
+        },
+        "font": "16px",
+        "whiteSpace": "normal",
+        "outline": "rgb(245, 240, 229) none 0px",
+        "overflow": false
+      }
+    ],
+    "meta": {
+      "viewport": "width=device-width, initial-scale=1",
+      "next-size-adjust": "",
+      "description": "Cómo CAROS recopila, usa, conserva, protege y divulga información de visitantes y clientes de nuestro sitio web y nuestros servicios.",
+      "application-name": "CAROS",
+      "author": "CAROS",
+      "keywords": "gestión de relaciones,operaciones de ingresos,captación de clientes,seguimiento de consultas,automatización de procesos,atribución de marketing,gestión de organizaciones,inteligencia de ingresos",
+      "creator": "CAROS",
+      "publisher": "CAROS",
+      "robots": "index, follow",
+      "googlebot": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1",
+      "category": "business software",
+      "google-site-verification": "WnrwYXGpNMHxkukHn7M7HmszR0rQmpBr25XJfOATsAc",
+      "trustpilot-one-time-domain-verification-id": "1a3e91f3-74db-43bf-b5f9-af754fc60527",
+      "og:title": "Política de privacidad",
+      "og:description": "Cómo CAROS recopila, usa, conserva, protege y divulga información de visitantes y clientes de nuestro sitio web y nuestros servicios.",
+      "og:url": "https://getcaros.com/es/privacy",
+      "og:site_name": "CAROS",
+      "og:locale": "es_419",
+      "og:image": "https://getcaros.com/caros-social-preview.png",
+      "og:image:width": "1200",
+      "og:image:height": "630",
+      "og:image:alt": "CAROS — One Dashboard. One Unified System. Everything That Drives Revenue.",
+      "og:type": "website",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Política de privacidad",
+      "twitter:description": "Cómo CAROS recopila, usa, conserva, protege y divulga información de visitantes y clientes de nuestro sitio web y nuestros servicios.",
+      "twitter:image": "https://getcaros.com/caros-social-preview.png"
+    }
+  },
+  {
+    "path": "/en/free/hvac-maintenance-agreements",
+    "width": 768,
+    "status": 200,
+    "title": "Maintenance Agreement Machine (free HVAC guide) | CAROS",
+    "viewport": 768,
+    "overflow": false,
+    "headings": [
+      {
+        "text": "The agreement sold. Who's asking for the renewal?",
+        "box": {
+          "x": 24,
+          "y": 105.5,
+          "w": 720,
+          "h": 100.78125
+        }
+      },
+      {
+        "text": "Get the free Maintenance Agreement Machine",
+        "box": {
+          "x": 57,
+          "y": 507.03125,
+          "w": 654,
+          "h": 28
+        }
+      },
+      {
+        "text": "A process your team can run on the busiest day.",
+        "box": {
+          "x": 24,
+          "y": 1868.765625,
+          "w": 720,
+          "h": 80
+        }
+      },
+      {
+        "text": "Revenue first. Start with your own numbers.",
+        "box": {
+          "x": 24,
+          "y": 2839.765625,
+          "w": 720,
+          "h": 80
+        }
+      }
+    ],
+    "hero": [],
+    "actions": [
+      {
+        "text": "",
+        "box": {
+          "x": 25,
+          "y": 17,
+          "w": 72,
+          "h": 48
+        },
+        "font": "16px",
+        "whiteSpace": "normal",
+        "outline": "rgb(10, 10, 10) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "",
+        "box": {
+          "x": 703,
+          "y": 21,
+          "w": 40,
+          "h": 40
+        },
+        "font": "16px",
+        "whiteSpace": "normal",
+        "outline": "rgb(10, 10, 10) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Send me the guide",
+        "box": {
+          "x": 57,
+          "y": 1128.03125,
+          "w": 654,
+          "h": 48
+        },
+        "font": "16px",
+        "whiteSpace": "normal",
+        "outline": "rgb(10, 10, 10) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Send me the guide",
+        "box": {
+          "x": 282.140625,
+          "y": 2987.765625,
+          "w": 203.703125,
+          "h": 48
+        },
+        "font": "16px",
+        "whiteSpace": "normal",
+        "outline": "rgb(10, 10, 10) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "",
+        "box": {
+          "x": 24,
+          "y": 3180.765625,
+          "w": 84,
+          "h": 56
+        },
+        "font": "16px",
+        "whiteSpace": "normal",
+        "outline": "rgb(10, 10, 10) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Free Business Audit",
+        "box": {
+          "x": 24,
+          "y": 3345.265625,
+          "w": 171.25,
+          "h": 44
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(201, 162, 39) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "What's Included",
+        "box": {
+          "x": 24,
+          "y": 3562.265625,
+          "w": 115.046875,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Pricing",
+        "box": {
+          "x": 24,
+          "y": 3598.265625,
+          "w": 59.1875,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Industries",
+        "box": {
+          "x": 24,
+          "y": 3634.265625,
+          "w": 77.328125,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "How It Works",
+        "box": {
+          "x": 24,
+          "y": 3670.265625,
+          "w": 97.046875,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Compare",
+        "box": {
+          "x": 24,
+          "y": 3706.265625,
+          "w": 73.9375,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "About",
+        "box": {
+          "x": 24,
+          "y": 3816.265625,
+          "w": 53.5,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "FAQ",
+        "box": {
+          "x": 24,
+          "y": 3852.265625,
+          "w": 44.203125,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Affiliates",
+        "box": {
+          "x": 24,
+          "y": 3888.265625,
+          "w": 69.15625,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Careers",
+        "box": {
+          "x": 24,
+          "y": 3924.265625,
+          "w": 65.453125,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Privacy",
+        "box": {
+          "x": 24,
+          "y": 3960.265625,
+          "w": 61.984375,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Terms",
+        "box": {
+          "x": 24,
+          "y": 3996.265625,
+          "w": 54.84375,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Free Resources",
+        "box": {
+          "x": 24,
+          "y": 4106.265625,
+          "w": 114.609375,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Free Business Insights",
+        "box": {
+          "x": 24,
+          "y": 4142.265625,
+          "w": 156.90625,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Marketing ROI",
+        "box": {
+          "x": 24,
+          "y": 4178.265625,
+          "w": 105.203125,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Free Business Audit",
+        "box": {
+          "x": 24,
+          "y": 4214.265625,
+          "w": 140.625,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Revenue Leakage Calculator",
+        "box": {
+          "x": 24,
+          "y": 4250.265625,
+          "w": 194.0625,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Workflow Cost Tool",
+        "box": {
+          "x": 24,
+          "y": 4286.265625,
+          "w": 135.015625,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Revenue Readiness Assessment",
+        "box": {
+          "x": 24,
+          "y": 4322.265625,
+          "w": 221.390625,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Cookie settings",
+        "box": {
+          "x": 212.953125,
+          "y": 4442.265625,
+          "w": 45.046875,
+          "h": 32
+        },
+        "font": "12px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Talk to usVoice or text. Your choice.Talk to us",
+        "box": {
+          "x": 668,
+          "y": 900,
+          "w": 76,
+          "h": 76
+        },
+        "font": "16px",
+        "whiteSpace": "normal",
+        "outline": "rgb(245, 240, 229) none 0px",
+        "overflow": false
+      }
+    ],
+    "meta": {
+      "viewport": "width=device-width, initial-scale=1",
+      "next-size-adjust": "",
+      "description": "The Maintenance Agreement Machine helps HVAC owners find upcoming renewals, explain the value, and record an outcome for every eligible agreement.",
+      "application-name": "CAROS",
+      "author": "CAROS",
+      "keywords": "customer relationship management,lead and inquiry management software,customer acquisition operating system,revenue operations for businesses and organizations,missed call text back,human answering and inquiry follow-up,marketing ROI attribution,lead source attribution,professional services operations,nonprofit relationship management,audience and community engagement,booked revenue tracking,relationship-driven business growth,workflow automation",
+      "creator": "CAROS",
+      "publisher": "CAROS",
+      "robots": "index, follow",
+      "googlebot": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1",
+      "category": "business software",
+      "google-site-verification": "WnrwYXGpNMHxkukHn7M7HmszR0rQmpBr25XJfOATsAc",
+      "trustpilot-one-time-domain-verification-id": "1a3e91f3-74db-43bf-b5f9-af754fc60527",
+      "og:title": "Maintenance Agreement Machine",
+      "og:description": "The Maintenance Agreement Machine helps HVAC owners find upcoming renewals, explain the value, and record an outcome for every eligible agreement.",
+      "og:url": "https://getcaros.com/en/free/hvac-maintenance-agreements",
+      "og:site_name": "CAROS",
+      "og:locale": "en_US",
+      "og:image": "https://getcaros.com/caros-social-preview.png",
+      "og:image:width": "1200",
+      "og:image:height": "630",
+      "og:image:alt": "CAROS — One Dashboard. One Unified System. Everything That Drives Revenue.",
+      "og:type": "website",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Maintenance Agreement Machine",
+      "twitter:description": "The Maintenance Agreement Machine helps HVAC owners find upcoming renewals, explain the value, and record an outcome for every eligible agreement.",
+      "twitter:image": "https://getcaros.com/caros-social-preview.png"
+    }
+  },
+  {
+    "path": "/en/industries/roofing",
+    "width": 1440,
+    "status": 200,
+    "title": "Roofing CRM for Storm Calls and Estimate Follow Up | CAROS",
+    "viewport": 1440,
+    "overflow": false,
+    "headings": [
+      {
+        "text": "You don't need more storm leads. You need to stop losing them.",
+        "box": {
+          "x": 68,
+          "y": 1065.390625,
+          "w": 590.46875,
+          "h": 165.5625
+        }
+      },
+      {
+        "text": "Capture every lead, and turn it into a booked job.",
+        "box": {
+          "x": 68,
+          "y": 3505.890625,
+          "w": 768,
+          "h": 110.375
+        }
+      },
+      {
+        "text": "The revenue after the storm is yours to keep.",
+        "box": {
+          "x": 68,
+          "y": 4779.515625,
+          "w": 649.515625,
+          "h": 110.375
+        }
+      },
+      {
+        "text": "Know exactly where your revenue comes from.",
+        "box": {
+          "x": 68,
+          "y": 5452.140625,
+          "w": 768,
+          "h": 110.375
+        }
+      },
+      {
+        "text": "Technology that keeps your crews on the roof.",
+        "box": {
+          "x": 68,
+          "y": 6715.859375,
+          "w": 620,
+          "h": 110.375
+        }
+      },
+      {
+        "text": "Everything working together, built around your business.",
+        "box": {
+          "x": 68,
+          "y": 7428.859375,
+          "w": 768,
+          "h": 110.375
+        }
+      },
+      {
+        "text": "Roofing questions, answered plainly.",
+        "box": {
+          "x": 318,
+          "y": 9463.921875,
+          "w": 804,
+          "h": 110.375
+        }
+      }
+    ],
+    "hero": [],
+    "actions": [
+      {
+        "text": "",
+        "box": {
+          "x": 76.203125,
+          "y": 17,
+          "w": 72,
+          "h": 48
+        },
+        "font": "16px",
+        "whiteSpace": "normal",
+        "outline": "rgb(10, 10, 10) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "EN",
+        "box": {
+          "x": 1205.859375,
+          "y": 23,
+          "w": 61.453125,
+          "h": 36
+        },
+        "font": "12px",
+        "whiteSpace": "normal",
+        "outline": "rgb(10, 10, 10) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Demo",
+        "box": {
+          "x": 1283.3125,
+          "y": 19,
+          "w": 80.484375,
+          "h": 44
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(201, 162, 39) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "",
+        "box": {
+          "x": 68,
+          "y": 11024.515625,
+          "w": 84,
+          "h": 56
+        },
+        "font": "16px",
+        "whiteSpace": "normal",
+        "outline": "rgb(10, 10, 10) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Free Business Audit",
+        "box": {
+          "x": 68,
+          "y": 11189.015625,
+          "w": 171.25,
+          "h": 44
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(201, 162, 39) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "What's Included",
+        "box": {
+          "x": 485.078125,
+          "y": 11065.515625,
+          "w": 115.046875,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Pricing",
+        "box": {
+          "x": 485.078125,
+          "y": 11101.515625,
+          "w": 59.1875,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Industries",
+        "box": {
+          "x": 485.078125,
+          "y": 11137.515625,
+          "w": 77.328125,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "How It Works",
+        "box": {
+          "x": 485.078125,
+          "y": 11173.515625,
+          "w": 97.046875,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Compare",
+        "box": {
+          "x": 485.078125,
+          "y": 11209.515625,
+          "w": 73.9375,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "About",
+        "box": {
+          "x": 796.71875,
+          "y": 11065.515625,
+          "w": 53.5,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "FAQ",
+        "box": {
+          "x": 796.71875,
+          "y": 11101.515625,
+          "w": 44.203125,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Affiliates",
+        "box": {
+          "x": 796.71875,
+          "y": 11137.515625,
+          "w": 69.15625,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Careers",
+        "box": {
+          "x": 796.71875,
+          "y": 11173.515625,
+          "w": 65.453125,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Privacy",
+        "box": {
+          "x": 796.71875,
+          "y": 11209.515625,
+          "w": 61.984375,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Terms",
+        "box": {
+          "x": 796.71875,
+          "y": 11245.515625,
+          "w": 54.84375,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Free Resources",
+        "box": {
+          "x": 1108.359375,
+          "y": 11065.515625,
+          "w": 114.609375,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Free Business Insights",
+        "box": {
+          "x": 1108.359375,
+          "y": 11101.515625,
+          "w": 156.90625,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Marketing ROI",
+        "box": {
+          "x": 1108.359375,
+          "y": 11137.515625,
+          "w": 105.203125,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Free Business Audit",
+        "box": {
+          "x": 1108.359375,
+          "y": 11173.515625,
+          "w": 140.625,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Revenue Leakage Calculator",
+        "box": {
+          "x": 1108.359375,
+          "y": 11209.515625,
+          "w": 194.0625,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Workflow Cost Tool",
+        "box": {
+          "x": 1108.359375,
+          "y": 11245.515625,
+          "w": 135.015625,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Revenue Readiness Assessment",
+        "box": {
+          "x": 1108.359375,
+          "y": 11281.515625,
+          "w": 221.390625,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Cookie settings",
+        "box": {
+          "x": 342.453125,
+          "y": 11424.015625,
+          "w": 82.4375,
+          "h": 16
+        },
+        "font": "12px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Talk to usVoice or text. Your choice.Talk to us",
+        "box": {
+          "x": 1340,
+          "y": 900,
+          "w": 76,
+          "h": 76
+        },
+        "font": "16px",
+        "whiteSpace": "normal",
+        "outline": "rgb(245, 240, 229) none 0px",
+        "overflow": false
+      }
+    ],
+    "meta": {
+      "viewport": "width=device-width, initial-scale=1",
+      "next-size-adjust": "",
+      "description": "Answer every storm call, book more inspections and follow up on every estimate. See which lead sources produce signed roofing jobs.",
+      "application-name": "CAROS",
+      "author": "CAROS",
+      "keywords": "roofing lead management,roofing estimate follow up,storm response roofing software,roofing crm,roofing contractor marketing,insurance claim roofing leads,roofing appointment booking,roofing missed call text back,roofing sales pipeline,roofing marketing roi",
+      "creator": "CAROS",
+      "publisher": "CAROS",
+      "robots": "index, follow",
+      "googlebot": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1",
+      "category": "business software",
+      "google-site-verification": "WnrwYXGpNMHxkukHn7M7HmszR0rQmpBr25XJfOATsAc",
+      "trustpilot-one-time-domain-verification-id": "1a3e91f3-74db-43bf-b5f9-af754fc60527",
+      "og:title": "Roofing CRM for Storm Calls and Estimate Follow Up | CAROS",
+      "og:description": "Answer every storm call, book more inspections and follow up on every estimate. See which lead sources produce signed roofing jobs.",
+      "og:url": "https://getcaros.com/en/industries/roofing",
+      "og:site_name": "CAROS",
+      "og:locale": "en_US",
+      "og:image": "https://getcaros.com/caros-social-preview.png",
+      "og:image:width": "1200",
+      "og:image:height": "630",
+      "og:image:alt": "CAROS — One Dashboard. One Unified System. Everything That Drives Revenue.",
+      "og:type": "website",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Roofing CRM for Storm Calls and Estimate Follow Up | CAROS",
+      "twitter:description": "Answer every storm call, book more inspections and follow up on every estimate. See which lead sources produce signed roofing jobs.",
+      "twitter:image": "https://getcaros.com/caros-social-preview.png"
+    }
+  },
+  {
+    "path": "/es/privacy",
+    "width": 1440,
+    "status": 200,
+    "title": "Política de privacidad | CAROS",
+    "viewport": 1440,
+    "overflow": false,
+    "headings": [
+      {
+        "text": "Política de privacidad.",
+        "box": {
+          "x": 168,
+          "y": 241.5,
+          "w": 896,
+          "h": 92
+        }
+      },
+      {
+        "text": "01Introducción",
+        "box": {
+          "x": 456,
+          "y": 838,
+          "w": 760,
+          "h": 37.5
+        }
+      },
+      {
+        "text": "02Información que recopilamos sobre ti",
+        "box": {
+          "x": 456,
+          "y": 1335.5,
+          "w": 760,
+          "h": 37.5
+        }
+      },
+      {
+        "text": "03Cómo usamos tu información",
+        "box": {
+          "x": 456,
+          "y": 2373,
+          "w": 760,
+          "h": 37.5
+        }
+      },
+      {
+        "text": "04Divulgación de tu información",
+        "box": {
+          "x": 456,
+          "y": 2922.5,
+          "w": 760,
+          "h": 37.5
+        }
+      },
+      {
+        "text": "05Tratamiento y seguridad de los datos",
+        "box": {
+          "x": 456,
+          "y": 3626,
+          "w": 760,
+          "h": 37.5
+        }
+      },
+      {
+        "text": "06Conservación de datos",
+        "box": {
+          "x": 456,
+          "y": 5045.5,
+          "w": 760,
+          "h": 37.5
+        }
+      },
+      {
+        "text": "07Tus derechos y opciones",
+        "box": {
+          "x": 456,
+          "y": 5331,
+          "w": 760,
+          "h": 37.5
+        }
+      },
+      {
+        "text": "08Servicios e integraciones de terceros",
+        "box": {
+          "x": 456,
+          "y": 6206.5,
+          "w": 760,
+          "h": 37.5
+        }
+      },
+      {
+        "text": "09Cookies y tecnologías de seguimiento",
+        "box": {
+          "x": 456,
+          "y": 6686,
+          "w": 760,
+          "h": 37.5
+        }
+      },
+      {
+        "text": "10Privacidad de los menores",
+        "box": {
+          "x": 456,
+          "y": 7611.5,
+          "w": 760,
+          "h": 37.5
+        }
+      },
+      {
+        "text": "11Cambios a nuestra Política de privacidad",
+        "box": {
+          "x": 456,
+          "y": 7803,
+          "w": 760,
+          "h": 37.5
+        }
+      },
+      {
+        "text": "12Información de contacto",
+        "box": {
+          "x": 456,
+          "y": 8020.5,
+          "w": 760,
+          "h": 37.5
+        }
+      }
+    ],
+    "hero": [],
+    "actions": [
+      {
+        "text": "",
+        "box": {
+          "x": 76.203125,
+          "y": 17,
+          "w": 70.046875,
+          "h": 48
+        },
+        "font": "16px",
+        "whiteSpace": "normal",
+        "outline": "rgb(10, 10, 10) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "ES",
+        "box": {
+          "x": 1154.234375,
+          "y": 23,
+          "w": 60.671875,
+          "h": 36
+        },
+        "font": "12px",
+        "whiteSpace": "normal",
+        "outline": "rgb(10, 10, 10) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Demostración",
+        "box": {
+          "x": 1230.90625,
+          "y": 19,
+          "w": 132.890625,
+          "h": 44
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(201, 162, 39) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "",
+        "box": {
+          "x": 68,
+          "y": 8517,
+          "w": 84,
+          "h": 56
+        },
+        "font": "16px",
+        "whiteSpace": "normal",
+        "outline": "rgb(10, 10, 10) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Auditoría empresarial gratuita",
+        "box": {
+          "x": 68,
+          "y": 8681.5,
+          "w": 232.015625,
+          "h": 44
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(201, 162, 39) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Qué incluye",
+        "box": {
+          "x": 485.078125,
+          "y": 8558,
+          "w": 89.484375,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Precios",
+        "box": {
+          "x": 485.078125,
+          "y": 8594,
+          "w": 63.015625,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Industrias",
+        "box": {
+          "x": 485.078125,
+          "y": 8630,
+          "w": 77.296875,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Cómo funciona",
+        "box": {
+          "x": 485.078125,
+          "y": 8666,
+          "w": 110.6875,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Comparar",
+        "box": {
+          "x": 485.078125,
+          "y": 8702,
+          "w": 78.546875,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Acerca de",
+        "box": {
+          "x": 796.71875,
+          "y": 8558,
+          "w": 78.390625,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Preguntas frecuentes",
+        "box": {
+          "x": 796.71875,
+          "y": 8594,
+          "w": 148.609375,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Afiliados",
+        "box": {
+          "x": 796.71875,
+          "y": 8630,
+          "w": 69.609375,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Carreras",
+        "box": {
+          "x": 796.71875,
+          "y": 8666,
+          "w": 69.90625,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Privacidad",
+        "box": {
+          "x": 796.71875,
+          "y": 8702,
+          "w": 81.5625,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Términos",
+        "box": {
+          "x": 796.71875,
+          "y": 8738,
+          "w": 73.859375,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Recursos Gratuitos",
+        "box": {
+          "x": 1108.359375,
+          "y": 8558,
+          "w": 136.390625,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Información empresarial gratuita",
+        "box": {
+          "x": 1108.359375,
+          "y": 8594,
+          "w": 215.90625,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "ROI de marketing",
+        "box": {
+          "x": 1108.359375,
+          "y": 8630,
+          "w": 123.90625,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Auditoría empresarial gratuita",
+        "box": {
+          "x": 1108.359375,
+          "y": 8666,
+          "w": 197.875,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Calculadora de fugas de ingresos",
+        "box": {
+          "x": 1108.359375,
+          "y": 8702,
+          "w": 221.421875,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Herramienta de costos de flujo de trabajo",
+        "box": {
+          "x": 1108.359375,
+          "y": 8738,
+          "w": 263.625,
+          "h": 40
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Evaluación de preparación de ingresos",
+        "box": {
+          "x": 1108.359375,
+          "y": 8793,
+          "w": 255.15625,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Configuración de cookies",
+        "box": {
+          "x": 412.71875,
+          "y": 8921,
+          "w": 134.578125,
+          "h": 16
+        },
+        "font": "12px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Habla con nosotrosPor voz o por chat. Tú eliges.Habla con nosotros",
+        "box": {
+          "x": 1340,
+          "y": 900,
+          "w": 76,
+          "h": 76
+        },
+        "font": "16px",
+        "whiteSpace": "normal",
+        "outline": "rgb(245, 240, 229) none 0px",
+        "overflow": false
+      }
+    ],
+    "meta": {
+      "viewport": "width=device-width, initial-scale=1",
+      "next-size-adjust": "",
+      "description": "Cómo CAROS recopila, usa, conserva, protege y divulga información de visitantes y clientes de nuestro sitio web y nuestros servicios.",
+      "application-name": "CAROS",
+      "author": "CAROS",
+      "keywords": "gestión de relaciones,operaciones de ingresos,captación de clientes,seguimiento de consultas,automatización de procesos,atribución de marketing,gestión de organizaciones,inteligencia de ingresos",
+      "creator": "CAROS",
+      "publisher": "CAROS",
+      "robots": "index, follow",
+      "googlebot": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1",
+      "category": "business software",
+      "google-site-verification": "WnrwYXGpNMHxkukHn7M7HmszR0rQmpBr25XJfOATsAc",
+      "trustpilot-one-time-domain-verification-id": "1a3e91f3-74db-43bf-b5f9-af754fc60527",
+      "og:title": "Política de privacidad",
+      "og:description": "Cómo CAROS recopila, usa, conserva, protege y divulga información de visitantes y clientes de nuestro sitio web y nuestros servicios.",
+      "og:url": "https://getcaros.com/es/privacy",
+      "og:site_name": "CAROS",
+      "og:locale": "es_419",
+      "og:image": "https://getcaros.com/caros-social-preview.png",
+      "og:image:width": "1200",
+      "og:image:height": "630",
+      "og:image:alt": "CAROS — One Dashboard. One Unified System. Everything That Drives Revenue.",
+      "og:type": "website",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Política de privacidad",
+      "twitter:description": "Cómo CAROS recopila, usa, conserva, protege y divulga información de visitantes y clientes de nuestro sitio web y nuestros servicios.",
+      "twitter:image": "https://getcaros.com/caros-social-preview.png"
+    }
+  },
+  {
+    "path": "/en/free/hvac-maintenance-agreements",
+    "width": 1440,
+    "status": 200,
+    "title": "Maintenance Agreement Machine (free HVAC guide) | CAROS",
+    "viewport": 1440,
+    "overflow": false,
+    "headings": [
+      {
+        "text": "The agreement sold. Who's asking for the renewal?",
+        "box": {
+          "x": 168,
+          "y": 137.5,
+          "w": 580.796875,
+          "h": 151.171875
+        }
+      },
+      {
+        "text": "Get the free Maintenance Agreement Machine",
+        "box": {
+          "x": 829.796875,
+          "y": 129,
+          "w": 409.1875,
+          "h": 28
+        }
+      },
+      {
+        "text": "A process your team can run on the busiest day.",
+        "box": {
+          "x": 638.390625,
+          "y": 1147.5,
+          "w": 633.609375,
+          "h": 80
+        }
+      },
+      {
+        "text": "Revenue first. Start with your own numbers.",
+        "box": {
+          "x": 296,
+          "y": 2222.5,
+          "w": 848,
+          "h": 40
+        }
+      }
+    ],
+    "hero": [],
+    "actions": [
+      {
+        "text": "",
+        "box": {
+          "x": 76.203125,
+          "y": 17,
+          "w": 72,
+          "h": 48
+        },
+        "font": "16px",
+        "whiteSpace": "normal",
+        "outline": "rgb(10, 10, 10) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "EN",
+        "box": {
+          "x": 1205.859375,
+          "y": 23,
+          "w": 61.453125,
+          "h": 36
+        },
+        "font": "12px",
+        "whiteSpace": "normal",
+        "outline": "rgb(10, 10, 10) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Demo",
+        "box": {
+          "x": 1283.3125,
+          "y": 19,
+          "w": 80.484375,
+          "h": 44
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(201, 162, 39) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Send me the guide",
+        "box": {
+          "x": 829.796875,
+          "y": 789,
+          "w": 409.1875,
+          "h": 48
+        },
+        "font": "16px",
+        "whiteSpace": "normal",
+        "outline": "rgb(10, 10, 10) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Send me the guide",
+        "box": {
+          "x": 618.140625,
+          "y": 2330.5,
+          "w": 203.703125,
+          "h": 48
+        },
+        "font": "16px",
+        "whiteSpace": "normal",
+        "outline": "rgb(10, 10, 10) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "",
+        "box": {
+          "x": 68,
+          "y": 2523.5,
+          "w": 84,
+          "h": 56
+        },
+        "font": "16px",
+        "whiteSpace": "normal",
+        "outline": "rgb(10, 10, 10) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Free Business Audit",
+        "box": {
+          "x": 68,
+          "y": 2688,
+          "w": 171.25,
+          "h": 44
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(201, 162, 39) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "What's Included",
+        "box": {
+          "x": 485.078125,
+          "y": 2564.5,
+          "w": 115.046875,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Pricing",
+        "box": {
+          "x": 485.078125,
+          "y": 2600.5,
+          "w": 59.1875,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Industries",
+        "box": {
+          "x": 485.078125,
+          "y": 2636.5,
+          "w": 77.328125,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "How It Works",
+        "box": {
+          "x": 485.078125,
+          "y": 2672.5,
+          "w": 97.046875,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Compare",
+        "box": {
+          "x": 485.078125,
+          "y": 2708.5,
+          "w": 73.9375,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "About",
+        "box": {
+          "x": 796.71875,
+          "y": 2564.5,
+          "w": 53.5,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "FAQ",
+        "box": {
+          "x": 796.71875,
+          "y": 2600.5,
+          "w": 44.203125,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Affiliates",
+        "box": {
+          "x": 796.71875,
+          "y": 2636.5,
+          "w": 69.15625,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Careers",
+        "box": {
+          "x": 796.71875,
+          "y": 2672.5,
+          "w": 65.453125,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Privacy",
+        "box": {
+          "x": 796.71875,
+          "y": 2708.5,
+          "w": 61.984375,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Terms",
+        "box": {
+          "x": 796.71875,
+          "y": 2744.5,
+          "w": 54.84375,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Free Resources",
+        "box": {
+          "x": 1108.359375,
+          "y": 2564.5,
+          "w": 114.609375,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Free Business Insights",
+        "box": {
+          "x": 1108.359375,
+          "y": 2600.5,
+          "w": 156.90625,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Marketing ROI",
+        "box": {
+          "x": 1108.359375,
+          "y": 2636.5,
+          "w": 105.203125,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Free Business Audit",
+        "box": {
+          "x": 1108.359375,
+          "y": 2672.5,
+          "w": 140.625,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Revenue Leakage Calculator",
+        "box": {
+          "x": 1108.359375,
+          "y": 2708.5,
+          "w": 194.0625,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Workflow Cost Tool",
+        "box": {
+          "x": 1108.359375,
+          "y": 2744.5,
+          "w": 135.015625,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Revenue Readiness Assessment",
+        "box": {
+          "x": 1108.359375,
+          "y": 2780.5,
+          "w": 221.390625,
+          "h": 20
+        },
+        "font": "14px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Cookie settings",
+        "box": {
+          "x": 342.453125,
+          "y": 2923,
+          "w": 82.4375,
+          "h": 16
+        },
+        "font": "12px",
+        "whiteSpace": "normal",
+        "outline": "rgb(107, 114, 128) none 0px",
+        "overflow": false
+      },
+      {
+        "text": "Talk to usVoice or text. Your choice.Talk to us",
+        "box": {
+          "x": 1340,
+          "y": 900,
+          "w": 76,
+          "h": 76
+        },
+        "font": "16px",
+        "whiteSpace": "normal",
+        "outline": "rgb(245, 240, 229) none 0px",
+        "overflow": false
+      }
+    ],
+    "meta": {
+      "viewport": "width=device-width, initial-scale=1",
+      "next-size-adjust": "",
+      "description": "The Maintenance Agreement Machine helps HVAC owners find upcoming renewals, explain the value, and record an outcome for every eligible agreement.",
+      "application-name": "CAROS",
+      "author": "CAROS",
+      "keywords": "customer relationship management,lead and inquiry management software,customer acquisition operating system,revenue operations for businesses and organizations,missed call text back,human answering and inquiry follow-up,marketing ROI attribution,lead source attribution,professional services operations,nonprofit relationship management,audience and community engagement,booked revenue tracking,relationship-driven business growth,workflow automation",
+      "creator": "CAROS",
+      "publisher": "CAROS",
+      "robots": "index, follow",
+      "googlebot": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1",
+      "category": "business software",
+      "google-site-verification": "WnrwYXGpNMHxkukHn7M7HmszR0rQmpBr25XJfOATsAc",
+      "trustpilot-one-time-domain-verification-id": "1a3e91f3-74db-43bf-b5f9-af754fc60527",
+      "og:title": "Maintenance Agreement Machine",
+      "og:description": "The Maintenance Agreement Machine helps HVAC owners find upcoming renewals, explain the value, and record an outcome for every eligible agreement.",
+      "og:url": "https://getcaros.com/en/free/hvac-maintenance-agreements",
+      "og:site_name": "CAROS",
+      "og:locale": "en_US",
+      "og:image": "https://getcaros.com/caros-social-preview.png",
+      "og:image:width": "1200",
+      "og:image:height": "630",
+      "og:image:alt": "CAROS — One Dashboard. One Unified System. Everything That Drives Revenue.",
+      "og:type": "website",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Maintenance Agreement Machine",
+      "twitter:description": "The Maintenance Agreement Machine helps HVAC owners find upcoming renewals, explain the value, and record an outcome for every eligible agreement.",
+      "twitter:image": "https://getcaros.com/caros-social-preview.png"
+    }
+  }
+]

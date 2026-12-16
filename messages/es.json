@@ -1,4 +1,147 @@
 {
+  "Startups": {
+    "metaTitle": "CAROS para startups y fundadores",
+    "metaDescription": "Marketing, ventas, comunicación, operaciones y éxito del cliente conectados para startups en etapa inicial, equipos en modo reservado y equipos pequeños.",
+    "home": "Inicio",
+    "industries": "Sectores",
+    "audience": "Startups y fundadores",
+    "heroTitle": "Construye tu startup.",
+    "heroAccent": "Mantén en marcha tus operaciones de ingresos.",
+    "heroBody": "Cuando estás construyendo una empresa, cada conversación, cliente y hora cuenta. CAROS conecta marketing, ventas, comunicación, operaciones y éxito del cliente para que tu equipo avance desde el primer interés hasta relaciones duraderas con menos trabajo administrativo.",
+    "tags": [
+      "Etapa inicial",
+      "Modo reservado",
+      "Equipos pequeños",
+      "Con recursos propios",
+      "Con financiamiento"
+    ],
+    "demo": "Ver CAROS en acción",
+    "review": "Agendar una evaluación de mi negocio",
+    "stagesTitle": "Apoyo para la etapa en la que estás",
+    "problemsTitle": "Cuando quien funda también se encarga de ventas, marketing y operaciones",
+    "journeyTitle": "De la primera conversación a ingresos recurrentes",
+    "journeyNote": "Un recorrido ilustrativo, no un embudo fijo. La comunicación, las agendas, el seguimiento de oportunidades, los flujos de trabajo y la atención al cliente conectados ayudan a coordinar cada paso. Las etapas, los canales y las automatizaciones se configuran durante la implementación.",
+    "scenariosTitle": "¿Y si tu startup tuviera CAROS?",
+    "scenarioNote": "Escenarios ilustrativos, no resultados de clientes. Cada uno depende de la configuración acordada, los flujos habilitados, los canales conectados y los permisos y consentimientos necesarios para contactar a las personas.",
+    "scenarioEnd": "¿Y si tuvieras CAROS? Ya podrías hacer esto y más, por una tarifa mensual fija.",
+    "reportingTitle": "Identifica qué necesita tu atención",
+    "questions": [
+      "¿Qué oportunidades necesitan seguimiento?",
+      "¿En qué punto se estancan los prospectos?",
+      "¿Qué fuentes generan clientes, cuando hay datos de atribución disponibles?",
+      "¿Qué debe pasar después de que un cliente firma?",
+      "¿Qué relaciones con clientes necesitan atención?"
+    ],
+    "reportingNote": "La actividad de oportunidades, tareas y clientes ayuda a responder estas preguntas. La atribución depende de los datos de origen registrados y de los sistemas conectados; no representa todas las influencias que llevan a una venta.",
+    "faqTitle": "Preguntas de fundadores",
+    "closingTitle": "Crea un proceso con el que tu equipo pueda crecer.",
+    "closingBody": "Parte de tu etapa actual, del recorrido de tus clientes y del próximo obstáculo operativo. Explora la configuración adecuada de CAROS por una tarifa mensual fija.",
+    "stages": [
+      {
+        "title": "Startups en etapa inicial",
+        "body": "Organiza consultas, agenda conversaciones de descubrimiento, registra oportunidades y da seguimiento. Coordina la incorporación de tus primeros clientes con tareas y comunicación configuradas.",
+        "line": "Convierte el interés inicial en un proceso sobre el que puedas construir."
+      },
+      {
+        "title": "Startups en modo reservado",
+        "body": "Gestiona contactos aprobados, coordina conversaciones privadas de descubrimiento y prepara comunicaciones de lanzamiento para las audiencias que elijas. Tu equipo decide a quién contactar y cuándo.",
+        "line": "Mantén organizadas tus relaciones mientras preparas el lanzamiento."
+      },
+      {
+        "title": "Equipos pequeños de startups",
+        "body": "Reúne el contexto de los clientes, responsables definidos, traspasos coordinados y recordatorios automáticos. Visualiza el trabajo sin depender de que quien funda recuerde cada siguiente paso.",
+        "line": "Dale a un equipo pequeño más espacio para ejecutar."
+      }
+    ],
+    "problems": [
+      {
+        "title": "Prospectos y presentaciones dispersos entre bandejas de entrada y hojas de cálculo.",
+        "body": "Los contactos, las notas y los embudos de oportunidades del CRM reúnen el contexto de cada relación."
+      },
+      {
+        "title": "Seguimiento que se retrasa por el desarrollo y la entrega del producto.",
+        "body": "Los flujos de seguimiento y los recordatorios configurados ayudan a mantener activa la próxima conversación mediante canales conectados."
+      },
+      {
+        "title": "Demasiadas suscripciones y flujos desconectados.",
+        "body": "Reúne comunicación, CRM, agendas y flujos de trabajo en un entorno operativo conectado. Revisa las integraciones compatibles durante la implementación."
+      },
+      {
+        "title": "Incorporación inconsistente para los primeros clientes.",
+        "body": "Usa flujos de incorporación configurados para coordinar tareas, recordatorios y comunicación después del traspaso."
+      },
+      {
+        "title": "No está claro quién se encarga de la siguiente acción.",
+        "body": "Las tareas asignadas, las fechas de vencimiento y los responsables de oportunidades hacen visible el siguiente paso."
+      },
+      {
+        "title": "Poca visibilidad sobre qué actividades generan clientes de pago.",
+        "body": "Los reportes de oportunidades y actividad de ingresos conectan la información registrada, con atribución de origen cuando hay datos disponibles."
+      }
+    ],
+    "journey": [
+      {
+        "title": "Consulta",
+        "body": "Captura el interés mediante un formulario configurado o un canal de comunicación conectado."
+      },
+      {
+        "title": "Descubrimiento",
+        "body": "Organiza contactos, notas, agendas y la próxima conversación."
+      },
+      {
+        "title": "Oportunidad calificada",
+        "body": "Registra la etapa, el responsable y el seguimiento en tu embudo."
+      },
+      {
+        "title": "Cliente",
+        "body": "Registra la venta y coordina el traspaso desde ventas."
+      },
+      {
+        "title": "Incorporación",
+        "body": "Ejecuta tareas, recordatorios y comunicación con el cliente según la configuración."
+      },
+      {
+        "title": "Retención y expansión",
+        "body": "Coordina tickets de soporte, seguimiento a clientes y comunicaciones pertinentes mediante flujos habilitados."
+      }
+    ],
+    "scenarios": [
+      {
+        "title": "Una consulta mientras construyes.",
+        "body": "Una persona fundadora está concentrada en desarrollar el producto cuando un prospecto envía un formulario configurado. La consulta queda registrada, se ejecuta el flujo de respuesta aprobado mediante un canal habilitado y una tarea registra la siguiente acción."
+      },
+      {
+        "title": "Conversaciones seleccionadas antes del lanzamiento.",
+        "body": "Un equipo en modo reservado elige posibles clientes para conversaciones de descubrimiento. Los contactos, las agendas, las notas y el seguimiento permanecen organizados. El equipo controla su audiencia y sus comunicaciones; no se trata de una función especial de confidencialidad ni de acuerdos de no divulgación."
+      },
+      {
+        "title": "Una venta con un traspaso claro.",
+        "body": "Una startup pequeña consigue un cliente. Con el disparador de traspaso y el flujo configurados, la venta inicia tareas de incorporación, recordatorios y comunicación con el cliente, sin dejar cada paso a la coordinación manual de quien funda."
+      }
+    ],
+    "faq": [
+      {
+        "title": "¿Puede CAROS apoyar a una startup que todavía no tiene muchos clientes?",
+        "body": "Sí. Empieza con contactos, consultas, agendas de descubrimiento y un embudo claro. La evaluación de tu negocio ayuda a definir el alcance adecuado para tu etapa, por una tarifa mensual fija."
+      },
+      {
+        "title": "¿Cómo puede usar CAROS una startup en modo reservado?",
+        "body": "Organiza contactos aprobados, notas de descubrimiento, agendas y seguimiento para las audiencias que tu equipo seleccione. CAROS no ofrece funciones especiales de confidencialidad ni de cumplimiento de acuerdos de no divulgación."
+      },
+      {
+        "title": "¿Puede CAROS trabajar junto con nuestras herramientas actuales?",
+        "body": "Las integraciones compatibles pueden conectar canales y sistemas existentes. Durante la implementación revisamos la compatibilidad, las conexiones necesarias y qué debe permanecer en tus herramientas actuales; no todas las herramientas son compatibles."
+      },
+      {
+        "title": "¿Cómo ayuda CAROS a un equipo pequeño a gestionar más trabajo?",
+        "body": "El contexto compartido de clientes, las tareas asignadas, los recordatorios, los embudos y los flujos configurados reducen la coordinación manual. La capacidad depende del proceso y la configuración, no de un resultado garantizado de personal o ingresos."
+      },
+      {
+        "title": "¿Cómo definimos la configuración adecuada para nuestra etapa?",
+        "body": "Agenda una evaluación de tu negocio para revisar el recorrido de tus clientes, las herramientas actuales, los responsables y las prioridades inmediatas. Acuerda el alcance de los flujos, los canales y las condiciones comerciales antes de la implementación."
+      }
+    ]
+  },
   "Metadata": {
     "description": "CAROS es el Sistema Operativo de Ingresos unificado para empresas y organizaciones que crecen a través de las relaciones: un solo panel para todo lo que impulsa los ingresos."
   },
@@ -63,6 +206,9 @@
     "pricing": "Precios",
     "howItWorks": "Cómo funciona",
     "compare": "Comparar",
+    "comparePodium": "CAROS vs Podium",
+    "compareGoHighLevel": "CAROS vs GoHighLevel",
+    "compareLeadTruffle": "CAROS vs LeadTruffle",
     "about": "Acerca de",
     "faq": "Preguntas frecuentes",
     "careers": "Carreras",
@@ -84,15 +230,15 @@
   },
   "Home": {
     "hero": {
-      "eyebrow": "Haz crecer tu negocio. No tus gastos fijos.",
-      "title": "¿Cuánto te costaría contratar 5 empleados más?",
-      "subtitle": "¿Y 10?",
-      "transition": "Ahora imagina crecer sin contratar a alguien para cada tarea nueva.",
-      "value": "CAROS es un único Sistema Operativo de Ingresos con un panel cohesivo, para todo lo que impulsa los ingresos de tu negocio.",
-      "systemChip": "Un solo Sistema Operativo de Ingresos · Un solo panel",
+      "title": "Tu negocio está creciendo.",
+      "subtitle": "Tus operaciones deberían crecer con él.",
       "primaryCta": "Ver CAROS en acción",
       "secondaryCta": "Explorar lo que CAROS puede hacer",
-      "demoNote": "Abre la demostración en vivo en una pestaña nueva."
+      "demoNote": "Abre la demostración en vivo en una pestaña nueva.",
+      "growthBody": "Crecer trae más clientes, comunicaciones, responsabilidades y expectativas. ¿Cómo mantienes una atención cercana cuando tu equipo tiene cada vez más que hacer?",
+      "productValue": "CAROS conecta el trabajo que impulsa tus ingresos en un solo panel y un Sistema Operativo de Ingresos unificado, para que tu equipo pueda hacer más, en conjunto.",
+      "traditional": "Tradicionalmente, seguir el ritmo del crecimiento significa contratar a más personas.",
+      "traditionalBody": "Más apoyo para marketing, ventas, comunicación con clientes, operaciones y éxito del cliente. Esa capacidad tiene un costo."
     },
     "hiring": {
       "title": "Costo anual ilustrativo de contratación",
@@ -102,6 +248,108 @@
       "presets": "Ejemplos rápidos",
       "preset": "{count} empleados",
       "exclusions": "Solo ilustrativo. No incluye beneficios, impuestos sobre la nómina, reclutamiento, incorporación ni otros gastos de empleo."
+    },
+    "story": {
+      "toggleLabel": "Comparar 5 o 10 empleados",
+      "rolesTitle": "Este es el trabajo detrás de esa cifra.",
+      "rolesIntro": "Cinco ejemplos de las responsabilidades que necesita cubrir un negocio en crecimiento.",
+      "rolesLabel": "Cinco puestos ilustrativos",
+      "roles": [
+        {
+          "id": "marketing",
+          "title": "Coordinador de Marketing y Redes Sociales",
+          "text": "Gestiona campañas, interacción en redes sociales, actividad de marketing y oportunidades entrantes."
+        },
+        {
+          "id": "sales",
+          "title": "Coordinador de Ventas y Seguimiento de Prospectos",
+          "text": "Organiza prospectos, da seguimiento a oportunidades, califica consultas y mantiene las ventas en movimiento."
+        },
+        {
+          "id": "outreach",
+          "title": "Especialista en Comunicación y Contacto con Clientes",
+          "text": "Gestiona llamadas, correo, SMS, coordinación de citas y seguimiento a clientes."
+        },
+        {
+          "id": "operations",
+          "title": "Coordinador de Operaciones y Flujos de Trabajo",
+          "text": "Coordina tareas diarias, agenda, traspasos, recordatorios y procesos administrativos."
+        },
+        {
+          "id": "success",
+          "title": "Coordinador de Éxito del Cliente y Reputación",
+          "text": "Gestiona la relación continua con clientes, el seguimiento del servicio, reseñas, retención y satisfacción."
+        }
+      ],
+      "rolesDisclaimer": "Estos puestos son ejemplos ilustrativos, no recomendaciones obligatorias de personal.",
+      "salaryDisclaimer": "Los salarios ilustran costos de contratación hipotéticos, no ahorros garantizados por usar CAROS.",
+      "customFive": "Tu cantidad es {count}. Estos cinco puestos son ejemplos ilustrativos, no una correspondencia uno a uno.",
+      "customTen": "Tu cantidad es {count}. Estas diez funciones son ilustrativas, no {count} puestos.",
+      "functionsTitle": "Diez funciones del negocio. Un solo sistema operativo conectado.",
+      "functionsHint": "Toca una función para ver el trabajo que CAROS puede apoyar.",
+      "functionsLabel": "Diez funciones del negocio",
+      "functions": [
+        {
+          "id": "marketing",
+          "title": "Marketing y Redes Sociales",
+          "text": "Redacta, aprueba y programa publicaciones y coordina campañas desde el mismo espacio de trabajo."
+        },
+        {
+          "id": "leads",
+          "title": "Captación y Calificación de Prospectos",
+          "text": "Recibe consultas de tus canales conectados y ve cuáles necesitan atención primero."
+        },
+        {
+          "id": "pipeline",
+          "title": "Gestión del Embudo de Ventas",
+          "text": "Da seguimiento a contactos y oportunidades por etapa para que las ventas sigan avanzando."
+        },
+        {
+          "id": "outreach",
+          "title": "Contacto y Comunicación con Clientes",
+          "text": "Atiende llamadas, mensajes de texto y correos en una sola bandeja, según los canales que conectes."
+        },
+        {
+          "id": "scheduling",
+          "title": "Agenda y Coordinación de Citas",
+          "text": "Mantén citas, recordatorios y seguimientos organizados en un solo lugar."
+        },
+        {
+          "id": "reactivation",
+          "title": "Reactivación de Clientes",
+          "text": "Ejecuta campañas de reenganche por correo y SMS y detecta oportunidades de negocio repetido."
+        },
+        {
+          "id": "operations",
+          "title": "Operaciones Dinámicas y Automatización de Flujos",
+          "text": "Usa el constructor de flujos para tareas automatizadas, agenda y coordinación."
+        },
+        {
+          "id": "service",
+          "title": "Servicio y Éxito del Cliente",
+          "text": "Reúne tickets, conversaciones y seguimientos de cada cliente en un solo lugar."
+        },
+        {
+          "id": "reputation",
+          "title": "Gestión de Reputación",
+          "text": "Supervisa y responde reseñas de Google, Yelp, Facebook y de tu sitio web con flujos compatibles."
+        },
+        {
+          "id": "community",
+          "title": "Creación de Comunidad",
+          "text": "Crea comunidades, cursos, seminarios web y membresías junto al resto de tu operación."
+        }
+      ],
+      "functionsDisclaimer": "Diez funciones del negocio no significan diez empleados, y CAROS no reemplaza a diez trabajadores de tiempo completo.",
+      "convergeLabel": "Diagrama: los puestos o funciones de arriba convergen en el panel de CAROS",
+      "convergeDashboard": "Un solo panel",
+      "revealTitle": "¿Y si pudieras ampliar el trabajo que realizas sin aumentar tu personal al mismo ritmo?",
+      "revealBody": "CAROS reúne las funciones del negocio que impulsan los ingresos en un solo panel y un Sistema Operativo de Ingresos unificado.",
+      "revealAreas": "Marketing, ventas, comunicación con clientes, operaciones y éxito del cliente: conectados, no dispersos.",
+      "revealClose": "Tu equipo mantiene el control, con flujos de trabajo coordinados y automatización que le ayudan a gestionar más.",
+      "emphasis": "UN SOLO PANEL. UN SOLO SISTEMA OPERATIVO DE INGRESOS UNIFICADO.",
+      "tagline": "CAROS. Hacemos lo más, para que puedas hacer más con menos.",
+      "costQuestion": "Entonces, ¿cuánto te costaría contratar cinco empleados más? ¿Y diez?"
     },
     "unified": {
       "eyebrow": "El panel de CAROS",
@@ -155,18 +403,57 @@
     },
     "disconnected": {
       "eyebrow": "El costo del software desconectado",
-      "title": "¿Cuánto te está costando realmente tu conjunto de herramientas desconectadas?",
-      "body": "Una recepcionista con IA. Un sistema telefónico. Correo, SMS, CRM, agenda, redes sociales, reseñas. ¿Cuántas suscripciones, accesos y curvas de aprendizaje son, y cuánta información se pierde entre ellos?",
+      "title": "Y contratar a más personas no es el único gasto que llega con el crecimiento.",
+      "body": "Telefonía, CRM, campañas de correo y SMS, agenda, redes sociales y reseñas. Cada herramienta añade algo más que gestionar.",
+      "questions": [
+        "¿Cuántas suscripciones?",
+        "¿Cuántos accesos?",
+        "¿Cuántos sistemas que aprender?",
+        "¿Cuántas integraciones que mantener?",
+        "¿Y cuánto tiempo se pierde pasando de uno a otro?"
+      ],
+      "valueReveal": "CAROS reúne tus funciones generadoras de ingresos en un entorno operativo conectado, reduciendo la complejidad de manejar herramientas separadas y flujos desconectados.",
+      "economic": "Crecer añade trabajo. Las herramientas desconectadas añaden fricción. Un entorno operativo conectado ayuda a tu equipo a gestionar ambas cosas.",
       "leftTitle": "El negocio desconectado",
       "rightTitle": "Un panel. Un solo acceso. Un Sistema Operativo de Ingresos conectado.",
-      "tiles": ["Recepcionista con IA", "Teléfono comercial", "CRM y embudo", "Marketing por correo", "Campañas de SMS", "Redes sociales", "Agenda", "Servicio al cliente", "Gestión de reseñas", "Automatización de flujos"],
-      "problems": ["Múltiples suscripciones", "Múltiples accesos", "Múltiples paneles", "Múltiples curvas de aprendizaje", "Información de clientes desconectada", "Funciones duplicadas", "Más integración y mantenimiento", "Tiempo perdido"],
-      "benefits": ["Visibilidad centralizada", "Información de clientes conectada", "Flujos de trabajo unificados", "Comunicaciones coordinadas", "Menos cambio entre herramientas", "Menos duplicación", "Flujos de equipo más simples", "Experiencias de cliente más consistentes"],
+      "tiles": [
+        "Recepcionista con IA",
+        "Teléfono comercial",
+        "CRM y embudo",
+        "Marketing por correo",
+        "Campañas de SMS",
+        "Redes sociales",
+        "Agenda",
+        "Servicio al cliente",
+        "Gestión de reseñas",
+        "Automatización de flujos"
+      ],
+      "problems": [
+        "Múltiples suscripciones",
+        "Múltiples accesos",
+        "Múltiples paneles",
+        "Múltiples curvas de aprendizaje",
+        "Información de clientes desconectada",
+        "Funciones duplicadas",
+        "Más integración y mantenimiento",
+        "Tiempo perdido"
+      ],
+      "benefits": [
+        "Visibilidad centralizada",
+        "Información de clientes conectada",
+        "Flujos de trabajo unificados",
+        "Comunicaciones coordinadas",
+        "Menos cambio entre herramientas",
+        "Menos duplicación",
+        "Flujos de equipo más simples",
+        "Experiencias de cliente más consistentes"
+      ],
       "diagramLabelLeft": "Diagrama: herramientas separadas, conexiones fragmentadas",
       "diagramLabelRight": "Diagrama: las mismas funciones fluyendo hacia un solo panel de CAROS",
       "hub": "CAROS",
       "caveat": "CAROS no reemplaza todas las plataformas especializadas. Donde aún se necesiten integraciones, CAROS ayuda a coordinarlas en una sola experiencia.",
-      "cta": "Mira qué puedes consolidar con CAROS"
+      "cta": "Mira qué puedes consolidar con CAROS",
+      "bridge": "¿Qué pasa con todos los sistemas de software de los que depende tu negocio?"
     },
     "stack": {
       "eyebrow": "Calculadora del costo de tu conjunto de herramientas",
@@ -647,14 +934,14 @@
       "eyebrow": "Industrias",
       "title": "Las relaciones que impulsan",
       "serifTitle": "el crecimiento, en el centro.",
-      "subtitle": "CAROS está diseñado para empresas y organizaciones donde la comunicación oportuna, el seguimiento constante y las relaciones sólidas impulsan el crecimiento.",
+      "subtitle": "CAROS ayuda a startups en etapa inicial y empresas establecidas a conectar comunicación, seguimiento, operaciones y relaciones con clientes mientras crecen.",
       "who": "Para quién es",
       "whoTitle": "Distintos sectores. La misma necesidad de mantener el contacto.",
       "fits": "Por qué encaja",
       "fitsTitle": "Tres necesidades que CAROS ayuda a atender.",
-      "cta": "Descubre cómo podría funcionar CAROS para ti.",
-      "metaDescription": "CAROS ayuda a empresas y organizaciones de distintos sectores a conectar consultas, seguimiento, operaciones e información sobre sus ingresos.",
-      "otherFit": "¿No ves tu sector? Si las consultas, el seguimiento y las relaciones continuas son importantes para tu empresa u organización, exploremos si CAROS encaja contigo.",
+      "cta": "Desde los primeros clientes hasta operaciones consolidadas, explora CAROS.",
+      "metaDescription": "CAROS conecta consultas, seguimiento, operaciones e inteligencia de ingresos para startups en etapa inicial, empresas establecidas y organizaciones de distintos sectores.",
+      "otherFit": "Desde startups en etapa inicial hasta empresas establecidas y organizaciones, si las consultas, el seguimiento y las relaciones continuas importan, exploremos si CAROS es adecuado para ti.",
       "fitCards": [
         {
           "title": "Oportunidades que merecen seguimiento",

@@ -1,3 +1,4 @@
+import { withRequestSocialPreview } from "@/lib/social-preview"
 import {NextIntlClientProvider} from "next-intl"
 import type {Metadata} from "next"
 import {positioningSocialMetadata} from "@/lib/positioning-metadata"
@@ -6,10 +7,12 @@ import {headers} from "next/headers"
 import {notFound} from "next/navigation"
 import {routing} from "@/i18n/routing"
 import {RouteChrome} from "@/components/caros/route-chrome"
+import {PreviewSafety} from "@/components/caros/preview-safety"
+import {pricingReviewMode} from "@/lib/pricing-review"
 
 const RTL_LOCALES = new Set(["ar"])
 
-export async function generateMetadata(
+async function pageMetadata(
   {params}: {params: Promise<{locale: string}>},
 ): Promise<Metadata> {
   const {locale} = await params
@@ -49,7 +52,8 @@ export default async function LocaleLayout({
   return (
     <NextIntlClientProvider locale={locale} messages={messages}>
       <div dir={RTL_LOCALES.has(locale) ? "rtl" : "ltr"} lang={locale} data-locale={locale}>
-        <RouteChrome>{children}</RouteChrome>
+        {pricingReviewMode(process.env) && <PreviewSafety locale={locale} />}
+        <RouteChrome reviewOnly={pricingReviewMode(process.env)}>{children}</RouteChrome>
       </div>
     </NextIntlClientProvider>
   )
@@ -57,4 +61,8 @@ export default async function LocaleLayout({
 
 export function generateStaticParams() {
   return routing.locales.map((locale) => ({locale}))
+}
+
+export async function generateMetadata(...args: Parameters<typeof pageMetadata>): Promise<Metadata> {
+  return withRequestSocialPreview(await pageMetadata(...args))
 }

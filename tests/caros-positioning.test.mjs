@@ -5,8 +5,8 @@ const source = p => readFileSync(new URL('../' + p, import.meta.url), 'utf8')
 const messages = lang => JSON.parse(source(`messages/${lang}.json`))
 
 test('approved core positioning and broader audience are present in both languages', () => {
-  assert.equal(messages('en').pages.industries.subtitle, 'CAROS is built for businesses and organizations where timely communication, consistent follow-up, and strong relationships drive growth.')
-  assert.match(messages('es').pages.industries.subtitle, /empresas y organizaciones/)
+  assert.equal(messages('en').pages.industries.subtitle, 'CAROS helps early-stage startups and established businesses connect communication, follow-up, operations, and customer relationships as they grow.')
+  assert.match(messages('es').pages.industries.subtitle, /startups en etapa inicial y empresas establecidas/)
   assert.match(messages('en').HomePage.industries.headline, /relationships that drive growth/)
   assert.match(messages('es').HomePage.industries.fitBody, /organización/)
   for (const lang of ['en','es']) {
@@ -37,15 +37,16 @@ test('social metadata retains branding and share images when localized', async (
     assert.equal(social.openGraph.description, description)
     assert.equal(social.twitter.description, description)
     assert.equal(social.openGraph.locale, lang === 'es' ? 'es_419' : 'en_US')
-    assert.equal(social.openGraph.images[0].url, '/caros-logo.png')
-    assert.equal(social.twitter.images[0], '/caros-logo.png')
+    assert.equal(social.openGraph.images[0].url, '/caros-social-preview.png')
+    assert.equal(social.twitter.images[0], '/caros-social-preview.png')
   }
 })
 
 test('dedicated industry messages, pricing and consent integrations remain available', () => {
   assert.match(source('lib/industries.ts'), /CAROS for Home Services/)
   assert.match(source('lib/industries.ts'), /CAROS for HVAC Contractors/)
-  assert.match(source('app/[locale]/pricing/page.tsx'), /\$997\/month/)
-  assert.match(source('app/[locale]/pricing/page.tsx'), /There is no self-service pricing for nonprofit organizations/)
-  assert.match(source('app/api/revenue-audit/route.ts'), /services\.leadconnectorhq\.com/)
+  // Pricing literals moved to the immutable SSOT; preserve the same commercial assertion.
+  assert.match(source('lib/pricing.ts'), /\$997\/month/)
+  assert.match(source('components/caros/pricing-terms.tsx'), /There is no self-service pricing for nonprofit organizations/)
+  assert.match(source('lib/caros-leads.ts'), /ask\.getcaros\.com\/api\/forms/)
 })
