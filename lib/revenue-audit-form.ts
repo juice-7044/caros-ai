@@ -1,4 +1,11 @@
 // Static snapshot of the saved CAROS native form; wording and value are a pair.
+const TEAM_REF_FIELD = "_caros_member"
+const TEAM_REF = /^[0-9a-f]{16}$/
+function currentTeamCode(): string | null {
+  if (typeof window === "undefined") return null
+  const value = new URLSearchParams(window.location.search).get("team")?.trim().toLowerCase()
+  return value && TEAM_REF.test(value) ? value : null
+}
 export const REVENUE_AUDIT = {
   id: "0b387c89-a47f-4986-acd3-367e14bd6780",
   endpoint: "https://ask.getcaros.com/api/forms/STXwJ6GJRXmSPQMOKgOwJsUlEC80c0J_nmQhpRR2yDo",
@@ -20,6 +27,8 @@ export const REVENUE_AUDIT = {
 
 /** Public native endpoint only; unchecked checkbox entries are naturally absent. */
 export async function submitRevenueAudit(data: FormData, fetcher: typeof fetch = fetch): Promise<void> {
+  const team = currentTeamCode()
+  if (team) data.set(TEAM_REF_FIELD, team)
   const response = await fetcher(REVENUE_AUDIT.endpoint, {
     method: "POST",
     headers: { "Content-Type": "application/json" },
