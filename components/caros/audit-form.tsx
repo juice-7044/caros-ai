@@ -37,6 +37,8 @@ export function AuditForm() {
     setError(false)
     // Native FormData semantics: unchecked SMS is absent, not false, "on" or empty.
     const data = new FormData(event.currentTarget)
+    const ref = new URLSearchParams(window.location.search).get("ref")?.trim()
+    if (ref && /^[0-9a-f]{16}$/.test(ref)) data.set("_caros_partner", ref)
     try {
       await submitRevenueAudit(data)
       track("audit_complete", { location: "revenue_audit_form" })

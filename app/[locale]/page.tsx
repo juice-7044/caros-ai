@@ -1,8 +1,6 @@
 import { getTranslations } from "next-intl/server"
-import { Hero, StoryTransition } from "@/components/caros/home/hero"
-import { HiringStory } from "@/components/caros/home/hiring-story"
+import { Hero } from "@/components/caros/home/hero"
 import { UnifiedSystem } from "@/components/caros/home/unified-system"
-import { ProductShowcase } from "@/components/caros/home/product-showcase"
 import { DisconnectedCost } from "@/components/caros/home/disconnected-cost"
 import { StackCalculator } from "@/components/caros/home/stack-calculator"
 import { ChallengePairs } from "@/components/caros/home/challenge-pairs"
@@ -21,23 +19,11 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
   return (
     <>
       <HomeAnalytics />
-      {/* 1 Hiring story: cost -> responsibilities -> CAROS reveal -> demo CTA */}
-      <div data-story="root">
-        <Hero />
-        <section data-story="band" className="bg-background pb-8 pt-10 lg:pb-12 lg:pt-14">
-          <div className="home-container">
-            <StoryTransition />
-            <HiringStory />
-          </div>
-        </section>
-      </div>
-      {/* 2 Real Command Center screenshot, full width */}
-      <section data-story="showcase" className="bg-background pb-10 pt-2">
-        <div className="home-container">
-          <ProductShowcase />
-        </div>
-      </section>
-      {/* 3 Software transition: disconnected tools */}
+      {/* 1 Cost of scaling + unified RevOS */}
+      <Hero />
+      {/* 2 One dashboard, nine capabilities */}
+      <UnifiedSystem showcase={null} />
+      {/* 3 Cost of disconnected software */}
       <DisconnectedCost />
       {/* 4 Tech stack cost calculator */}
       <StackCalculator />
