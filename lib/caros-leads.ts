@@ -38,6 +38,14 @@ export type CarosLead = {
 const TEXT_MAX = 200
 const DETAILS_MAX = 2000
 const clip = (v: unknown, max: number) => String(v ?? "").trim().slice(0, max)
+// A CAROS sales-team link carries `team=<16 hex>`. The form passes it back as reserved metadata, never a visitor field.
+const TEAM_REF_FIELD = "_caros_member"
+const TEAM_REF = /^[0-9a-f]{16}$/
+function currentTeamCode(): string | null {
+  if (typeof window === "undefined") return null
+  const value = new URLSearchParams(window.location.search).get("team")?.trim().toLowerCase()
+  return value && TEAM_REF.test(value) ? value : null
+}
 
 // The body CAROS expects. Never a field named "website": that is CAROS's hidden spam trap.
 export function leadBody(lead: CarosLead): Record<string, string> {
@@ -57,6 +65,8 @@ export function leadBody(lead: CarosLead): Record<string, string> {
     details: details.slice(0, DETAILS_MAX),
   }
   for (const key of Object.keys(body)) if (!body[key]) delete body[key]
+  const team = currentTeamCode()
+  if (team) body[TEAM_REF_FIELD] = team
   return body
 }
 
@@ -109,6 +119,8 @@ export async function sendWebsiteLead(lead: WebsiteLead, fetchImpl: typeof fetch
   put("page", lead.page, TEXT_MAX)
   put("message", lead.message, DETAILS_MAX)
   put("consent", lead.consent, TEXT_MAX)
+  const team = currentTeamCode()
+  if (team) body[TEAM_REF_FIELD] = team
   try {
     const res = await fetchImpl(CAROS_FORMS.website, {
       method: "POST",
