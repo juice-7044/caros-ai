@@ -43,6 +43,9 @@ export function AuditForm() {
     setSubmitting(true)
 
     const formData = new FormData(e.currentTarget)
+    const ref = new URLSearchParams(window.location.search).get("ref")?.trim()
+    if (ref && /^[0-9a-f]{16}$/.test(ref)) formData.set("_caros_partner", ref)
+
     const payload = {
       firstName: String(formData.get("firstName") ?? ""),
       lastName: String(formData.get("lastName") ?? ""),
