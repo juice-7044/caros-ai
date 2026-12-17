@@ -1,5 +1,6 @@
 import { getTranslations } from "next-intl/server"
 import { Hero } from "@/components/caros/home/hero"
+import { HiringNarrative } from "@/components/caros/home/hiring-narrative"
 import { UnifiedSystem } from "@/components/caros/home/unified-system"
 import { DisconnectedCost } from "@/components/caros/home/disconnected-cost"
 import { StackCalculator } from "@/components/caros/home/stack-calculator"
@@ -19,8 +20,10 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
   return (
     <>
       <HomeAnalytics />
-      {/* 1 Cost of scaling + unified RevOS */}
+      {/* 1 Entrance: growth headline + animated orb hero */}
       <Hero />
+      {/* 1b Hiring-cost narrative (from the v0 session). The orb hero leads again; this keeps the v0 work. */}
+      <HiringNarrative />
       {/* 2 One dashboard, nine capabilities */}
       <UnifiedSystem showcase={null} />
       {/* 3 Cost of disconnected software */}

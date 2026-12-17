@@ -34,10 +34,10 @@ export function HiringNarrative() {
 
   return (
     <section className="hero-gradient relative overflow-hidden">
-      <div className="mx-auto w-full max-w-[1300px] px-6 pb-20 pt-28 lg:px-12 lg:pb-28 lg:pt-32">
+      <div className="mx-auto w-full max-w-[1300px] px-6 pb-20 pt-20 lg:px-12 lg:pb-28 lg:pt-24">
         <div className="mx-auto max-w-4xl text-center">
           <span className="inline-flex items-center gap-3 font-mono text-xs uppercase tracking-[0.18em] text-muted-foreground"><span className="h-px w-8 bg-gold/60" />The cost of scaling</span>
-          <h1 className="mt-5 text-balance text-[clamp(2.4rem,6vw,5rem)] font-display leading-[0.94] tracking-tight">What Would It Cost You to Hire 5 More Employees? <span className="font-serif font-normal italic text-gold-gradient">What About 10?</span></h1>
+          <h2 className="mt-5 text-balance text-[clamp(2.4rem,6vw,5rem)] font-display leading-[0.94] tracking-tight">What Would It Cost You to Hire 5 More Employees? <span className="font-serif font-normal italic text-gold-gradient">What About 10?</span></h2>
           <p className="mx-auto mt-5 max-w-2xl text-base leading-relaxed text-muted-foreground lg:text-lg">Start with the hypothetical cost of adding capacity. Adjust the assumptions to see your own illustrative annual hiring cost.</p>
         </div>
 
