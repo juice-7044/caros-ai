@@ -69,6 +69,102 @@ export function CompetitorComparisonPage({
   const themFurther = localize(comparison.overlap.themFurther)
   const carosFurther = localize(comparison.overlap.carosFurther)
 
+  const fitFirst = comparison.fitFirst === true
+  const sectionLinks = fitFirst
+    ? [...SECTION_LINKS.filter((l) => l.id === "fit"), ...SECTION_LINKS.filter((l) => l.id !== "fit")]
+    : SECTION_LINKS
+
+  const screenshot = (
+        <div className="relative z-10 mx-auto w-full max-w-[1200px] px-6 pb-24 lg:px-12 lg:pb-32">
+          <Reveal className="overflow-hidden rounded-3xl border border-border bg-card shadow-sm">
+            <Image
+              src={comparison.images.commandCenter}
+              alt={tr("CAROS Command Center showing new deals, pipeline value, appointments and an Ask CAROS prompt in one dashboard")}
+              width={1920}
+              height={1179}
+              priority
+              className="h-auto w-full"
+            />
+          </Reveal>
+          <p className="mt-4 text-center text-sm text-muted-foreground">
+            {tr("The CAROS Command Center, shown in a demo workspace with simulated data.")}
+          </p>
+        </div>
+  )
+
+  // "Who should pick which". Rendered after the hero when `fitFirst`, otherwise after pricing.
+  const fitSection = (
+      <section id="fit" className={`scroll-mt-28 border-t border-border ${fitFirst ? "bg-background" : "bg-muted/40"}`}>
+        <div className="mx-auto w-full max-w-[1200px] px-6 py-24 lg:px-12 lg:py-32">
+          <Reveal>
+            <Eyebrow>{tr("Who should pick which")}</Eyebrow>
+            <h2 className="mt-6 max-w-3xl text-balance text-4xl font-extrabold leading-[1.1] tracking-tight lg:text-5xl">
+              {tr("Start with the work you need covered,")}{" "}
+              <span className="font-serif font-normal italic text-gold-gradient">{tr("not the feature list.")}</span>
+            </h2>
+            <p className="mt-8 max-w-3xl text-pretty text-lg leading-relaxed text-muted-foreground">
+              {tr(comparison.fit.lead ?? "Start with the work you need covered, not the feature list. These signals point one way or the other.")}
+            </p>
+          </Reveal>
+
+          <div className="mt-14 grid gap-10 lg:grid-cols-[0.85fr_1.15fr] lg:items-start lg:gap-14">
+            <Reveal className="overflow-hidden rounded-3xl border border-border bg-card shadow-sm">
+              <Image
+                src={comparison.images.owner}
+                alt={tr("A home-services business owner on a headset at her office desk at golden hour")}
+                width={2048}
+                height={1152}
+                className="h-auto w-full object-cover"
+              />
+            </Reveal>
+
+            <div className="grid gap-8">
+              <Reveal className="rounded-2xl border border-border bg-card p-7 lg:p-8">
+                <h3 className="text-lg font-bold tracking-tight text-foreground">{tr("Pick {competitor} if", { competitor: name })}</h3>
+                <ul className="mt-6 space-y-5">
+                  {localize(comparison.fit.them).map((point) => (
+                    <li key={point.title} className="flex gap-3.5">
+                      <span className="mt-0.5 inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-foreground/5">
+                        <Check className="h-3.5 w-3.5 text-muted-foreground" strokeWidth={3} aria-hidden="true" />
+                      </span>
+                      <div>
+                        <p className="text-sm font-semibold text-foreground">{tr(point.title)}</p>
+                        <p className="mt-1 text-sm leading-relaxed text-muted-foreground">{tr(point.body)}</p>
+                      </div>
+                    </li>
+                  ))}
+                </ul>
+              </Reveal>
+
+              <Reveal className="rounded-2xl border border-gold/40 bg-gold/[0.06] p-7 lg:p-8" delay={80}>
+                <h3 className="text-lg font-bold tracking-tight text-foreground">{tr("Pick CAROS if")}</h3>
+                <ul className="mt-6 space-y-5">
+                  {localize(comparison.fit.caros).map((point) => (
+                    <li key={point.title} className="flex gap-3.5">
+                      <span className="mt-0.5 inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-gold/20">
+                        <Check className="h-3.5 w-3.5 text-gold" strokeWidth={3} aria-hidden="true" />
+                      </span>
+                      <div>
+                        <p className="text-sm font-semibold text-foreground">{tr(point.title)}</p>
+                        <p className="mt-1 text-sm leading-relaxed text-muted-foreground">{tr(point.body)}</p>
+                      </div>
+                    </li>
+                  ))}
+                </ul>
+              </Reveal>
+
+              <Reveal className="flex flex-wrap items-center gap-4" delay={120}>
+                <AuditButton label={tr("Book a CAROS demo")} href={DEMO_URL} external />
+                <a href={COMPANY_PHONE_HREF} className="text-sm font-semibold text-muted-foreground underline underline-offset-2 hover:text-foreground">
+                  {tr("Or call")} {COMPANY_PHONE}
+                </a>
+              </Reveal>
+            </div>
+          </div>
+        </div>
+      </section>
+  )
+
   return (
     <>
       {/* ---------------------------------------------------------------- Hero */}
@@ -99,7 +195,7 @@ export function CompetitorComparisonPage({
           </div>
 
           <nav aria-label={tr("On this page")} className="mt-12 flex flex-wrap items-center gap-x-2 gap-y-2">
-            {SECTION_LINKS.map((section) => (
+            {sectionLinks.map((section) => (
               <a
                 key={section.id}
                 href={`#${section.id}`}
@@ -117,22 +213,18 @@ export function CompetitorComparisonPage({
           </nav>
         </div>
 
-        <div className="relative z-10 mx-auto w-full max-w-[1200px] px-6 pb-24 lg:px-12 lg:pb-32">
-          <Reveal className="overflow-hidden rounded-3xl border border-border bg-card shadow-sm">
-            <Image
-              src={comparison.images.commandCenter}
-              alt={tr("CAROS Command Center showing new deals, pipeline value, appointments and an Ask CAROS prompt in one dashboard")}
-              width={1920}
-              height={1179}
-              priority
-              className="h-auto w-full"
-            />
-          </Reveal>
-          <p className="mt-4 text-center text-sm text-muted-foreground">
-            {tr("The CAROS Command Center, shown in a demo workspace with simulated data.")}
-          </p>
-        </div>
+        {fitFirst ? null : screenshot}
       </section>
+
+      {fitFirst ? (
+        <>
+          {fitSection}
+          <section className="border-t border-border bg-background">
+            <div className="pt-24 lg:pt-32" />
+            {screenshot}
+          </section>
+        </>
+      ) : null}
 
       {/* ------------------------------------------------- Where they overlap */}
       <section id="comparison" className="scroll-mt-28 border-t border-border bg-background">
@@ -500,76 +592,7 @@ export function CompetitorComparisonPage({
         </div>
       </section>
 
-      {/* ------------------------------------------------ Who should pick which */}
-      <section id="fit" className="scroll-mt-28 border-t border-border bg-muted/40">
-        <div className="mx-auto w-full max-w-[1200px] px-6 py-24 lg:px-12 lg:py-32">
-          <Reveal>
-            <Eyebrow>{tr("Who should pick which")}</Eyebrow>
-            <h2 className="mt-6 max-w-3xl text-balance text-4xl font-extrabold leading-[1.1] tracking-tight lg:text-5xl">
-              {tr("Start with the work you need covered,")}{" "}
-              <span className="font-serif font-normal italic text-gold-gradient">{tr("not the feature list.")}</span>
-            </h2>
-            <p className="mt-8 max-w-3xl text-pretty text-lg leading-relaxed text-muted-foreground">
-              {tr("Start with the work you need covered, not the feature list. These signals point one way or the other.")}
-            </p>
-          </Reveal>
-
-          <div className="mt-14 grid gap-10 lg:grid-cols-[0.85fr_1.15fr] lg:items-start lg:gap-14">
-            <Reveal className="overflow-hidden rounded-3xl border border-border bg-card shadow-sm">
-              <Image
-                src={comparison.images.owner}
-                alt={tr("A home-services business owner on a headset at her office desk at golden hour")}
-                width={2048}
-                height={1152}
-                className="h-auto w-full object-cover"
-              />
-            </Reveal>
-
-            <div className="grid gap-8">
-              <Reveal className="rounded-2xl border border-border bg-card p-7 lg:p-8">
-                <h3 className="text-lg font-bold tracking-tight text-foreground">{tr("Pick {competitor} if", { competitor: name })}</h3>
-                <ul className="mt-6 space-y-5">
-                  {localize(comparison.fit.them).map((point) => (
-                    <li key={point.title} className="flex gap-3.5">
-                      <span className="mt-0.5 inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-foreground/5">
-                        <Check className="h-3.5 w-3.5 text-muted-foreground" strokeWidth={3} aria-hidden="true" />
-                      </span>
-                      <div>
-                        <p className="text-sm font-semibold text-foreground">{tr(point.title)}</p>
-                        <p className="mt-1 text-sm leading-relaxed text-muted-foreground">{tr(point.body)}</p>
-                      </div>
-                    </li>
-                  ))}
-                </ul>
-              </Reveal>
-
-              <Reveal className="rounded-2xl border border-gold/40 bg-gold/[0.06] p-7 lg:p-8" delay={80}>
-                <h3 className="text-lg font-bold tracking-tight text-foreground">{tr("Pick CAROS if")}</h3>
-                <ul className="mt-6 space-y-5">
-                  {localize(comparison.fit.caros).map((point) => (
-                    <li key={point.title} className="flex gap-3.5">
-                      <span className="mt-0.5 inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-gold/20">
-                        <Check className="h-3.5 w-3.5 text-gold" strokeWidth={3} aria-hidden="true" />
-                      </span>
-                      <div>
-                        <p className="text-sm font-semibold text-foreground">{tr(point.title)}</p>
-                        <p className="mt-1 text-sm leading-relaxed text-muted-foreground">{tr(point.body)}</p>
-                      </div>
-                    </li>
-                  ))}
-                </ul>
-              </Reveal>
-
-              <Reveal className="flex flex-wrap items-center gap-4" delay={120}>
-                <AuditButton label={tr("Book a CAROS demo")} href={DEMO_URL} external />
-                <a href={COMPANY_PHONE_HREF} className="text-sm font-semibold text-muted-foreground underline underline-offset-2 hover:text-foreground">
-                  {tr("Or call")} {COMPANY_PHONE}
-                </a>
-              </Reveal>
-            </div>
-          </div>
-        </div>
-      </section>
+      {fitFirst ? null : fitSection}
 
       {/* ---------------------------------------------------------------- FAQ */}
       <section id="faq" className="scroll-mt-28 border-t border-border bg-background">

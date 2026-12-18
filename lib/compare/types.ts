@@ -81,7 +81,14 @@ export type CompetitorComparison = {
     sources: SourcedLink[]
   }
 
-  fit: { them: Point[]; caros: Point[] }
+  /** Optional lead under the "Who should pick which" heading; defaults to the shared line. */
+  fit: { lead?: string; them: Point[]; caros: Point[] }
+
+  /**
+   * Render "Who should pick which" straight after the hero, ahead of the screenshot and
+   * the comparison, so a visitor sees which product fits them before any feature list.
+   */
+  fitFirst?: boolean
 
   faqs: { q: string; a: string }[]
 
