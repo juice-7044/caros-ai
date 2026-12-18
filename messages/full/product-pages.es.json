@@ -65,7 +65,6 @@
   "Designed for larger teams with increased operational and communications requirements.": "Diseñado para equipos más grandes con mayores requisitos operativos y de comunicación.",
   "11–25 users": "11–25 usuarios",
   "Configuration designed for increased operational requirements": "Configuración diseñada para mayores requisitos operativos",
-  "26+ Seats / Enterprise": "26+ usuarios / Empresarial",
   "Enterprise": "Empresarial",
   "Custom Quote": "Cotización personalizada",
   "For larger financial-services organizations with more complex user, communications, archival, supervision, integration, data-retention, or regulatory requirements.": "Para organizaciones de servicios financieros más grandes con requisitos más complejos de usuarios, comunicaciones, archivo, supervisión, integración, retención de datos o regulación.",
@@ -273,5 +272,7 @@
   "{leaks} potential leaks · {answered}/8 answered": "{leaks} posibles pérdidas de ingresos · {answered}/8 respondidas",
   "job": "trabajo",
   "jobs": "trabajos",
-  "Answer honestly. Every “no” or “not sure” is a place your revenue could be slipping through.": "Responde con honestidad. Cada «no» o «no estoy seguro» señala un punto por donde podrías estar perdiendo ingresos."
+  "Answer honestly. Every “no” or “not sure” is a place your revenue could be slipping through.": "Responde con honestidad. Cada «no» o «no estoy seguro» señala un punto por donde podrías estar perdiendo ingresos.",
+  "Enterprise · 26+ Seats": "Empresarial · 26+ usuarios",
+  "Contact Sales": "Contactar a ventas"
 }
