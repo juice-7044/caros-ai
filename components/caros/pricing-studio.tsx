@@ -77,6 +77,7 @@ export function PricingStudio({ locale }: { locale: string }) {
               <p className="pricing-small pricing-implementation">{t.implementation}</p>
               <strong className="pricing-setup">{configuration === "nonprofit" ? t.consultationLabel : tr(price.implementationLabel)}</strong>
             </div>
+            {configuration === "core" ? <p className="pricing-unlimited" data-pricing="unlimited">{t.unlimited}</p> : null}
             <p className="pricing-qualifier">{configuration === "nonprofit" ? t.consultation : t.fee}</p>
             {configuration === "nonprofit" ? <a className="pricing-primary" href={localeHref("/industries/nonprofits#nonprofit-consultation", locale)}>{t.review} ↗</a> : demo}
             <a className="pricing-secondary" href={localeHref("/revenue-audit", locale)}>{t.review} ↗</a>

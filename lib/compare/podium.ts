@@ -176,7 +176,7 @@ export const PODIUM: CompetitorComparison = {
 
   strengths: {
     lead: "If collecting reviews and getting paid by text are the two jobs you care about most, Podium is built around them.",
-    headlineTail: "two things.",
+    headlineTail: "three things.",
     items: [
       {
         title: "Reviews by text are its home turf",

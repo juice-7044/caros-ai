@@ -190,7 +190,7 @@ export const LEADTRUFFLE: CompetitorComparison = {
 
   strengths: {
     lead: "If your leads come from paid marketplaces and you live in a contractor CRM, LeadTruffle is built exactly for that path.",
-    headlineTail: "two things above all.",
+    headlineTail: "three things above all.",
     items: [
       {
         title: "The marketplace integrations are genuinely deep",

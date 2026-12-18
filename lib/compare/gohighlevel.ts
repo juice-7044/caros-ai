@@ -188,7 +188,7 @@ export const GOHIGHLEVEL: CompetitorComparison = {
 
   strengths: {
     lead: "If you are an agency that wants maximum software for minimum monthly cost and will do the building yourself, HighLevel is hard to beat on price.",
-    headlineTail: "two things above all.",
+    headlineTail: "three things above all.",
     items: [
       {
         title: "The entry price is a fraction of CAROS",
