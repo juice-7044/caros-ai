@@ -17,7 +17,7 @@ export const GOHIGHLEVEL: CompetitorComparison = {
   legalName: "HighLevel LLC",
   title: "CAROS vs GoHighLevel: 2026 comparison",
   description:
-    "CAROS vs GoHighLevel compared on features, pricing, AI, agency white-labelling and implementation. See where HighLevel is stronger, where CAROS goes further, and which fits your business.",
+    "CAROS vs GoHighLevel on pricing, AI, white-labelling and setup. See where HighLevel is stronger, where CAROS goes further, and which fits your business.",
   heroChecked: "Updated December 2026. Every fact links to a public source.",
   pricingChecked: "Prices checked in December 2026 on HighLevel's own pricing page. Confirm current terms with each company before you buy.",
   sourcesChecked: "Checked in December 2026. Features and prices change, so confirm anything important with each company.",
