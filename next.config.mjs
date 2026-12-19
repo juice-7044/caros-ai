@@ -27,6 +27,10 @@ const securityHeaders = [
 ]
 
 const nextConfig = {
+  // Render <title> and <meta name="description"> inside <head> for every request. The locale
+  // layout reads headers(), so pages render dynamically and Next 16 would otherwise stream the
+  // metadata into <body> (~166 KB down), where SEO scanners and AI crawlers report it missing.
+  htmlLimitedBots: /.*/,
   async headers() {
     return [{ source: "/(.*)", headers: securityHeaders }]
   },
