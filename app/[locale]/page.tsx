@@ -1,3 +1,6 @@
+import type { Metadata } from "next"
+import { withRequestSocialPreview } from "@/lib/social-preview"
+import { positioningSocialMetadata } from "@/lib/positioning-metadata"
 import { getTranslations } from "next-intl/server"
 import { Hero, StoryTransition } from "@/components/caros/home/hero"
 import { HiringStory } from "@/components/caros/home/hiring-story"
@@ -14,6 +17,29 @@ import { CtaBand } from "@/components/caros/cta-band"
 import { TrustpilotWidgetLoader } from "@/components/TrustpilotWidgetLoader"
 import { Industries } from "@/components/caros/home/industries"
 import { DEMO_URL } from "@/lib/home-nav"
+
+/** Homepage only: name the service, the place and CAROS; say how to reach us. Share cards stay as set in the layout. */
+const HOME_META = {
+  en: {
+    title: "CAROS | Revenue Operating System in Albany, NY",
+    description: "CAROS runs calls, texts, follow-up, reviews and your CRM in one Revenue Operating System. Albany, NY. Call (631) 906-7956 or book a demo.",
+  },
+  es: {
+    title: "CAROS | Sistema operativo de ingresos, Albany, NY",
+    description: "CAROS une llamadas, mensajes, seguimiento, reseñas y CRM en un Sistema Operativo de Ingresos. Albany, NY. Llama al (631) 906-7956.",
+  },
+} as const
+
+async function pageMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
+  const { locale } = await params
+  const meta = HOME_META[locale === "es" ? "es" : "en"]
+  const brand = await getTranslations({ locale, namespace: "Metadata" })
+  return { title: { absolute: meta.title }, description: meta.description, ...positioningSocialMetadata(brand("description"), locale) }
+}
+
+export async function generateMetadata(...args: Parameters<typeof pageMetadata>): Promise<Metadata> {
+  return withRequestSocialPreview(await pageMetadata(...args))
+}
 
 export default async function HomePage({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params
