@@ -19,7 +19,7 @@ export const LEADTRUFFLE: CompetitorComparison = {
   legalName: "its respective owner",
   title: "CAROS vs LeadTruffle: 2026 comparison",
   description:
-    "CAROS vs LeadTruffle compared on lead response, AI voice, marketplace integrations, pricing and human answering. See where LeadTruffle is stronger, where CAROS goes further, and which fits your business.",
+    "CAROS vs LeadTruffle on lead response, AI voice, pricing and human answering. See where each is stronger and which fits your business.",
   heroChecked: "Updated December 2026. Every fact links to a public source.",
   pricingChecked: "Prices checked in December 2026. LeadTruffle does not publish prices, so its figures here are a quotation, not a list price.",
   sourcesChecked: "Checked in December 2026. Features and prices change, so confirm anything important with each company.",
@@ -190,7 +190,7 @@ export const LEADTRUFFLE: CompetitorComparison = {
 
   strengths: {
     lead: "If your leads come from paid marketplaces and you live in a contractor CRM, LeadTruffle is built exactly for that path.",
-    headlineTail: "two things above all.",
+    headlineTail: "three things above all.",
     items: [
       {
         title: "The marketplace integrations are genuinely deep",

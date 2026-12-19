@@ -15,6 +15,7 @@
 .pricing-amount{display:block;font-size:clamp(25px,2.6vw,42px);line-height:1.15;letter-spacing:-.03em;overflow-wrap:anywhere;font-weight:500;color:var(--studio-text)}
 .pricing-setup{font-size:22px;color:var(--studio-gold);font-weight:500}
 .pricing-implementation{margin-top:22px}
+.pricing-unlimited{color:var(--studio-gold);font-size:13px;font-weight:600;line-height:1.5;margin:18px 0 0}
 .pricing-qualifier{color:var(--studio-muted);font-size:12px;line-height:1.7;margin:20px 0;max-width:90ch}
 .pricing-primary,.pricing-secondary{min-height:48px;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:13px 19px;font-size:14px;text-decoration:none;line-height:1.4;border:1px solid var(--studio-gold);border-radius:3px}
 .pricing-primary{background:var(--studio-gold);color:var(--neutral-950);font-weight:600}.pricing-primary:hover{background:var(--gold-champagne-light)}.pricing-secondary{margin-top:10px;border-color:var(--studio-line);color:var(--studio-text)}

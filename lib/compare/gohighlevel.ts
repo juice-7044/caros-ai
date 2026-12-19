@@ -17,13 +17,15 @@ export const GOHIGHLEVEL: CompetitorComparison = {
   legalName: "HighLevel LLC",
   title: "CAROS vs GoHighLevel: 2026 comparison",
   description:
-    "CAROS vs GoHighLevel compared on features, pricing, AI, agency white-labelling and implementation. See where HighLevel is stronger, where CAROS goes further, and which fits your business.",
+    "CAROS vs GoHighLevel on pricing, AI, white-labelling and setup. See where HighLevel is stronger, where CAROS goes further, and which fits your business.",
   heroChecked: "Updated December 2026. Every fact links to a public source.",
   pricingChecked: "Prices checked in December 2026 on HighLevel's own pricing page. Confirm current terms with each company before you buy.",
   sourcesChecked: "Checked in December 2026. Features and prices change, so confirm anything important with each company.",
 
   heroLead:
-    "GoHighLevel is the stronger choice if you are an agency or reseller who wants cheap, broad, white-label software and will build the setup yourself: Starter is $97 a month with unlimited contacts and users, and the $497 plan lets you resell it as your own product. CAROS is the stronger choice if you want a revenue operation run for you rather than assembled by you, with published pricing that includes implementation, AI plus a client-branded human answering option, and an owner-level view of where revenue is leaking.",
+    "GoHighLevel is the stronger choice if you are an agency or reseller who wants low-cost, white-label software and will build the setup yourself: Starter is $97 a month, and the $497 plan lets you resell it as your own product and rebill usage with your own markup. CAROS is the stronger choice if you run the business and want the revenue operation run for you: one flat price with implementation included, unlimited contacts and users, no usage-based charges for calls, texts, email or AI, and AI plus a client-branded human answering option.",
+
+  fitFirst: true,
 
   overlap: {
     lead: "Both are trying to replace a stack of subscriptions. The difference is who does the work: HighLevel hands an agency the building blocks, CAROS runs the operation with your team.",
@@ -32,10 +34,10 @@ export const GOHIGHLEVEL: CompetitorComparison = {
     themFurther: [
       "White-label desktop app",
       "SaaS mode with unlimited reselling",
-      "Funnel and website builder",
-      "Ad manager",
-      "Courses and communities",
-      "Unlimited contacts and users",
+      "Self-serve funnel and website builder",
+      "Prospecting tool",
+      "App marketplace",
+      "14-day free trial",
     ],
     sharedGround: [
       "CRM and pipelines",
@@ -45,7 +47,10 @@ export const GOHIGHLEVEL: CompetitorComparison = {
       "Workflow automation",
       "Review and reputation management",
       "Social media management",
+      "Ad manager",
       "Payments and invoicing",
+      "Courses and communities",
+      "Unlimited contacts and users",
     ],
     carosFurther: [
       "Implementation done for you",
@@ -55,7 +60,7 @@ export const GOHIGHLEVEL: CompetitorComparison = {
       "Owner-focused revenue snapshots",
       "No usage-based billing surprises",
       "Customer reactivation campaigns",
-      "Community and membership for your own customers",
+      "No reseller markup on usage",
     ],
     sources: [
       { label: "CAROS homepage", href: "/" },
@@ -89,7 +94,7 @@ export const GOHIGHLEVEL: CompetitorComparison = {
       },
       {
         criterion: "Pricing",
-        caros: "Published. CAROS Core is $997 a month plus $2,500 one-time implementation.",
+        caros: "Published. CAROS Core is $997 a month plus $2,500 one-time implementation, with unlimited contacts and users and no usage-based charges.",
         them: "Published. Starter $97, Unlimited $297 and Founder $497 a month, plus usage-based charges and optional add-ons. Enterprise is custom.",
         sources: [
           { label: "CAROS pricing", href: "/pricing" },
@@ -135,7 +140,7 @@ export const GOHIGHLEVEL: CompetitorComparison = {
       },
       {
         criterion: "Marketing",
-        caros: "Email and SMS campaigns, reactivation, and social posts drafted, approved and scheduled to connected accounts.",
+        caros: "Email and SMS campaigns, reactivation, social posts drafted, approved and scheduled, and an ad manager for Meta, Google, LinkedIn, TikTok, Pinterest and X ad accounts, with ready-to-use ad templates.",
         them: "Funnel and website builder, ad manager, social media management, forms, surveys and quizzes, plus email and SMS marketing.",
         sources: [
           { label: "CAROS homepage", href: "/" },
@@ -183,11 +188,11 @@ export const GOHIGHLEVEL: CompetitorComparison = {
 
   strengths: {
     lead: "If you are an agency that wants maximum software for minimum monthly cost and will do the building yourself, HighLevel is hard to beat on price.",
-    headlineTail: "two things above all.",
+    headlineTail: "three things above all.",
     items: [
       {
         title: "The entry price is a fraction of CAROS",
-        body: "Starter is $97 a month and includes unlimited contacts and users, with no published implementation fee and a 14-day free trial. CAROS Core is $997 a month plus $2,500 one-time implementation.",
+        body: "Starter is $97 a month, with no published implementation fee and a 14-day free trial. CAROS Core is $997 a month plus $2,500 one-time implementation.",
         source: { label: "HighLevel pricing", href: "https://www.gohighlevel.com/pricing" },
       },
       {
@@ -196,8 +201,8 @@ export const GOHIGHLEVEL: CompetitorComparison = {
         source: { label: "HighLevel pricing", href: "https://www.gohighlevel.com/pricing" },
       },
       {
-        title: "The feature list is genuinely enormous",
-        body: "Funnels and websites, ad manager, social planner, courses, communities, payments, calendars, surveys and pipelines are all in one subscription — more surface area than CAROS covers.",
+        title: "The toolkit is broad and self-serve",
+        body: "A funnel and website builder, prospecting tool, app marketplace, forms, surveys and quizzes come in one subscription, ready for an agency to configure. The self-serve builder, prospecting and marketplace go beyond what CAROS offers.",
         source: { label: "HighLevel pricing", href: "https://www.gohighlevel.com/pricing" },
       },
     ],
@@ -218,18 +223,21 @@ export const GOHIGHLEVEL: CompetitorComparison = {
       { name: "Enterprise", price: "Custom", implementation: "Tailored, with HIPAA compliance included" },
     ],
     themProse:
-      "HighLevel’s headline price is the start, not the total. Their pricing page marks calling, email and SMS, Conversation AI, Voice AI and Reviews AI as carrying usage-based charges, and lists paid add-ons including AI Employee plans from $50 a month per sub-account, a branded client portal app at $49, HIPAA compliance at $297, premium support at $500 and a white-label mobile app at $497 a month.",
+      "HighLevel’s headline price is the start, not the total. Their pricing page marks calling, email and SMS, Conversation AI, Voice AI and Reviews AI as carrying usage-based charges, and lists paid add-ons including AI Employee plans from $50 a month per sub-account, a branded client portal app at $49, HIPAA compliance at $297, premium support at $500 and a white-label mobile app at $497 a month. Usage is paid from a prepaid wallet that recharges the card on file automatically when the balance drops, and on the $497 plan an agency can rebill that usage to its clients with its own markup.",
     themReviewerHeading: "What the published price does not include",
     themReviewerBody:
-      "Phone numbers, SMS and MMS, email sends and premium AI usage are billed in addition to the plan. Enterprise is custom-priced. Everything above is taken from HighLevel’s own pricing page, and their page notes that usage-based fees may apply during the free trial.",
+      "Phone numbers, SMS and MMS, carrier fees, email sends and premium AI usage are billed in addition to the plan. Phone system charges still apply to calls even on the $97 AI Employee Unlimited plan. Enterprise is custom-priced. Everything above is taken from HighLevel’s own pricing and help pages, which note that usage-based fees may apply during the free trial.",
     sources: [
       { label: "HighLevel pricing", href: "https://www.gohighlevel.com/pricing" },
       { label: "HighLevel AI product pricing", href: "https://help.gohighlevel.com/support/solutions/articles/155000006652-ai-product-pricing" },
+      { label: "HighLevel pricing guide", href: "https://help.gohighlevel.com/en/support/solutions/articles/155000001156-highlevel-pricing-guide" },
+      { label: "HighLevel phone system pricing", href: "https://help.gohighlevel.com/support/solutions/articles/48001223556-lc-phone-pricing-billing-guide" },
       { label: "CAROS pricing", href: "/pricing" },
     ],
   },
 
   fit: {
+    lead: "HighLevel is built for agencies that resell it. If you run the business yourself, the questions that matter are who builds it, what next month’s bill will be, and who answers when a customer calls.",
     them: [
       {
         title: "You are an agency or reseller",
@@ -241,29 +249,37 @@ export const GOHIGHLEVEL: CompetitorComparison = {
       },
       {
         title: "Monthly cost is the deciding factor",
-        body: "$97 a month with unlimited contacts and users is a much lower commitment, and a 14-day trial lets you test it first.",
+        body: "$97 a month is a much lower starting commitment, and a 14-day trial lets you test it first.",
       },
       {
-        title: "You want a very wide toolset",
-        body: "Courses, communities, ad manager, funnels and surveys in one subscription matter more than depth in any one of them.",
+        title: "You want to build it yourself, broadly",
+        body: "A self-serve funnel and website builder, a prospecting tool and an app marketplace matter more to you than having the setup done for you.",
       },
     ],
     caros: [
       {
-        title: "You want it run, not built",
-        body: "Implementation is part of the price, and the scope is agreed before you sign, rather than you assembling it alone.",
+        title: "You want one predictable bill",
+        body: "A flat monthly fee with unlimited contacts and users and no usage-based charges for calls, texts, email or AI, so a busy month or a big reactivation campaign does not raise the bill.",
       },
       {
-        title: "You want one predictable number",
-        body: "A flat monthly fee without usage-based charges for calls, texts, email or AI, so you can forecast the cost.",
+        title: "You would rather not pay a markup on your own usage",
+        body: "HighLevel lets agencies on its $497 plan rebill phone, SMS, email and AI usage to clients with their own markup. CAROS sells to you directly, with no reseller between you and the price.",
+      },
+      {
+        title: "You are weighing it against a hire, not a $97 tool",
+        body: "CAROS covers work you would otherwise staff for: answering, follow-up, scheduling and reporting. Compare it with a coordinator’s salary and the jobs lost to missed calls.",
+      },
+      {
+        title: "You want it run, not built",
+        body: "Implementation is part of the price, and the scope is agreed before you sign, rather than you assembling it alone.",
       },
       {
         title: "You want people in the loop",
         body: "AI handles routine work, and a branded human team can answer when judgment or relationships matter.",
       },
       {
-        title: "You want to know what you are missing",
-        body: "The free revenue audit reads your Google Business Profile, website and public signals before you buy anything.",
+        title: "You want your data kept yours",
+        body: "CAROS does not sell customer or business data or use one customer’s proprietary information to train another customer’s system.",
       },
       {
         title: "You are not an agency",
@@ -299,7 +315,7 @@ export const GOHIGHLEVEL: CompetitorComparison = {
     },
     {
       q: "Does CAROS do everything GoHighLevel does?",
-      a: "No, and the page above says where. HighLevel covers more surface area: funnels and websites, an ad manager, courses, communities and a prospecting tool are not CAROS features. CAROS goes deeper on running the revenue operation and on the human side of answering.",
+      a: "No, and the page above says where. HighLevel has a self-serve funnel and website builder, a prospecting tool, an app marketplace, and white-label and SaaS reselling for agencies. Both include unlimited contacts and users, an ad manager, and courses and communities. CAROS goes deeper on running the revenue operation and on the human side of answering.",
     },
     {
       q: "How can I see CAROS for my own business?",
@@ -324,6 +340,7 @@ export const GOHIGHLEVEL: CompetitorComparison = {
         { label: "Pricing", href: "https://www.gohighlevel.com/pricing" },
         { label: "AI product pricing", href: "https://help.gohighlevel.com/support/solutions/articles/155000006652-ai-product-pricing" },
         { label: "Pricing guide", href: "https://help.gohighlevel.com/en/support/solutions/articles/155000001156-highlevel-pricing-guide" },
+        { label: "Phone system pricing", href: "https://help.gohighlevel.com/support/solutions/articles/48001223556-lc-phone-pricing-billing-guide" },
       ],
     },
   ],

@@ -5,6 +5,7 @@ import { useEffect, useRef, useState } from "react"
 import type { PricingSceneCapability } from "@/lib/pricing3d-scene-types"
 import { PRICING, type PricingConfiguration } from "@/lib/pricing"
 import { localeHref, spanishTranslator } from "@/lib/spanish"
+import { DISCOVERY_URL } from "@/lib/site"
 import oldCatalog from "@/messages/full/product-pages.es.json"
 import en from "@/messages/pricing3d/en.json"
 import es from "@/messages/pricing3d/es.json"
@@ -56,6 +57,7 @@ export function PricingStudio({ locale }: { locale: string }) {
   }, [])
 
   const demo = <a className="pricing-primary" href="https://demo.getcaros.com" target="_blank" rel="noopener noreferrer" onClick={() => track("pricing_cta", { cta: "demo", location: "pricing_studio" })}>{t.demo} <span aria-hidden="true">↗</span></a>
+  const contactSales = <a className="pricing-primary" href={DISCOVERY_URL} target="_blank" rel="noopener noreferrer" data-pricing="contact-sales" onClick={() => track("pricing_cta", { cta: "contact_sales", location: "pricing_studio" })}>{t.contactSales} <span aria-hidden="true">↗</span></a>
   return <>
     <section className="pricing-studio" aria-labelledby="pricing-title">
       <div className="pricing-container">
@@ -77,8 +79,9 @@ export function PricingStudio({ locale }: { locale: string }) {
               <p className="pricing-small pricing-implementation">{t.implementation}</p>
               <strong className="pricing-setup">{configuration === "nonprofit" ? t.consultationLabel : tr(price.implementationLabel)}</strong>
             </div>
+            {configuration === "core" ? <p className="pricing-unlimited" data-pricing="unlimited">{t.unlimited}</p> : null}
             <p className="pricing-qualifier">{configuration === "nonprofit" ? t.consultation : t.fee}</p>
-            {configuration === "nonprofit" ? <a className="pricing-primary" href={localeHref("/industries/nonprofits#nonprofit-consultation", locale)}>{t.review} ↗</a> : demo}
+            {configuration === "nonprofit" ? <a className="pricing-primary" href={localeHref("/industries/nonprofits#nonprofit-consultation", locale)}>{t.review} ↗</a> : configuration === "enterprise" ? contactSales : demo}
             <a className="pricing-secondary" href={localeHref("/revenue-audit", locale)}>{t.review} ↗</a>
             <a className="pricing-terms-link" href="#pricing-commercial-terms" onClick={() => { const target = document.getElementById("pricing-commercial-terms"); if (target instanceof HTMLDetailsElement) target.open = true }}>{t.termsLink} ↓</a>
           </aside>
