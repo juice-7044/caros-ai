@@ -34,11 +34,7 @@ export function Roi() {
         </Reveal>
 
         <Reveal delay={120} className="mt-8 flex flex-wrap items-center gap-x-8 gap-y-4">
-          <Link href="/revenue-audit" className="group inline-flex h-12 items-center gap-2 rounded-full bg-gold px-6 font-semibold text-gold-foreground hover:bg-gold/90">
-            {t("auditCta")}
-            <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
-          </Link>
-          <Link href={DIAGNOSTIC_HREF} className="group inline-flex items-center gap-2 font-semibold text-gold underline-offset-4 hover:underline">
+          <Link href={DIAGNOSTIC_HREF} className="group inline-flex min-h-11 items-center gap-2 font-semibold text-gold underline-offset-4 hover:underline">
             {t("moreTools")}
             <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
           </Link>

@@ -41,7 +41,7 @@ export function ProductExperience() {
                 <li key={tool} className="rounded-full border border-border bg-background px-3 py-1 text-sm text-foreground/80">{tool}</li>
               ))}
             </ul>
-            <Link href="/industries" className="mt-5 inline-flex items-center gap-1 font-semibold text-gold underline-offset-4 hover:underline">
+            <Link href="/industries" className="mt-5 inline-flex min-h-11 items-center gap-1 font-semibold text-gold underline-offset-4 hover:underline">
               {t("industriesCta")} <ArrowRight className="h-4 w-4" />
             </Link>
           </div>
