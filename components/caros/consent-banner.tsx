@@ -6,7 +6,7 @@ import { Link } from "@/i18n/routing"
 import { acceptAll, customize, rejectNonEssential, defaultConsent, type ConsentChoices } from "@/lib/consent"
 import { OPEN_CONSENT_EVENT, loadMetaPixel, privacyEnv, readConsent, saveConsent } from "@/lib/consent-client"
 
-const BUTTON = "inline-flex h-10 flex-1 items-center justify-center rounded-full border border-foreground/40 bg-background px-4 text-sm font-semibold text-foreground transition-colors hover:bg-foreground hover:text-background focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold"
+const BUTTON = "inline-flex h-11 min-[720px]:h-10 min-[720px]:flex-1 items-center justify-center rounded-full border border-foreground/40 bg-background px-3 text-sm whitespace-nowrap min-[720px]:px-4 font-semibold text-foreground transition-colors hover:bg-foreground hover:text-background focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold"
 
 function Toggle({ id, label, desc, checked, onChange, on, off }: { id: string; label: string; desc: string; checked: boolean; onChange: (v: boolean) => void; on: string; off: string }) {
   return (
@@ -98,9 +98,9 @@ export function ConsentBanner() {
   return (
     <div
       ref={ref} role="dialog" aria-modal="false" aria-labelledby="caros-consent-title" aria-describedby="caros-consent-body" data-caros-consent
-      className="fixed inset-x-0 bottom-0 z-[9000] max-h-[60dvh] overflow-y-auto border-t border-foreground/15 bg-background p-4 shadow-[0_-8px_30px_var(--shadow-neutral)] min-[720px]:inset-x-auto min-[720px]:bottom-4 min-[720px]:right-4 min-[720px]:w-[26rem] min-[720px]:max-h-[85dvh] min-[720px]:rounded-2xl min-[720px]:border"
+      className="fixed inset-x-0 bottom-0 z-[9000] max-h-[60dvh] overflow-y-auto border-t border-foreground/15 bg-background p-3 min-[720px]:p-4 shadow-[0_-8px_30px_var(--shadow-neutral)] min-[720px]:inset-x-auto min-[720px]:bottom-4 min-[720px]:right-4 min-[720px]:w-[26rem] min-[720px]:max-h-[85dvh] min-[720px]:rounded-2xl min-[720px]:border"
     >
-      <h2 id="caros-consent-title" ref={headingRef} tabIndex={-1} className="text-base font-bold">{custom ? t("customTitle") : t("title")}</h2>
+      <h2 id="caros-consent-title" ref={headingRef} tabIndex={-1} className="text-sm font-bold min-[720px]:text-base">{custom ? t("customTitle") : t("title")}</h2>
       {custom ? (
         <div className="mt-2 divide-y divide-foreground/10">
           <div className="py-3">
@@ -111,18 +111,22 @@ export function ConsentBanner() {
           <Toggle id="caros-consent-marketing" label={t("marketing")} desc={gpc ? t("gpc") : t("marketingDesc")} checked={choices.marketing && !gpc} onChange={(v) => !gpc && setChoices({ ...choices, marketing: v })} on={t("on")} off={t("off")} />
         </div>
       ) : (
-        <p id="caros-consent-body" className="mt-1 text-sm leading-snug text-muted-foreground">{t("body")}</p>
+        <p id="caros-consent-body" className="mt-1 text-xs leading-snug text-muted-foreground min-[720px]:text-sm">{t("body")}</p>
       )}
-      <div className="mt-3 flex flex-col gap-2 min-[720px]:flex-row">
+      <div className="mt-3 grid grid-cols-2 gap-2 min-[720px]:flex min-[720px]:flex-row">
         <button type="button" className={BUTTON} onClick={() => choose(rejectNonEssential(Date.now()))}>{t("reject")}</button>
         <button type="button" className={BUTTON} onClick={() => choose(acceptAll(env, Date.now()))}>{t("acceptAll")}</button>
         {custom ? (
-          <button type="button" className={BUTTON} onClick={() => choose(customize(choices, env, Date.now()))}>{t("save")}</button>
+          <button type="button" className={`${BUTTON} col-span-2`} onClick={() => choose(customize(choices, env, Date.now()))}>{t("save")}</button>
         ) : (
-          <button type="button" className={BUTTON} onClick={() => { setCustom(true); requestAnimationFrame(() => headingRef.current?.focus()) }}>{t("customize")}</button>
+          <button type="button" className={`${BUTTON} max-[719px]:hidden`} onClick={() => { setCustom(true); requestAnimationFrame(() => headingRef.current?.focus()) }}>{t("customize")}</button>
         )}
       </div>
-      <Link href="/privacy#cookies" className="mt-3 inline-block text-xs text-muted-foreground underline underline-offset-4 hover:text-foreground">{t("privacyLink")}</Link>
+      {/* Phones: Customize drops to a text link beside the policy link so the banner stays short; Reject and Accept stay equal. */}
+      <div className="mt-1 flex items-center justify-between gap-4 min-[720px]:mt-3 min-[720px]:block">
+        {custom ? null : <button type="button" className="inline-flex min-h-11 items-center text-xs font-semibold text-foreground underline underline-offset-4 min-[720px]:hidden" onClick={() => { setCustom(true); requestAnimationFrame(() => headingRef.current?.focus()) }}>{t("customize")}</button>}
+        <Link href="/privacy#cookies" className="inline-flex min-h-11 items-center text-xs text-muted-foreground underline underline-offset-4 hover:text-foreground min-[720px]:inline-block min-[720px]:min-h-0">{t("privacyLink")}</Link>
+      </div>
     </div>
   )
 }

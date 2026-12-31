@@ -73,7 +73,7 @@ export function StackCalculator() {
             </div>
             <p className="text-sm leading-relaxed text-muted-foreground">{t("supporting")}</p>
             <p className="text-xs leading-relaxed text-muted-foreground">{t("disclaimer")}</p>
-            <Link href="/revenue-audit" className="group inline-flex h-12 w-fit items-center gap-2 rounded-full bg-gold px-6 font-semibold text-gold-foreground hover:bg-gold/90">
+            <Link href="/revenue-audit" className="group inline-flex h-12 w-fit items-center gap-2 rounded-full border border-foreground/25 px-6 font-semibold text-foreground transition-colors hover:border-gold hover:text-gold">
               {t("cta")}
               <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
             </Link>

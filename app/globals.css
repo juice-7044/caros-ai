@@ -288,6 +288,8 @@
 
 /* While the consent banner is visible, lift the floating chat/voice launcher above it so neither covers the other. */
 html[data-caros-consent-open] [data-caros-voice-widget] { bottom: calc(var(--caros-consent-offset, 0px) + 32px); }
+/* On phones the banner already fills the thumb zone; hide the launcher until a choice is made so it never sits on the hero. */
+@media (max-width: 719px) { html[data-caros-consent-open] [data-caros-voice-widget] { display: none; } }
 
 /* Command Center hotspot markers: a soft pulse ring, disabled for reduced motion. */
 .caros-hotspot-dot { position: relative; }

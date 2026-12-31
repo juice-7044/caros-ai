@@ -85,7 +85,7 @@ export function DisconnectedCost() {
           <p className="mt-3 font-serif text-xl italic text-gold">{t("economic")}</p>
         </div>
         <p className="mt-6 max-w-3xl text-sm text-ink-muted">{t("caveat")}</p>
-        <a href={`#${STACK_CALC_ID}`} className="group mt-8 inline-flex h-14 items-center gap-2 rounded-full bg-gold px-8 text-base font-semibold text-gold-foreground hover:bg-gold/90">
+        <a href={`#${STACK_CALC_ID}`} className="group mt-8 inline-flex h-14 items-center gap-2 rounded-full border border-ink-foreground/30 px-8 text-base font-semibold text-ink-foreground transition-colors hover:border-gold hover:text-gold">
           {t("cta")}
           <ArrowRight className="h-4 w-4 rotate-90" />
         </a>

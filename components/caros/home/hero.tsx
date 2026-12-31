@@ -1,5 +1,9 @@
 import { useTranslations } from "next-intl"
+import { ArrowRight } from "lucide-react"
 import { AnimatedGlobe } from "@/components/caros/animated-globe"
+import { TrackedLink } from "@/components/caros/home/tracked-link"
+import { DEMO_URL } from "@/lib/home-nav"
+import { AUDIT_URL } from "@/lib/site"
 
 /**
  * Entrance hero: growth headline, concise CAROS definition and the original ASCII globe + grid backdrop.
@@ -41,6 +45,26 @@ export function Hero() {
         </h1>
         <p data-story="growth" className="mt-6 max-w-[34rem] text-base leading-relaxed text-muted-foreground sm:text-lg lg:max-w-[40rem] lg:text-xl">{h("growthBody")}</p>
         <p data-story="product-value" className="mt-5 max-w-[34rem] border-t border-gold pt-4 text-sm font-medium leading-relaxed text-foreground sm:text-base lg:max-w-[40rem] lg:text-lg">{h("productValue")}</p>
+        {/* One primary action above the fold (gold), one quiet secondary link. */}
+        <div data-story="hero-cta" className="mt-8 flex flex-col items-start gap-3 sm:flex-row sm:items-center sm:gap-6">
+          <TrackedLink
+            href={DEMO_URL}
+            external
+            events={[["hero_cta_click", { cta: "see_caros_in_action", location: "hero" }], ["demo_click", { location: "hero" }]]}
+            className="group inline-flex h-14 items-center gap-2 rounded-full bg-gold px-8 text-base font-semibold text-gold-foreground transition-all duration-300 hover:bg-gold/90 sm:whitespace-nowrap"
+          >
+            {h("primaryCta")}
+            <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" aria-hidden />
+          </TrackedLink>
+          <TrackedLink
+            href={AUDIT_URL}
+            external
+            events={[["hero_cta_click", { cta: "free_revenue_audit", location: "hero" }]]}
+            className="inline-flex min-h-11 items-center text-base font-medium text-foreground underline decoration-gold/60 underline-offset-4 transition-colors hover:decoration-gold"
+          >
+            {h("auditLink")}
+          </TrackedLink>
+        </div>
       </div>
     </section>
   )
