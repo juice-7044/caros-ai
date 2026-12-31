@@ -1,29 +1,33 @@
 import type React from "react"
 import type { Metadata } from "next"
-import { Archivo, Instrument_Serif, JetBrains_Mono } from "next/font/google"
+import localFont from "next/font/local"
 import Script from "next/script"
 import { getLocale, getTranslations } from "next-intl/server"
 import { Analytics } from "@vercel/analytics/next"
 import "./globals.css"
 import { BOOKING_PREFILL_SCRUB_SCRIPT } from "@/lib/site"
 
-const archivo = Archivo({
-  subsets: ["latin"],
+// Self-hosted (latin subset, covers Spanish accents): builds no longer download from Google Fonts,
+// whose intermittent responses failed `next build` locally and on Vercel ("next/font ... reading '1'").
+const archivo = localFont({
+  src: [{ path: "./fonts/archivo-latin-400-900.woff2", weight: "400 900", style: "normal" }],
   variable: "--font-archivo",
-  weight: ["400", "500", "600", "700", "800", "900"],
+  display: "swap",
 })
 
-const instrumentSerif = Instrument_Serif({
-  subsets: ["latin"],
-  weight: "400",
-  style: ["normal", "italic"],
+const instrumentSerif = localFont({
+  src: [
+    { path: "./fonts/instrument-serif-latin-normal.woff2", weight: "400", style: "normal" },
+    { path: "./fonts/instrument-serif-latin-italic.woff2", weight: "400", style: "italic" },
+  ],
   variable: "--font-instrument-serif",
+  display: "swap",
 })
 
-const jetbrainsMono = JetBrains_Mono({
-  subsets: ["latin"],
+const jetbrainsMono = localFont({
+  src: [{ path: "./fonts/jetbrains-mono-latin-400-500.woff2", weight: "400 500", style: "normal" }],
   variable: "--font-jetbrains-mono",
-  weight: ["400", "500"],
+  display: "swap",
 })
 
 const SITE_URL = "https://getcaros.com"
