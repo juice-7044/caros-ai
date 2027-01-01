@@ -40,7 +40,7 @@ const nextConfig = {
   // Optimizer on (AVIF/WebP) for the Command Center screenshot; it is the only next/image user.
   images: {
     formats: ["image/avif", "image/webp"],
-    deviceSizes: [360, 480, 640, 768, 1024, 1280, 1600, 1920],
+    deviceSizes: [360, 480, 640, 768, 1024, 1280, 1600, 1920, 2560],
   },
 }
 
